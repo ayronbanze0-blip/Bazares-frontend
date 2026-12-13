@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Runtime (Fase 3.1: Global App State, Route Guard,
+   SOKOFY — Runtime (Fase 3.1: Global App State, Route Guard,
    Navigation Manager, History Manager)
    ------------------------------------------------------------
    Não substitui nada do que já existe (Session, go()/goBack(),
@@ -254,12 +254,13 @@ Bazares.Permission = (() => {
   // Capacidade → papéis que a têm. 'ANY' = qualquer utilizador
   // autenticado, independentemente do papel.
   const CAPABILITIES = {
-    buy: ['BUYER'],
-    favoritar: ['BUYER'],
-    sell: ['SELLER'],
-    manageStore: ['SELLER'],
-    postReel: ['SELLER'],
-    postAnnouncement: ['SELLER'],
+    // CONTA ÚNICA: toda a conta autenticada compra e vende (sem limitação por papel).
+    buy: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
+    favoritar: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
+    sell: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
+    manageStore: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
+    postReel: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
+    postAnnouncement: ['BUYER', 'SELLER', 'REVENDEDOR', 'ADMIN'],
     admin: ['ADMIN'],
   };
 
@@ -312,7 +313,10 @@ Bazares.RouteGuard = (() => {
     if (requireAuth && !currentUser) {
       return { ok: false, redirect: 'login.html', params: { next: url } };
     }
-    if (roles && currentUser && !roles.includes(currentUser.role)) {
+    // Conta única: páginas declaradas para SELLER ou BUYER servem a qualquer conta autenticada
+    // (comprar e vender nunca se excluem). Só páginas ADMIN/REVENDEDOR continuam restritas.
+    const _openToAny = roles && (roles.includes('SELLER') || roles.includes('BUYER'));
+    if (roles && currentUser && !_openToAny && !roles.includes(currentUser.role)) {
       return { ok: false, redirect: 'dashboard.html', params: {} };
     }
     return { ok: true };
@@ -364,7 +368,7 @@ Bazares.Nav = (() => {
   function to(page, params) {
     if (typeof go === 'function') return go(page, params || {});
     const qs = params && Object.keys(params).length ? '?' + new URLSearchParams(params).toString() : '';
-    window.location.href = page + qs;
+    window.location.href = '/' + page.replace(/^\/+/, '') + qs;
   }
 
   function back() {
@@ -397,7 +401,9 @@ Bazares.History = (() => {
   const closers = []; // { name, test, close }
 
   function registerOverlayCloser(name, test, close) {
-    closers.push({ name, test, close });
+    const i = closers.findIndex((c) => c.name === name);
+    if (i !== -1) closers[i] = { name, test, close };
+    else closers.push({ name, test, close });
   }
 
   // Corre os closers registados por ordem; devolve true assim que um
@@ -489,6 +495,8 @@ Bazares.Dropdown = (() => {
 
   function isOpen() { return !!current; }
 
+  document.addEventListener('bz:spa-leave', close);
+
   return { open, close, isOpen };
 })();
 
@@ -546,6 +554,7 @@ Bazares.Tooltip = (() => {
     if (e.target.closest && e.target.closest('[data-tooltip]')) hide();
   });
   window.addEventListener('scroll', hide, true);
+  document.addEventListener('bz:spa-leave', hide);
 
   return { hide };
 })();

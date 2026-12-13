@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Mapas (grátis, sem chave nem cartão)
+   SOKOFY — Mapas (grátis, sem chave nem cartão)
    Stack: MapLibre GL (motor do mapa) + OpenFreeMap (tiles, uso
    ilimitado, sem registo) + Nominatim (geocoding/autocomplete de
    moradas, dados OpenStreetMap). Nenhuma destas peças exige API key.
@@ -11,7 +11,7 @@
    Nota sobre o Nominatim: o serviço público é gratuito mas partilhado
    por toda a comunidade OSM — por isso pedimos com um atraso (debounce)
    generoso e nunca mais de ~1 pedido/seg. Se um dia o volume do
-   Bazares justificar, dá para trocar por um Nominatim próprio ou por
+   Sokofy justificar, dá para trocar por um Nominatim próprio ou por
    um provedor pago sem tocar no resto do código (as funções abaixo
    são a única fronteira).
    Contacto opcional: define window.NOMINATIM_CONTACT_EMAIL em
@@ -159,13 +159,15 @@ async function createPinMap(containerEl, { lat, lng, draggable = false, zoom = 1
 // 10s iniciais (sinal fraco, dentro de casa/loja) — se isso acontecer,
 // tenta outra vez com precisão mais baixa (usa rede/wifi) antes de
 // desistir, em vez de falhar logo à primeira.
+// Dentro da app usa o plugin nativo (BazaresWeb.getCurrentPosition)
+// — sem ele, navigator.geolocation.getCurrentPosition() fica sem
+// resposta na WebView (nunca chama sucesso nem erro, porque falta a
+// permissão nativa que só o plugin pede correctamente).
 function getBrowserLocation() {
-  if (!navigator.geolocation) return Promise.reject(new Error('unsupported'));
   const attempt = (opts) => new Promise((resolve, reject) => {
-    navigator.geolocation.getCurrentPosition(
-      pos => { if (window.Bazares?.State) Bazares.State.set('permission:geolocation', 'granted'); resolve({ lat: pos.coords.latitude, lng: pos.coords.longitude }); },
-      err => { if (window.Bazares?.State && err?.code === 1) Bazares.State.set('permission:geolocation', 'denied'); reject(err); },
-      opts
+    BazaresWeb.getCurrentPosition(opts).then(
+      pos => { if (window.Bazares?.State) Bazares.State.set('permission:geolocation', 'granted'); resolve(pos); },
+      err => { if (window.Bazares?.State && err?.code === 1) Bazares.State.set('permission:geolocation', 'denied'); reject(err); }
     );
   });
   return attempt({ enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 })
@@ -182,15 +184,15 @@ function getBrowserLocation() {
 // em vez do genérico "não foi possível". Usada em todos os sítios
 // que têm um botão "Usar a minha localização".
 function describeGeoError(err) {
-  if (err && err.message === 'unsupported') return 'Este navegador não suporta localização automática. Escreve a morada ou arrasta o pin no mapa.';
+  if (err && err.message === 'unsupported') return 'Este navegador não suporta localização automática. Escreva a morada ou arraste o pin no mapa.';
   switch (err?.code) {
     case 1: // PERMISSION_DENIED
-      return 'Permissão de localização recusada. Activa a localização para este site nas definições do navegador e tenta novamente.';
+      return 'Permissão de localização recusada. Active a localização para este site nas definições do navegador e tente novamente.';
     case 2: // POSITION_UNAVAILABLE
-      return 'Não foi possível determinar a tua posição agora. Verifica se o GPS/localização do telemóvel está ligado.';
+      return 'Não foi possível determinar a sua posição agora. Verifique se o GPS/localização do telemóvel está ligado.';
     case 3: // TIMEOUT
-      return 'A localização demorou demasiado a responder. Tenta de novo num sítio com melhor sinal, ou arrasta o pin no mapa.';
+      return 'A localização demorou demasiado a responder. Tente de novo num sítio com melhor sinal, ou arraste o pin no mapa.';
     default:
-      return 'Não foi possível obter a tua localização. Podes arrastar o pin no mapa.';
+      return 'Não foi possível obter a sua localização. Pode arrastar o pin no mapa.';
   }
 }

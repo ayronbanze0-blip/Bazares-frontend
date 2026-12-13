@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — SEO dinâmico
+   SOKOFY — SEO dinâmico
    Actualiza <title>, meta description, canonical, Open Graph,
    Twitter Card e JSON-LD (Product/Store) depois dos dados reais
    chegarem da API — usado em product.html/bazar.html (e noutras
@@ -73,9 +73,9 @@ window.BZSEO = (function () {
     // do servidor por functions/product/[slug].js para SSR a crawlers/partilhas.
     const url = `${SITE}/product/${encodeURIComponent(p.slug || p.id)}`;
     const img = (p.images && p.images[0] && p.images[0].url) || `${SITE}/icons/icon-512.png`;
-    const title = `${p.name} — Bazares`;
+    const title = `${p.name} — Sokofy`;
     const description = truncate(
-      p.description || `Compra "${p.name}" no Bazares por ${p.price} MT. Pagamento seguro via M-Pesa ou e-Mola.`,
+      p.description || `Compre "${p.name}" no Sokofy por ${p.price} MT. Pagamento seguro via M-Pesa ou e-Mola.`,
       160
     );
     setMeta({ title, description, image: img, url, type: 'product' });
@@ -115,9 +115,9 @@ window.BZSEO = (function () {
     // servidor por functions/bazar/[slug].js para SSR a crawlers/partilhas.
     const url = `${SITE}/bazar/${encodeURIComponent(b.slug || b.id)}`;
     const img = b.logo || s.avatar || `${SITE}/icons/icon-512.png`;
-    const title = `${b.name} 🛍️ — Bazares`;
+    const title = `${b.name} — Sokofy`;
     const description = truncate(
-      `${b.name} no Bazares` +
+      `${b.name} no Sokofy` +
         (b.category ? ` · ${b.category}` : '') +
         (b.location ? ` · ${b.location}` : '') +
         '. Compra com segurança via M-Pesa ou e-Mola.',

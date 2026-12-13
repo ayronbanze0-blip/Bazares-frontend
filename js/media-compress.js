@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Media Compress (wrapper do Worker de imagem)
+   SOKOFY — Media Compress (wrapper do Worker de imagem)
    ------------------------------------------------------------
    Mesma assinatura e comportamento do compressImage() que antes
    estava duplicado em my-products.html e novoproduto.html — só
@@ -19,6 +19,7 @@
 ============================================================ */
 'use strict';
 
+let MediaCompress_forceMain = false;
 window.MediaCompress = (() => {
   let worker = null;
   let workerBroken = false;
@@ -33,13 +34,13 @@ window.MediaCompress = (() => {
   function getWorker() {
     if (worker) return worker;
     try {
-      worker = new Worker('/js/image-compress-worker.js');
+      worker = new Worker('/js/image-compress-worker.js?v=1797800001');
       worker.onmessage = (e) => {
-        const { id, ok, blob, error } = e.data;
-        const cb = pending.get(id);
+        const d = e.data;
+        const cb = pending.get(d.id);
         if (!cb) return;
-        pending.delete(id);
-        ok ? cb.resolve(blob) : cb.reject(new Error(error));
+        pending.delete(d.id);
+        d.ok ? cb.resolve(d) : cb.reject(new Error(d.error));
       };
       worker.onerror = () => {
         // Worker rebentou de vez (ex.: bloqueado por política de rede) —
@@ -53,47 +54,87 @@ window.MediaCompress = (() => {
     return worker;
   }
 
-  function compressInWorker(file, maxSize, quality) {
+  function compressInWorker(file, maxSize, quality, maxBytes) {
     return new Promise((resolve, reject) => {
       const w = getWorker();
       if (!w) { reject(new Error('worker indisponível')); return; }
       const id = nextId++;
       pending.set(id, { resolve, reject });
-      w.postMessage({ id, file, maxSize, quality });
+      w.postMessage({ id, file, maxSize, quality, maxBytes });
     });
   }
 
-  // Fallback — idêntico ao compressImage() que já existia nas páginas.
-  function compressMainThread(file, maxSize, quality) {
-    return new Promise(resolve => {
-      const img = new Image();
-      const url = URL.createObjectURL(file);
-      img.onload = () => {
-        URL.revokeObjectURL(url);
-        let { width, height } = img;
-        if (width > height && width > maxSize) { height = Math.round(height * maxSize / width); width = maxSize; }
-        else if (height > maxSize) { width = Math.round(width * maxSize / height); height = maxSize; }
-        const canvas = document.createElement('canvas');
-        canvas.width = width; canvas.height = height;
-        canvas.getContext('2d').drawImage(img, 0, 0, width, height);
-        canvas.toBlob(blob => resolve(blob), 'image/jpeg', quality);
-      };
-      img.onerror = () => { URL.revokeObjectURL(url); resolve(null); };
-      img.src = url;
-    });
-  }
-
-  async function compressImage(file, maxSize = 1600, quality = 0.82) {
-    if (file.size < 350 * 1024) return file; // ficheiro já pequeno — não compensa reprocessar
-    let blob;
+  // Fallback na thread principal — mesma lógica do Worker.
+  async function compressMainThread(file, maxSize, quality, maxBytes) {
+    let src, ow, oh;
     try {
-      blob = supported() ? await compressInWorker(file, maxSize, quality) : await compressMainThread(file, maxSize, quality);
+      src = await createImageBitmap(file, { imageOrientation: 'from-image' });
     } catch {
-      try { blob = await compressMainThread(file, maxSize, quality); } catch { return file; }
+      src = await new Promise((resolve, reject) => {
+        const img = new Image(), url = URL.createObjectURL(file);
+        img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('decode')); };
+        img.src = url;
+      });
     }
-    if (!blob || blob.size >= file.size) return file; // não compensou — mantém original
-    return new File([blob], file.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' });
+    ow = src.width || src.naturalWidth; oh = src.height || src.naturalHeight;
+    const scale = Math.min(1, maxSize / Math.max(ow, oh));
+    const w = Math.max(1, Math.round(ow * scale)), h = Math.max(1, Math.round(oh * scale));
+    let cur = src, sw = ow, sh = oh;
+    while (sw > w * 2 && sh > h * 2) {
+      const nw = Math.max(w, Math.ceil(sw / 2)), nh = Math.max(h, Math.ceil(sh / 2));
+      const c = document.createElement('canvas'); c.width = nw; c.height = nh;
+      const x = c.getContext('2d'); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
+      x.drawImage(cur, 0, 0, nw, nh); cur = c; sw = nw; sh = nh;
+    }
+    const canvas = document.createElement('canvas'); canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h);
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(cur, 0, 0, w, h);
+    if (src.close) src.close();
+    const toBlob = (q) => new Promise(r => canvas.toBlob(r, 'image/jpeg', q));
+    let q = quality, blob = await toBlob(q);
+    while (blob && blob.size > maxBytes && q > 0.62) { q = Math.max(0.62, q - 0.06); blob = await toBlob(q); }
+    return { blob, ow, oh, w, h };
   }
 
-  return { compressImage };
+  let _lastWarn = 0;
+  function warnSmall(ow, oh) {
+    const now = Date.now();
+    if (now - _lastWarn < 4000) return;
+    _lastWarn = now;
+    try { if (typeof window.toast === 'function') window.toast(`Foto pequena (${ow}×${oh}px) — pode ficar desfocada. Use uma foto maior para melhor qualidade.`, 'info'); } catch {}
+  }
+
+  /**
+   * Prepara UMA imagem para envio. Mesma assinatura de sempre
+   * (file, maxSize, quality) + opts opcionais:
+   *   minSide  — abaixo disto avisa que pode ficar desfocada (default 480)
+   *   maxBytes — tecto de peso do resultado (default 1,5 MB)
+   * Nunca amplia. Se algo falhar devolve o ficheiro original.
+   */
+  async function compressImage(file, maxSize = 1600, quality = 0.82, opts = {}) {
+    if (!file || !/^image\//.test(file.type || 'image/jpeg')) return file;
+    const q = Math.max(quality, 0.86);                       // nitidez: nunca abaixo de 0,86 à partida
+    const maxBytes = opts.maxBytes || 1.5 * 1024 * 1024;
+    const minSide = opts.minSide || 480;
+    let r;
+    try {
+      r = (supported() && !MediaCompress_forceMain) ? await compressInWorker(file, maxSize, q, maxBytes)
+                                                    : await compressMainThread(file, maxSize, q, maxBytes);
+    } catch {
+      try { r = await compressMainThread(file, maxSize, q, maxBytes); } catch { return file; }
+    }
+    if (!r || !r.blob) return file;
+    if (Math.max(r.ow, r.oh) < minSide) warnSmall(r.ow, r.oh);
+    const resized = r.w !== r.ow || r.h !== r.oh;
+    const lightKnown = /jpe?g|webp/i.test(file.type || '');
+    if (!resized && file.size < 350 * 1024) return file;               // já leve e no tamanho certo
+    if (!resized && lightKnown && file.size <= maxBytes) return file;  // JPEG/WebP já ok — evita perda de geração
+    if (!resized && r.blob.size >= file.size) return file;             // não compensou
+    return new File([r.blob], file.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' });
+  }
+
+  return { compressImage, _setForceMain(v) { MediaCompress_forceMain = !!v; } };
 })();

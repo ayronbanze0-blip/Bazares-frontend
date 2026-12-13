@@ -1,8 +1,8 @@
 /* ============================================================
-   BAZARES — Notificações Push (Firebase Cloud Messaging)
+   SOKOFY — Notificações Push (Firebase Cloud Messaging)
    Complementa as notificações em tempo real via Socket.IO (que só
    funcionam com a app aberta): isto entrega a MESMA notificação como
-   push nativo, mesmo com a app fechada ou em background.
+   Web Push, mesmo com o site fechado ou em background.
 
    Carregamento preguiçoso: o SDK da Firebase (pesado) só é buscado
    quando o utilizador activa push pela primeira vez, ou quando já
@@ -13,9 +13,25 @@
 
 const PUSH_TOKEN_KEY = 'bazares_push_token';
 const PUSH_REFRESH_AT_KEY = 'bazares_push_refreshed_at';
+// Ronda 187 — escolha explícita do utilizador e "Agora não" (3 dias)
+const PUSH_OPTOUT_KEY = 'bazares_push_optout';
+const PUSH_SNOOZE_KEY = 'bazares_push_prompt_snooze';
 
 let _fcmMessaging = null;
 let _fcmSdkLoading = null;
+/* Som de push em primeiro plano, por tipo (moderado): encomenda → "order",
+   mensagem → "msg", o resto → "notif". O backend manda só "data"
+   (title/body/link); reconhece-se pela ligação ou texto. */
+function _playIfOrderPush(data, title, body) {
+  try {
+    if (!window.BzSfx) return;
+    const txt = `${(data && (data.type || data.link)) || ''} ${title || ''} ${body || ''}`;
+    if (/order|encomenda/i.test(txt)) BzSfx.play('order');
+    else if (/chat|mensagem|message/i.test(txt)) BzSfx.play('msg');
+    else BzSfx.play('notif');
+  } catch (e) { /* silencioso */ }
+}
+
 let _onMessageBound = false;
 
 function _loadFirebaseSDK() {
@@ -75,10 +91,11 @@ async function _registerToken() {
     messaging.onMessage((payload) => {
       // O backend envia só "data" (nunca "notification") — ver
       // comentário em src/services/pushService.js do backend.
-      const title = payload.data?.title || 'Bazares';
+      const title = payload.data?.title || 'Sokofy';
       const body = payload.data?.body || '';
       toast(`<b>${esc(title)}</b>${body ? '<br>' + esc(body) : ''}`, 'info', 6000);
-      if (typeof refreshNotifDot === 'function') refreshNotifDot();
+      _playIfOrderPush(payload.data, title, body);
+      if (typeof bzPushArrived === 'function') bzPushArrived(); else if (typeof refreshNotifDot === 'function') refreshNotifDot();
     });
   }
 
@@ -99,6 +116,7 @@ async function requestPushPermission() {
       return false;
     }
     await _registerToken();
+    try { localStorage.removeItem(PUSH_OPTOUT_KEY); } catch {}
     toast('Notificações push activadas!', 'ok');
     return true;
   } catch (e) {
@@ -113,7 +131,20 @@ async function disablePushNotifications(silent = false) {
   try { if (token) await api.delete('/notifications/device-token', { token }); } catch { /* melhor esforço */ }
   localStorage.removeItem(PUSH_TOKEN_KEY);
   localStorage.removeItem(PUSH_REFRESH_AT_KEY);
+  // Só um "desactivar" pedido pelo utilizador (não o do terminar sessão) é uma escolha:
+  // depois do logout o registo volta sozinho no próximo login (permissão já concedida).
+  if (!silent) { try { localStorage.setItem(PUSH_OPTOUT_KEY, '1'); } catch {} }
   if (token && !silent) toast('Notificações push desactivadas.', 'info');
+}
+
+/**
+ * Estado de suporte/permissão, usado por settings.html e profile.html para
+ * desenhar a caixa de estado ANTES de decidir "não suporta".
+ */
+async function getPushStatusInfo() {
+  const supported = (typeof Notification !== 'undefined') && ('serviceWorker' in navigator);
+  if (!supported) return { supported: false, denied: false };
+  return { supported: true, denied: Notification.permission === 'denied' };
 }
 
 /** Estado actual — usado para desenhar o botão em settings.html. */
@@ -129,9 +160,15 @@ function isPushEnabled() {
  * pedir de novo a cada página).
  */
 async function refreshPushTokenIfGranted() {
-  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
   const last = parseInt(localStorage.getItem(PUSH_REFRESH_AT_KEY) || '0', 10);
   if (Date.now() - last < 24 * 60 * 60 * 1000) return;
+  // Ronda 187 — antes, depois de terminar sessão e entrar de novo o token local
+  // já não existia, a permissão do Android continuava concedida e nada voltava a
+  // registar o aparelho: deixava de receber push até ir às Definições. Agora, se a
+  // permissão já está concedida (e o utilizador não desactivou de propósito),
+  // regista em silêncio — nunca pede permissão sozinho.
+  if (localStorage.getItem(PUSH_OPTOUT_KEY) === '1') return;
+  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
   try { await _registerToken(); } catch { /* silencioso — não é crítico */ }
 }
 
@@ -156,10 +193,17 @@ function _shouldShowPushPrompt() {
   return true;
 }
 
-function maybePromptPushPermission() {
+async function maybePromptPushPermission() {
   if (document.getElementById('push-prompt')) return; // já visível
-  if (!_shouldShowPushPrompt()) return;
+  if (localStorage.getItem(PUSH_OPTOUT_KEY) === '1') return;
+  const snooze = parseInt(localStorage.getItem(PUSH_SNOOZE_KEY) || '0', 10);
+  if (snooze && Date.now() < snooze) return;
 
+  if (!_shouldShowPushPrompt()) return;
+  _showPushPromptBanner();
+}
+
+function _showPushPromptBanner() {
   const el = document.createElement('div');
   el.id = 'push-prompt';
   el.className = 'push-prompt';
@@ -185,6 +229,7 @@ function maybePromptPushPermission() {
     await requestPushPermission();
   });
   el.querySelector('.push-prompt__btn--dismiss').addEventListener('click', () => {
+    try { localStorage.setItem(PUSH_SNOOZE_KEY, String(Date.now() + 3 * 24 * 60 * 60 * 1000)); } catch {}
     el.remove();
   });
 }

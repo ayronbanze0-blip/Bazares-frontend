@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Core (gestores centrais)
+   SOKOFY — Core (gestores centrais)
    ------------------------------------------------------------
    Isto NÃO substitui o que já existe (Session, initPage, go(),
    toast(), o esquema de overlays/popstate) — liga-se a isso.
@@ -121,7 +121,7 @@ Bazares.Connectivity = (() => {
     if (window.Bazares?.State) Bazares.State.set('online', isOnline);
     listeners.forEach(fn => { try { fn(isOnline); } catch {} });
     if (typeof toast === 'function') {
-      if (!isOnline) toast('Sem ligação à internet. A app vai voltar a funcionar assim que a rede regressar.', 'warn', 6000);
+      if (!isOnline) toast('Sem ligação à internet. A aplicação vai voltar a funcionar assim que a rede regressar.', 'warn', 6000);
       else toast('Ligação à internet recuperada.', 'ok', 2500);
     }
     schedule(); // muda o ritmo de verificação consoante o novo estado
@@ -170,26 +170,145 @@ Bazares.Loading = (() => {
   function start() { count++; emit(); }
   function stop() { count = Math.max(0, count - 1); emit(); }
   function isActive() { return count > 0; }
-  return { start, stop, isActive };
+  // Contador só das navegações entre páginas — é este que acende a barra do topo (ver initLoadingBar).
+  let navCount = 0;
+  const nav = {
+    start() { navCount++; document.dispatchEvent(new CustomEvent('bazares:navloading', { detail: { active: true } })); },
+    stop() { navCount = Math.max(0, navCount - 1); if (navCount === 0) document.dispatchEvent(new CustomEvent('bazares:navloading', { detail: { active: false } })); }
+  };
+  return { start, stop, isActive, nav };
+})();
+
+// ── AVISO DE DEMORA — em vez de deixar a página parada sem dizer nada ──
+// Quando um pedido ao servidor demora (rede fraca, servidor a acordar, repetições automáticas), mostra um
+// aviso discreto e honesto: "a demorar mais que o normal", depois "servidor lento", e a tentativa em curso.
+// Só conta pedidos em primeiro plano (não analytics/presença/etc.) nem uploads grandes (esses têm progresso próprio).
+Bazares.NetSlow = (() => {
+  const live = new Map(); // id -> { t0, attempt, of }
+  let seq = 0, tick = null, el = null;
+  const BG = /(analytics|presence|typing|heartbeat|push|health|track|ping|unread|badge|seen|read-receipt|sync)/i;
+  function ensure() {
+    if (el) return el;
+    el = document.createElement('div');
+    el.id = 'bz-slow';
+    el.setAttribute('role', 'status'); el.setAttribute('aria-live', 'polite');
+    el.style.cssText = 'position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 62px);transform:translateX(-50%) translateY(-12px);width:max-content;' +
+      'max-width:calc(100vw - 28px);box-sizing:border-box;padding:9px 14px;border-radius:14px;display:flex;align-items:center;gap:9px;' +
+      'background:var(--surf,#fff);color:var(--text,#111);border:1px solid var(--brd,#e5e7eb);box-shadow:0 6px 22px rgba(0,0,0,.14);' +
+      'font-size:13px;font-weight:500;line-height:1.35;font-family:inherit;z-index:99998;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease';
+    el.innerHTML = '<span class="spinner spinner-dark" style="width:14px;height:14px;flex:none"></span><span id="bz-slow-txt"></span>';
+    document.body.appendChild(el);
+    return el;
+  }
+  function msg(age, r) {
+    const tent = r && r.attempt > 1 ? ` (tentativa ${r.attempt} de ${r.of})` : '';
+    if (age >= 30) return 'Ainda sem resposta. Verifique a ligação à internet — continuamos a tentar' + tent + '.';
+    if (age >= 15) return 'O servidor está lento ou a acordar. Continuamos a tentar' + tent + ' — pode demorar um pouco mais.';
+    return 'A demorar mais que o normal… a aguardar o servidor' + tent + '.';
+  }
+  function render() {
+    if (!live.size) { hide(); return; }
+    let oldest = null;
+    live.forEach((r) => { if (!oldest || r.t0 < oldest.t0) oldest = r; });
+    const age = (Date.now() - oldest.t0) / 1000;
+    if (age < 6) { hide(); return; }
+    const b = ensure();
+    b.querySelector('#bz-slow-txt').textContent = msg(age, oldest);
+    b.style.opacity = '1'; b.style.transform = 'translateX(-50%) translateY(0)';
+  }
+  function hide() {
+    if (!el) return;
+    el.style.opacity = '0'; el.style.transform = 'translateX(-50%) translateY(-12px)';
+  }
+  function begin(path, opts) {
+    if (!document.body || BG.test(String(path || '')) || (opts && opts.upload)) return 0;
+    const id = ++seq;
+    live.set(id, { t0: Date.now(), attempt: 1, of: 1 });
+    if (!tick) tick = setInterval(render, 1000);
+    return id;
+  }
+  function retry(id, attempt, of) { const r = live.get(id); if (r) { r.attempt = attempt; r.of = of; render(); } }
+  function end(id) {
+    if (!id) return;
+    live.delete(id);
+    if (!live.size) { if (tick) { clearInterval(tick); tick = null; } hide(); } else render();
+  }
+  document.addEventListener('bz:spa-leave', () => { live.clear(); if (tick) { clearInterval(tick); tick = null; } hide(); });
+  return { begin, retry, end };
+})();
+
+// ── PAGE TIMEOUT — timers de página cancelados automaticamente ao sair ──
+// Ronda "revisão final" — bug #4 do relatório: um `setTimeout(() =>
+// location.reload(), 700)` (ou `go(...)`) criado por uma página (ex.:
+// depois de guardar o perfil em profile.html) fica preso no closure
+// dessa execução SPA. Sair da página antes do timer disparar — via
+// navegação SPA para outra página, OU pelo botão físico de voltar do
+// Android — NÃO o cancela sozinho, porque nada no router sabia até
+// agora que esse timer existia. Cenário real: guardar o perfil → cria o
+// timer de 700ms → utilizador toca em "Home" antes disso → 700ms depois
+// a Home recarrega-se sozinha, sem qualquer acção do utilizador para
+// justificar. Encontrado o mesmo padrão em profile.html, my-bazar.html,
+// verify-email.html, checkout.html, register.html, forgot-password.html,
+// settings.html e bazar.html.
+// Bazares.pageTimeout.set(fn, ms) é um substituto directo de setTimeout
+// que se regista aqui e é cancelado automaticamente no lifecycle
+// 'bz:spa-leave' (disparado pelo router em toda a saída de página, SPA
+// ou por botão físico) — usar em qualquer timer cujo efeito só faz
+// sentido se o utilizador ainda estiver na mesma página quando disparar.
+Bazares.pageTimeout = (() => {
+  const active = new Set();
+  document.addEventListener('bz:spa-leave', () => {
+    active.forEach((id) => clearTimeout(id));
+    active.clear();
+  });
+  function set(fn, ms) {
+    const id = setTimeout(() => { active.delete(id); fn(); }, ms);
+    active.add(id);
+    return id;
+  }
+  function clear(id) { active.delete(id); clearTimeout(id); }
+  return { set, clear };
 })();
 
 // Barra fina no topo do ecrã, sem cada página ter de a desenhar —
 // aparece sempre que há pelo menos um pedido de rede em curso.
 (function initLoadingBar() {
-  let bar;
+  // Como o Facebook: a barra só aparece em NAVEGAÇÕES entre páginas (não em cada pedido à API),
+  // só se a navegação demorar mais de ~180 ms (navegações rápidas não mostram nada), avança
+  // devagar até ~85% e completa quando a página chega.
+  let bar, delayTimer = null, trickle = null, hideTimer = null, shown = false;
   function ensureBar() {
     if (bar) return bar;
     bar = document.createElement('div');
     bar.id = 'bz-loading-bar';
-    bar.style.cssText = 'position:fixed;top:0;left:0;height:3px;width:0;background:var(--g-green,#16A34A);z-index:99999;transition:width .3s ease,opacity .3s ease;opacity:0;pointer-events:none';
+    bar.style.cssText = 'position:fixed;top:0;left:0;height:3px;width:0;background:var(--g-green,#16A34A);z-index:99999;transition:width .35s ease,opacity .3s ease;opacity:0;pointer-events:none';
     document.body.appendChild(bar);
     return bar;
   }
-  document.addEventListener('bazares:loading', (ev) => {
+  function begin() {
+    if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
+    if (delayTimer || shown) return;
+    delayTimer = setTimeout(() => {
+      delayTimer = null; shown = true;
+      const b = ensureBar();
+      b.style.transition = 'none'; b.style.width = '0'; b.style.opacity = '1';
+      void b.offsetWidth; b.style.transition = 'width .35s ease,opacity .3s ease';
+      b.style.width = '25%';
+      trickle = setInterval(() => {
+        const w = parseFloat(b.style.width) || 0;
+        if (w < 85) b.style.width = (w + (85 - w) * 0.18) + '%';
+      }, 300);
+    }, 180);
+  }
+  function end() {
+    if (delayTimer) { clearTimeout(delayTimer); delayTimer = null; }   // acabou depressa: nunca chegou a aparecer
+    if (!shown) return;
+    if (trickle) { clearInterval(trickle); trickle = null; }
     const b = ensureBar();
-    if (ev.detail.active) { b.style.opacity = '1'; b.style.width = '70%'; }
-    else { b.style.width = '100%'; setTimeout(() => { b.style.opacity = '0'; b.style.width = '0'; }, 250); }
-  });
+    b.style.width = '100%';
+    hideTimer = setTimeout(() => { b.style.opacity = '0'; shown = false; hideTimer = null; setTimeout(() => { if (!shown) b.style.width = '0'; }, 320); }, 250);
+  }
+  document.addEventListener('bazares:navloading', (ev) => { if (ev.detail.active) begin(); else end(); });
 })();
 
 // memoize: guarda o resultado de uma função pura por argumento — só
@@ -250,11 +369,28 @@ Bazares.RequestCache = (() => {
     return method + ' ' + path + (params ? '?' + new URLSearchParams(params).toString() : '');
   }
 
+  // Ronda 162 — "pré-aquecimento" de USO ÚNICO: um prefetch (ex.: toque num produto) guarda a
+  // resposta no máximo `ttl` ms e o PRIMEIRO pedido igual consome-a e apaga-a. Nunca serve dados
+  // velhos duas vezes (preço/stock são críticos) — só poupa a volta de rede à abertura.
+  const warm = new Map();       // key -> { p: Promise, exp }
+  function prefetch(path, params, fetcher, ttlMs = 15000) {
+    const k = key('GET', path, params);
+    const w = warm.get(k);
+    if (w && w.exp > Date.now()) return;
+    if (inFlight.has(k) || (cache.get(k) && cache.get(k).expiresAt > Date.now())) return;
+    const p = fetcher();
+    warm.set(k, { p, exp: Date.now() + ttlMs });
+    if (warm.size > 12) warm.delete(warm.keys().next().value);
+    p.catch(() => { if (warm.get(k) && warm.get(k).p === p) warm.delete(k); });
+  }
+
   // ttlMs = 0 desliga a cache (só faz a deduplicação de pedidos em voo)
   async function dedupedGet(path, params, fetcher, ttlMs = 0) {
     const k = key('GET', path, params);
     const hit = cache.get(k);
     if (hit && hit.expiresAt > Date.now()) return hit.data;
+    const w = warm.get(k);
+    if (w) { warm.delete(k); if (w.exp > Date.now()) return w.p; }
 
     if (inFlight.has(k)) return inFlight.get(k);
 
@@ -270,9 +406,10 @@ Bazares.RequestCache = (() => {
 
   function invalidate(pathPrefix) {
     for (const k of cache.keys()) if (!pathPrefix || k.includes(pathPrefix)) cache.delete(k);
+    for (const k of warm.keys()) if (!pathPrefix || k.includes(pathPrefix)) warm.delete(k);
   }
 
-  return { dedupedGet, invalidate };
+  return { dedupedGet, invalidate, prefetch };
 })();
 
 // ── RECOVERY MANAGER ────────────────────────────────────────
@@ -338,7 +475,7 @@ Bazares.Breadcrumbs = (() => {
   // o fluxo de autenticação e o visualizador de stories (imersivo,
   // não é uma página de navegação normal).
   const HIDDEN = new Set([
-    'index.html', 'home.html', 'explorar.html', 'chat.html', 'profile.html',
+    'index.html', 'home.html', 'explorar.html', 'chat.html', 'pessoa.html',
     'login.html', 'register.html', 'forgot-password.html', 'verify-email.html',
     'historia.html'
   ]);
@@ -351,29 +488,29 @@ Bazares.Breadcrumbs = (() => {
     'bazar.html':              { label: 'Loja',                     parent: 'bazars.html' },
     'cart.html':               { label: 'Carrinho',                 parent: 'home.html' },
     'checkout.html':           { label: 'Finalizar compra',         parent: 'cart.html' },
-    'my-orders.html':          { label: 'Minhas encomendas',        parent: 'profile.html' },
+    'my-orders.html':          { label: 'Minhas encomendas',        parent: 'pessoa.html' },
     'order-detail.html':       { label: 'Encomenda',                parent: 'my-orders.html' },
-    'wallet.html':             { label: 'Carteira',                 parent: 'profile.html' },
+    'wallet.html':             { label: 'Carteira',                 parent: 'pessoa.html' },
     'wallet-history.html':     { label: 'Histórico',                parent: 'wallet.html' },
-    'favorites.html':          { label: 'Favoritos',                parent: 'profile.html' },
+    'favorites.html':          { label: 'Favoritos',                parent: 'pessoa.html' },
     'notifications.html':      { label: 'Notificações',             parent: 'home.html' },
-    'settings.html':           { label: 'Definições',               parent: 'profile.html' },
+    'settings.html':           { label: 'Definições',               parent: 'pessoa.html' },
     'dashboard.html':          { label: 'Painel',                   parent: 'home.html' },
     'my-products.html':        { label: 'Meus produtos',            parent: 'dashboard.html' },
     'novoproduto.html':        { label: 'Novo produto',             parent: 'my-products.html' },
     'my-bazar.html':           { label: 'Minha loja',               parent: 'dashboard.html' },
     'finance.html':            { label: 'Finanças',                 parent: 'dashboard.html' },
-    'premium.html':            { label: 'Premium',                  parent: 'profile.html' },
-    'referrals.html':          { label: 'Indicações',               parent: 'profile.html' },
+    'premium.html':            { label: 'Premium',                  parent: 'pessoa.html' },
+    'referrals.html':          { label: 'Indicações',               parent: 'pessoa.html' },
     'ranking.html':            { label: 'Ranking',                  parent: 'home.html' },
     'reels.html':              { label: 'Reels',                    parent: 'home.html' },
     'newreels.html':           { label: 'Nova reel',                parent: 'reels.html' },
-    'meufeed.html':            { label: 'Meu feed',                 parent: 'profile.html' },
+    'meufeed.html':            { label: 'Meu feed',                 parent: 'pessoa.html' },
     'anuncios.html':           { label: 'Anúncios',                 parent: 'home.html' },
     'anuncio.html':            { label: 'Anúncio',                  parent: 'anuncios.html' },
     'search.html':             { label: 'Pesquisa',                 parent: 'home.html' },
-    'support.html':            { label: 'Suporte',                  parent: 'profile.html' },
-    'seller-guidelines.html':  { label: 'Regras para vendedores',   parent: 'support.html' },
+    'support.html':            { label: 'Suporte',                  parent: 'pessoa.html' },
+    'seller-guidelines.html':  { label: 'Regras para vender',   parent: 'support.html' },
     'terms.html':              { label: 'Termos de uso',            parent: 'support.html' },
     'privacy.html':            { label: 'Privacidade',              parent: 'support.html' },
     'refund-policy.html':      { label: 'Política de reembolso',    parent: 'support.html' },
@@ -536,11 +673,19 @@ Bazares.Utils.throttle = function throttle(fn, wait = 200) {
 //     onCommit: async () => { await api.delete('/products/123'); } // confirmou (silêncio) — apaga a sério
 //   });
 Bazares.Undo = (() => {
+  // Pendentes: se a pessoa fecha a app ou a manda para segundo plano dentro dos 5 s, o timer pode nunca correr
+  // e o item "apagado" ressuscitava no servidor. Nesse caso confirma-se já (Desfazer deixa de ser possível).
+  const pending = new Set();
+  function flushPending() { Array.from(pending).forEach(fn => fn()); }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushPending(); });
+  window.addEventListener('pagehide', flushPending);
+
   function perform({ message, onUndo, onCommit, timeout = 5000 }) {
     let settled = false;
-    const timer = setTimeout(async () => {
+    const run = async () => {
       if (settled) return;
       settled = true;
+      pending.delete(run);
       try { await onCommit?.(); }
       catch (e) {
         // Falhou a apagar a sério — repõe a UI e avisa, para não ficar
@@ -548,11 +693,14 @@ Bazares.Undo = (() => {
         onUndo?.();
         toast(typeof apiErrorMessage === 'function' ? apiErrorMessage(e) : 'Não foi possível concluir a acção.', 'err');
       }
-    }, timeout);
+    };
+    pending.add(run);
+    const timer = setTimeout(run, timeout);
 
     showToast(message, () => {
       if (settled) return;
       settled = true;
+      pending.delete(run);
       clearTimeout(timer);
       onUndo?.();
     }, timeout);
@@ -833,6 +981,46 @@ Bazares.FilterChips = (() => {
   return { render };
 })();
 
+// ── SCROLL LOCK (partilhado por Modal/Sheet/Sidebar) ─────────────
+// Pedido do Darwin: com qualquer modal ou o menu (sidebar) aberto, o
+// scroll da página por trás tem de ficar mesmo bloqueado — antes só
+// o BottomSheet (painel de filtros) e o sidebar tratavam disto cada
+// um por si; Bazares.Modal (usado por ~60 sítios da app — openModal,
+// confirm(), etc.) nunca tocava em overflow, por isso um dedo a
+// arrastar sobre o fundo escurecido do modal conseguia fazer scroll
+// da página por baixo (o "vazamento" de scroll típico de overlays em
+// mobile). Contador em vez de um simples true/false porque modais
+// podem empilhar (stack:true, ex.: confirm() por cima de outro modal)
+// — só destranca quando a ÚLTIMA camada fechar.
+Bazares.ScrollLock = (() => {
+  let count = 0;
+  function lock() {
+    count++;
+    if (count === 1) {
+      document.documentElement.style.overflow = 'hidden';
+      document.body.classList.add('bz-scroll-locked');
+    }
+  }
+  function unlock() {
+    if (count === 0) return;
+    count--;
+    if (count === 0) {
+      document.documentElement.style.overflow = '';
+      document.body.classList.remove('bz-scroll-locked');
+    }
+  }
+  // Rede de segurança: sair da página (navegação SPA) com algo ainda
+  // "trancado" nunca deve deixar o scroll preso na página seguinte —
+  // mesmo raciocínio do bz:spa-leave já usado por BottomSheet/Modal.
+  function reset() {
+    count = 0;
+    document.documentElement.style.overflow = '';
+    document.body.classList.remove('bz-scroll-locked');
+  }
+  document.addEventListener('bz:spa-leave', reset);
+  return { lock, unlock, reset, get active() { return count > 0; } };
+})();
+
 // ── FILTER BOTTOM SHEET (mobile) ─────────────────────────────
 // Um painel de filtros já existente (ex.: .pfilt-panel) passa a
 // comportar-se como bottom sheet em ecrãs pequenos — fica fixo ao
@@ -844,6 +1032,7 @@ Bazares.BottomSheet = (() => {
     if (!panel) return { open() {}, close() {}, toggle() {} };
     const mq = window.matchMedia('(max-width:680px)');
     let backdrop = null;
+    let locked = false;
 
     function open() {
       panel.classList.add('open');
@@ -854,19 +1043,41 @@ Bazares.BottomSheet = (() => {
           backdrop.onclick = close;
           document.body.appendChild(backdrop);
         }
-        document.body.style.overflow = 'hidden';
+        if (!locked) { locked = true; Bazares.ScrollLock.lock(); }
       }
     }
     function close() {
       panel.classList.remove('open');
       if (backdrop) { backdrop.remove(); backdrop = null; }
-      document.body.style.overflow = '';
+      if (locked) { locked = false; Bazares.ScrollLock.unlock(); }
     }
     function toggle() { panel.classList.contains('open') ? close() : open(); }
 
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && panel.classList.contains('open')) close();
     });
+
+    // Sem isto, navegar para outra página (ex.: tocar num produto) com
+    // este painel ainda aberto deixava `document.body.style.overflow`
+    // preso em 'hidden' para sempre — o router só troca #main, nunca
+    // mexe no body, e "Aplicar"/Escape/toque no fundo eram as ÚNICAS
+    // formas de o desbloquear. Resultado: scroll bloqueado na app
+    // inteira a partir daí, mesmo depois de já se ter saído desta
+    // página. 'bz:spa-leave' é disparado pelo router mesmo antes de
+    // qualquer troca de página (avançar ou voltar) — fecha sempre o
+    // painel nesse momento, tal como já faziam Bazares.Modal e os
+    // outros overlays via registerOverlayCloser.
+    document.addEventListener('bz:spa-leave', close);
+    // Também conta como "camada" para o botão/gesto voltar físico
+    // fechar o painel em vez de sair logo da página — mesmo mecanismo
+    // do Bazares.Modal.
+    if (window.Bazares && Bazares.History && Bazares.History.registerOverlayCloser) {
+      Bazares.History.registerOverlayCloser(
+        'bottom-sheet-' + (panel.id || Math.random().toString(36).slice(2)),
+        () => panel.classList.contains('open'),
+        close
+      );
+    }
     return { open, close, toggle };
   }
   return { enable };
@@ -1021,4 +1232,360 @@ Bazares.ProgressToast = (() => {
     };
   }
   return { create };
+})();
+
+// ══════════════════════════════════════════════════════════════════
+// PERF (ronda 198) — um só MutationObserver partilhado para "nós novos".
+// Antes havia 4 observers independentes em document.body (subtree), vários a correr
+// querySelectorAll de forma síncrona a cada anexo do scroll infinito. Agora os nós
+// adicionados são juntados, sem repetidos nem descendentes de outro nó já na lista, e
+// entregues UMA vez por frame (rAF) aos subscritores — BzAdded.on(fn) com fn(elemento).
+// ══════════════════════════════════════════════════════════════════
+(function () {
+  if (window.BzAdded) return;
+  const subs = [];
+  let pending = new Set(), queued = false, started = false;
+  function flush() {
+    queued = false;
+    const set = pending; pending = new Set();
+    window.BzAdded.flushId = (window.BzAdded.flushId || 0) + 1;
+    const roots = [];
+    set.forEach((n) => {
+      if (!n.isConnected) return;
+      for (let p = n.parentElement; p; p = p.parentElement) if (set.has(p)) return;
+      roots.push(n);
+    });
+    for (const n of roots) for (const fn of subs) { try { fn(n); } catch (e) { /* um subscritor nunca parte os outros */ } }
+  }
+  function start() {
+    if (started || !document.body) return; started = true;
+    new MutationObserver((muts) => {
+      for (const m of muts) for (const n of m.addedNodes) if (n.nodeType === 1) pending.add(n);
+      if (pending.size && !queued) { queued = true; requestAnimationFrame(flush); }
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+  window.BzAdded = { on(fn) { subs.push(fn); start(); } };
+  if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
+})();
+
+// ══════════════════════════════════════════════════════════════════
+// Acessibilidade — <div onclick=...> como botão de teclado
+// ══════════════════════════════════════════════════════════════════
+// Muitos cartões/tiles/linhas clicáveis do app são <div onclick="...">
+// em vez de <button> (27 páginas, ~79 pontos, achado de auditoria
+// Set/2026). Trocar a tag por <button> em cada um exigiria rever
+// caso a caso (muitos têm layout de grid/flex específico que um botão
+// nativo, com o seu estilo próprio, podia partir) — e boa parte destes
+// onclick nem sequer existe no HTML estático: são gerados por JS
+// (innerHTML) com atributos condicionais, por isso também não dava
+// para anotar role/tabindex direito na origem de forma fiável.
+// Em vez disso, esta correcção universal cobre qualquer <div onclick>
+// já no ecrã ou que venha a aparecer (MutationObserver), sem tocar
+// em nenhum template: torna-o focável por Tab e activável com
+// Enter/Espaço, sem alterar nada visualmente.
+(function () {
+  function patch(scope) {
+    scope.querySelectorAll('div[onclick]:not([tabindex])').forEach(el => {
+      el.setAttribute('tabindex', '0');
+      if (!el.hasAttribute('role')) el.setAttribute('role', 'button');
+    });
+  }
+  document.addEventListener('keydown', e => {
+    if ((e.key === 'Enter' || e.key === ' ') &&
+        e.target.matches && e.target.matches('div[onclick]')) {
+      e.preventDefault();
+      e.target.click();
+    }
+  });
+  const onAdded = (n) => {
+    if (n.matches && n.matches('div[onclick]')) patch(n.parentElement || document);
+    else if (n.querySelector) patch(n);
+  };
+  const start = () => { patch(document); window.BzAdded.on(onAdded); };
+  if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
+})();
+
+// ─── Realtime partilhado ─────────────────────────────────────────────
+// Uma só ligação socket.io para as páginas que precisam de eventos do backend
+// (order:updated, stock:updated, product:updated). O chat.html mantém a sua própria.
+// Os subscritores são limpos ao sair da página (SPA); a ligação fica viva.
+Bazares.Realtime = (() => {
+  let socket = null, loading = false;
+  const subs = new Map();      // evento -> Set(handler)
+  const attached = new Set();  // eventos já ligados ao socket
+
+  function attach(ev) {
+    if (!socket || attached.has(ev)) return;
+    attached.add(ev);
+    socket.on(ev, (data) => { (subs.get(ev) || []).forEach((h) => { try { h(data); } catch (e) {} }); });
+  }
+  function connect() {
+    if (socket) return;
+    if (typeof io === 'undefined') {
+      if (loading) return;
+      loading = true;
+      const sc = document.createElement('script');
+      sc.src = 'https://cdn.socket.io/4.7.5/socket.io.min.js';
+      sc.async = true;
+      // se o script carregar mas não definir `io` (rede com filtro, resposta trocada), não volta a pedi-lo sem parar
+      sc.onload = () => { loading = false; if (typeof io !== 'undefined') connect(); };
+      sc.onerror = () => { loading = false; };
+      document.head.appendChild(sc);
+      return;
+    }
+    const token = typeof getAccessToken === 'function' ? getAccessToken() : null;
+    if (!token) return;
+    const base = typeof SOCKET_BASE !== 'undefined' ? SOCKET_BASE : (window.BAZARES_API_BASE || '');
+    try { socket = io(base, { auth: { token }, transports: ['websocket', 'polling'] }); } catch (e) { socket = null; return; }
+    subs.forEach((_, ev) => attach(ev));
+  }
+  const persistent = new Set();
+  function on(ev, handler, opts) {
+    if (opts && opts.persist) persistent.add(handler);
+    if (!subs.has(ev)) subs.set(ev, new Set());
+    subs.get(ev).add(handler);
+    if (socket) attach(ev); else connect();
+    return () => { const set = subs.get(ev); if (set) set.delete(handler); };
+  }
+  document.addEventListener('bz:spa-leave', () => {
+    subs.forEach((set) => set.forEach((h) => { if (!persistent.has(h)) set.delete(h); }));
+  });
+  return { on };
+})();
+
+// ─── Feature flags do backend ────────────────────────────────────────
+// GET /api/app/config diz o que está ligado. Falha => tudo visível (nunca esconde por engano).
+Bazares.Features = (() => {
+  let _p = null;
+  const PAGES = { reels: ['reels.html', 'newreels.html'], communities: ['comunidades.html'], premium: ['premium.html'] };
+  const load = () => _p || (_p = (typeof api !== 'undefined' ? api.get('/app/config', undefined, { global: true }) : Promise.reject())
+    .then((r) => (r && r.data && r.data.features) || {}).catch(() => { _p = null; return {}; }));
+  async function applyToSidebar() {
+    const f = await load();
+    Object.keys(PAGES).forEach((k) => {
+      if (f[k] !== false) return;
+      PAGES[k].forEach((pg) => {
+        document.querySelectorAll('#sidebar .sb-lnk[onclick*="' + pg + '"]').forEach((el) => { el.style.display = 'none'; });
+      });
+    });
+  }
+  return { load, applyToSidebar };
+})();
+
+// ─── Backend como comandante ─────────────────────────────────────────
+// O frontend não decide rótulos, menu nem o que fazer com cada erro: pergunta ao backend
+// (GET /api/app/bootstrap) e obedece. Também escuta `app:command` (o servidor manda agir)
+// e os eventos do manifesto (dizem que dados ficaram obsoletos).
+//   Bazares.Backend.start(user)  · .navigation() · .status(code) · .errorAction(code)
+//   document.addEventListener('bz:invalidate', e => e.detail.keys)  — páginas reagem a chaves
+Bazares.Backend = (() => {
+  let manifest = null, started = false, loading = null;
+
+  const load = () => loading || (loading = (typeof api !== 'undefined' ? api.get('/app/bootstrap', undefined, { global: true }) : Promise.reject())
+    .then((r) => { manifest = (r && r.data) || null; return manifest; })
+    .catch(() => { loading = null; return null; }));
+
+  const fill = (tpl, data) => String(tpl).replace(/\{(\w+)\}/g, (_, k) => (data && data[k] != null ? data[k] : ''));
+
+  function invalidate(keys) {
+    keys = (keys || []).filter(Boolean);
+    if (!keys.length) return;
+    if (window.Bazares && Bazares.Cache && Bazares.Cache.invalidate) { try { Bazares.Cache.invalidate(); } catch (e) {} }
+    if (window.BazaresRouter && BazaresRouter.invalidate) { try { BazaresRouter.invalidate(); } catch (e) {} }
+    document.dispatchEvent(new CustomEvent('bz:invalidate', { detail: { keys }, cancelable: true }));
+  }
+
+  // Anti-loop: o servidor pode repetir um comando (ex.: 'refresh' a cada ligação do socket).
+  // Sem isto, refresh => reload => socket volta a ligar => recebe 'refresh' => reload... sem fim.
+  const COOLDOWN = { refresh: 30000, logout: 30000, navigate: 3000, maintenance: 60000 };
+  function tooSoon(cmd) {
+    const t = cmd && cmd.type, ms = COOLDOWN[t];
+    if (!ms) return false;
+    try {
+      const kT = 'bz_cmd_t_' + t, kI = 'bz_cmd_i_' + t;
+      const last = Number(sessionStorage.getItem(kT) || 0);
+      const lastId = sessionStorage.getItem(kI);
+      if (cmd.id != null && String(cmd.id) === lastId) return true;
+      if (Date.now() - last < ms) return true;
+      sessionStorage.setItem(kT, String(Date.now()));
+      if (cmd.id != null) sessionStorage.setItem(kI, String(cmd.id));
+    } catch (e) {}
+    return false;
+  }
+
+  // Refresh suave: quando o servidor diz "dados obsoletos" (bz:invalidate), a página aberta
+  // volta a carregar-se SÓ se for seguro (não está a escrever, sem modal aberto, separador
+  // visível, página não é editor/chat/checkout) e no máximo 1x a cada 15s.
+  // Uma página pode tratar ela própria: document.addEventListener('bz:invalidate', e => { e.preventDefault(); ... }).
+  const NO_REFRESH = /^(chat|newreels|reels|anuncio|novoproduto|historia|checkout|login|register|forgot-password|settings|nova-comunidade)\.html$/;
+  let rTimer = null, rLast = 0, rStale = false, rEvt = null;
+  function safeToRefresh() {
+    if (document.hidden) return false;
+    const R = window.BazaresRouter;
+    if (!R || !R.currentFile || !R.isSpaPage) return false;
+    const file = R.currentFile();
+    if (!R.isSpaPage(file) || NO_REFRESH.test(file)) return false;
+    if (typeof _bzDirty !== 'undefined' && _bzDirty) return false;
+    const a = document.activeElement;
+    if (a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable)) return false;
+    if (document.body && (document.body.style.overflow === 'hidden' || document.documentElement.style.overflow === 'hidden' || document.body.classList.contains('bz-scroll-locked'))) return false; // modal/sheet aberto
+    return true;
+  }
+  function runSoftRefresh() {
+    rTimer = null;
+    if (rEvt && rEvt.defaultPrevented) { rStale = false; return; } // a página tratou sozinha
+    const wait = 15000 - (Date.now() - rLast);
+    if (wait > 0) { rTimer = setTimeout(runSoftRefresh, wait); return; }
+    if (!safeToRefresh()) { rStale = true; return; }
+    rStale = false; rLast = Date.now();
+    const y = window.scrollY, url = location.pathname + location.search;
+    Promise.resolve(BazaresRouter.navigate(url, { replace: true }))
+      .then(() => window.scrollTo(0, y)).catch(() => {});
+  }
+  function scheduleSoftRefresh(e) {
+    rEvt = e || rEvt;
+    clearTimeout(rTimer);
+    rTimer = setTimeout(runSoftRefresh, 1500);
+  }
+  document.addEventListener('bz:invalidate', scheduleSoftRefresh);
+  // Ficou pendente porque o utilizador estava a escrever / separador em 2º plano: retoma quando livre.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && rStale) scheduleSoftRefresh(); });
+  document.addEventListener('focusout', () => { if (rStale) setTimeout(() => { if (rStale) scheduleSoftRefresh(); }, 600); });
+
+  function runCommand(cmd) {
+    if (tooSoon(cmd)) return;
+    const t = cmd && cmd.type, p = (cmd && cmd.payload) || {};
+    if (t === 'invalidate') return invalidate(p.keys || ['*']);
+    if (t === 'toast') return typeof toast === 'function' && toast(p.message || '', p.kind || 'ok');
+    if (t === 'navigate') return typeof go === 'function' && /^[a-z0-9-]+\.html/i.test(p.to || '') && go(p.to);
+    if (t === 'refresh') { invalidate(['*']); return location.reload(); }
+    if (t === 'maintenance') return typeof toast === 'function' && toast(p.message || 'Manutenção em curso. Pode haver lentidão.', 'warn', 8000);
+    if (t === 'logout') return typeof doLogout === 'function' && doLogout({ confirm: false });
+  }
+
+  function wire() {
+    if (started || !window.Bazares || !Bazares.Realtime) return;
+    started = true;
+    Bazares.Realtime.on('app:command', runCommand, { persist: true });
+    Object.keys((manifest && manifest.events) || {}).forEach((ev) => {
+      Bazares.Realtime.on(ev, (data) => {
+        const rule = manifest.events[ev] || {};
+        invalidate((rule.invalidate || []).map((k) => fill(k, data)));
+      }, { persist: true });
+    });
+  }
+
+  return {
+    async start(user) {
+      if (!user) return null;
+      const m = await load();
+      if (m) wire();
+      return m;
+    },
+    navigation: () => (manifest && manifest.navigation && manifest.navigation.length ? manifest.navigation : null),
+    status: (code) => (manifest && manifest.orderStatuses && manifest.orderStatuses[code]) || null,
+    errorAction: (code) => (manifest && manifest.errorActions && manifest.errorActions[code]) || null,
+    run: runCommand
+  };
+})();
+
+/* ─── Acessibilidade: onclick em elementos que NÃO são div/botão/link ────────
+   Complementa o bloco dos <div onclick> acima (que já trata das divs, incl.
+   Enter/Espaço): cobre span, li, article, img, section… Dá-lhes role,
+   tabindex e Enter/Espaço (TalkBack e teclado). Só toca em elementos sem
+   role e sem descendentes interactivos; nada muda visualmente. */
+(function () {
+  const SEL = '[onclick]:not(div):not(button):not(a):not(input):not(select):not(textarea):not([role]):not([tabindex])';
+  const INNER = 'button,a,input,select,textarea,[role="button"],[role="link"]';
+  function enhance(el) {
+    if (!el || el.nodeType !== 1 || el.querySelector(INNER)) return;
+    el.setAttribute('role', 'button');
+    el.setAttribute('tabindex', '0');
+    if (!el.hasAttribute('aria-label') && !(el.textContent || '').trim() && el.getAttribute('title')) el.setAttribute('aria-label', el.getAttribute('title'));
+  }
+  function scan(root) {
+    if (!root || root.nodeType !== 1) return;
+    if (root.matches && root.matches(SEL)) enhance(root);
+    root.querySelectorAll && root.querySelectorAll(SEL).forEach(enhance);
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const el = e.target;
+    if (!el || el.getAttribute('role') !== 'button' || /^(DIV|BUTTON|A|INPUT|TEXTAREA|SELECT)$/.test(el.tagName)) return;
+    if (!el.hasAttribute('onclick')) return;
+    e.preventDefault();
+    el.click();
+  });
+  function init() {
+    scan(document.body);
+    window.BzAdded.on(scan);
+  }
+  if (document.body) init(); else document.addEventListener('DOMContentLoaded', init);
+})();
+
+// ── BODY GUARD (Ronda 208) ───────────────────────────────────
+// Regra inquebrável da identidade: o <body> nunca fica "partido" (scroll preso, página alargada, classes de
+// outro ecrã). A limpeza ao navegar já existe no spa-router; isto cobre o que ele não vê — voltar do
+// fundo (Android/iOS), restauro da cache de páginas (pageshow) e fim de navegação — e só mexe no que é
+// DEFINITIVAMENTE velho: sem modal/gaveta/menu/Reels abertos. Se houver dúvida, não toca em nada.
+// Também detecta a causa nº 1 de "body partido" (página mais larga que o ecrã) e regista QUAL elemento a
+// alarga (window.__bzWide + aviso na consola + Sentry), para se corrigir em vez de esconder com overflow-x.
+Bazares.BodyGuard = (() => {
+  let wideFor = '';
+  function file() {
+    try { return (window.BazaresRouter && BazaresRouter.currentFile && BazaresRouter.currentFile()) || ''; } catch (_) { return ''; }
+  }
+  function heal() {
+    const b = document.body, h = document.documentElement;
+    if (!b) return;
+    const f = file(), cl = b.classList;
+    if (f && f !== 'index.html' && cl.contains('pg-welcome')) cl.remove('pg-welcome');
+    if (f && f !== 'reels.html' && cl.contains('reels-fullscreen')) cl.remove('reels-fullscreen');
+    const open = (Bazares.ScrollLock && Bazares.ScrollLock.active) || cl.contains('sidebar-open') || cl.contains('pp-open') ||
+      cl.contains('reels-fullscreen') || document.querySelector('.modal-bd,.drawer-bd,.sheet-bd');
+    if (open) return;
+    if (b.style.overflow) b.style.overflow = '';
+    if (h.style.overflow) h.style.overflow = '';
+    if (b.style.position === 'fixed') {
+      const top = parseInt(b.style.top || '0', 10) || 0;
+      b.style.position = ''; b.style.top = ''; b.style.width = '';
+      if (top) window.scrollTo(0, -top);
+    }
+    cl.remove('bz-scroll-locked');
+  }
+  function findWide() {
+    const vw = window.innerWidth + 1, hit = [];
+    const all = document.body ? document.body.getElementsByTagName('*') : [];
+    for (let i = 0; i < all.length && i < 4000 && hit.length < 3; i++) {
+      const el = all[i];
+      if (el.closest && el.closest('[style*="overflow-x"],.scroll-x,.hs,.tabs-scroll')) continue;
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && r.right > vw && getComputedStyle(el).position !== 'fixed') hit.push(el);
+    }
+    return hit;
+  }
+  function checkWide() {
+    const h = document.documentElement;
+    // html/body têm overflow-x:clip (rede de segurança que CORTA o excesso): por isso mede-se o body, não só o html
+    if (!h || Math.max(h.scrollWidth, document.body ? document.body.scrollWidth : 0) <= window.innerWidth + 1) return;
+    const key = location.pathname;
+    if (wideFor === key) return;
+    wideFor = key;
+    const els = findWide();
+    const info = { page: key, vw: window.innerWidth, sw: Math.max(h.scrollWidth, document.body.scrollWidth),
+      els: els.map(e => (e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).slice(0, 2).join('.') : ''))) };
+    window.__bzWide = info;
+    try { console.warn('[body-wide] a página é mais larga que o ecrã', info); } catch (_) {}
+    try { window.Sentry && window.Sentry.captureMessage && window.Sentry.captureMessage('body-wide ' + key, { level: 'warning', extra: info }); } catch (_) {}
+  }
+  function later(fn, ms) { setTimeout(fn, ms); }
+  function idle(fn) {
+    try { if (window.requestIdleCallback) { window.requestIdleCallback(fn, { timeout: 3000 }); return; } } catch (_) {}
+    setTimeout(fn, 0);
+  }
+  document.addEventListener('bazares:spanavigate', () => { later(heal, 250); later(() => idle(checkWide), 1200); });
+  window.addEventListener('pageshow', (e) => { if (e.persisted) later(heal, 100); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) later(heal, 150); });
+  document.addEventListener('bz:resume', () => later(heal, 150));
+  return { heal, checkWide };
 })();

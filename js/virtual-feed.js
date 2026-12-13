@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Virtual Feed (windowing de DOM)
+   SOKOFY — Virtual Feed (windowing de DOM)
    ------------------------------------------------------------
    Scroll infinito só ADICIONA elementos — num feed longo (100+
    publicações), o browser acaba com milhares de nós DOM vivos ao

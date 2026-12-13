@@ -1,9 +1,9 @@
 /* ============================================================
-   BAZARES — Offline Store (IndexedDB)
+   SOKOFY — Offline Store (IndexedDB)
    ------------------------------------------------------------
    Guarda a ÚLTIMA resposta boa de cada endpoint GET importante
    (feed da Home, produtos, categorias, perfil da loja) para que,
-   sem rede, a app mostre "estás a ver dados guardados" em vez de
+   sem rede, a app mostre "está a ver dados guardados" em vez de
    um ecrã de erro vazio. Não é sincronização bidireccional nem
    fila de escrita offline (isso fica para uma fase seguinte,
    quando fizer sentido para acções como comentar/reagir offline)

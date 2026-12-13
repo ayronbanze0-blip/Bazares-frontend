@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Analytics centralizado
+   SOKOFY — Analytics centralizado
    ------------------------------------------------------------
    Um único módulo, um único vocabulário de eventos, em toda a
    app (55 páginas). Objectivo: parar de reconstruir métricas a

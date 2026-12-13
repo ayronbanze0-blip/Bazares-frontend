@@ -1,5 +1,5 @@
 /* ============================================================
-   BAZARES — Action Queue (sincronização em segundo plano)
+   SOKOFY — Action Queue (sincronização em segundo plano)
    ------------------------------------------------------------
    Nota honesta sobre o que isto É e o que NÃO é: a Background
    Sync API do browser (`registration.sync`) permite que o
