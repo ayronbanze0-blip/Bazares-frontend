@@ -1,0 +1,211 @@
+/* ═══ Identidade da Home — aplicada às páginas principais ═══════════════
+   A Home é a referência: cartões brancos de 20px com borda fina e sombra
+   suave, ícones em quadrados com gradiente (rosa, roxo, azul, laranja),
+   cartão-herói roxo (como a carteira da Home), títulos de secção com
+   círculo verde, verde da marca nos botões/separadores.
+   Tudo em tokens do tema (claro/escuro). Só telemóvel/tablet (<900px). */
+:root{
+  --hid-card-r:20px;
+  --hid-card-b:1px solid var(--brd);
+  --hid-card-sh:0 4px 12px -8px rgba(17,24,39,.25);
+  --hid-hero:radial-gradient(120% 90% at 100% -10%,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 55%),linear-gradient(135deg,#7c3aed,#4c1d95);
+  --hid-hero-sh:0 10px 20px -12px rgba(76,29,149,.7);
+  --hid-rose:linear-gradient(135deg,#fb7185,#e11d48);
+  --hid-purple:linear-gradient(135deg,#8b5cf6,#6d28d9);
+  --hid-blue:linear-gradient(135deg,#3b82f6,#1d4ed8);
+  --hid-orange:linear-gradient(135deg,#fb923c,#ea580c);
+  --hid-cyan:linear-gradient(135deg,#22d3ee,#0e7490);
+  --hid-green:linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54));
+}
+@media(max-width:899px){
+  /* Cartões = cartões da Home */
+  .card,.pf-card,.wx-panel,.wx-box,.wx-card:not(.wx-hero),.p-card,.exp-store-card,.xp-cat,.xp-pc,.xp-tr{
+    border-radius:var(--hid-card-r);border:var(--hid-card-b);box-shadow:var(--hid-card-sh)}
+  .p-card,.xp-pc,.xp-tr{border-radius:18px}
+
+  /* Atalhos coloridos (Perfil) — igual aos atalhos da Home */
+  .qa-grid .qa-tile{background:var(--surf);border:var(--hid-card-b);border-radius:var(--hid-card-r);box-shadow:var(--hid-card-sh);
+    flex-direction:column;align-items:flex-start;gap:10px;padding:12px;min-height:84px}
+  /* Utilitárias (Perfil, Carteira, Painel): um só tom — o verde da marca em fundo suave.
+     A cor forte fica para a acção principal e para estados (aviso/erro). */
+  .qa-tile .qa-tile-ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:var(--grn-bg)!important;color:var(--b-700)!important;box-shadow:none}
+  .qa-tile .qa-tile-ico svg{width:20px;height:20px;stroke:currentColor;color:inherit}
+  .pf-row-ico{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--grn-bg);color:var(--b-700);flex:none}
+  .pf-row-ico svg{stroke:currentColor;color:inherit}
+  .pf-section-title{font-family:var(--f-display);font-weight:var(--fw-bold)}
+
+  /* Carteira — cartão-herói roxo da Home + acções em quadrados com gradiente */
+  .wx-card{background:var(--hid-hero)!important;box-shadow:var(--hid-hero-sh)!important;border:0!important;color:#fff}
+  .wx-card .wx-label,.wx-card .wx-sm{color:rgba(255,255,255,.85)}
+  .wx-act{background:var(--surf);border:var(--hid-card-b);border-radius:var(--hid-card-r);box-shadow:var(--hid-card-sh)}
+  .wx-act-i{width:38px;height:38px;border-radius:14px;display:grid;place-items:center;
+    color:var(--b-700)!important;background:var(--grn-bg)!important;box-shadow:none}
+  .wx-act-i svg{stroke:currentColor;color:inherit}
+  .wx-acts .wx-act:nth-child(1) .wx-act-i{background:var(--g-green)!important;color:#fff!important;box-shadow:0 8px 14px -8px rgba(var(--ac-0-160-50-rgb),0.6)}
+
+  /* Títulos de secção com círculo verde (como na Home) */
+  .xp-head-ico{width:26px;height:26px;border-radius:50%;background:var(--g-green,var(--hid-green));display:grid;place-items:center;flex:0 0 auto}
+  .xp-head-ico svg{width:15px;height:15px;stroke:#fff;color:#fff}
+  .xp-head-ico svg path[fill^="url"],.xp-head-ico svg:not([stroke]) path:not([stroke]){fill:#fff}
+  .xp-head-ico svg [stroke]{stroke:#fff}
+
+  /* Chat */
+  .chat-sidebar-hd{font-family:var(--f-display);font-weight:var(--fw-bold)}
+  .chat-filter-tab{border-radius:999px}
+  .chat-filter-tab.on{background:var(--g-green);color:#fff;border-color:transparent;box-shadow:0 6px 12px -8px rgba(var(--ac-0-160-50-rgb),0.6)}
+
+  /* ── Resto das páginas ─────────────────────────────────────────── */
+  /* Separadores = separadores da Home/Explorar (pílulas, activo a verde) */
+  body .mf-tabs{background:none!important;padding:0!important;gap:6px;max-width:none;margin:12px 0!important;border:0!important;box-shadow:none!important}
+  body .mf-tabs .mf-tab{border:var(--hid-card-b)!important;border-radius:999px!important;background:var(--surf)!important;color:var(--t2)!important;min-height:38px;font-weight:var(--fw-semibold);box-shadow:none}
+  body .mf-tabs .mf-tab.active{background:linear-gradient(135deg,var(--b-500) 0%,var(--b-700) 100%)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 8px 18px -8px rgba(var(--ac-0-160-50-rgb),0.55)}
+  .hm-tabs{gap:6px;border-bottom:0;padding-bottom:2px}
+  .hm-tab{padding:0 14px;min-height:38px;display:inline-flex;align-items:center;border:var(--hid-card-b);border-radius:999px;background:var(--surf);margin-bottom:0}
+  .hm-tab.on{background:linear-gradient(135deg,var(--b-500) 0%,var(--b-700) 100%);color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px rgba(var(--ac-0-160-50-rgb),0.55)}
+  .hm-tab.on small{color:rgba(255,255,255,.85)}
+  .srch-tabs>*,.srch-quickfilts>*{border-radius:999px}
+
+  /* Cartões das páginas "hm" (pedidos, definições, convites, carrinho) */
+  .hm-rows,.hm-card,.hm-order,.hm-summary,.stat,.cart-item,.cart-summary,.baz-card,.link-box,.code-box{
+    border-radius:var(--hid-card-r);box-shadow:var(--hid-card-sh)}
+  .hm-order{border:var(--hid-card-b);padding:14px;margin-bottom:12px;background:var(--surf)}
+  .hm-rows,.hm-card{border:var(--hid-card-b)}
+  .hm-head h1{font-weight:var(--fw-bold)}
+  .hm-group-title{color:var(--text);font-family:var(--f-display);font-weight:var(--fw-bold);font-size:var(--fs-body-sm)}
+  .stat .val{font-family:var(--f-display);font-weight:var(--fw-bold);color:var(--b-700)}
+  [data-theme="dark"] .stat .val{color:var(--b-400)}
+  .cart-summary,.cart-item{background:var(--surf);border:var(--hid-card-b)}
+  .sh h2,.hm-head h1,.pg-hero h1{font-family:var(--f-display)}
+
+  /* Mais funções: botões em pílulas da Home */
+  #mx-tabs .btn,#mx-menu .btn{border-radius:999px}
+  #mx-menu .btn-ghost{background:var(--surf);border:var(--hid-card-b);box-shadow:var(--hid-card-sh)}
+
+  /* Estados vazios com o círculo verde da Home */
+  .empty-ico{background:rgba(var(--ac-34-197-94-rgb),0.12);color:var(--b-700)}
+}
+
+/* ═══ IDENTIDADE ÚNICA — regras globais (todas as páginas, todos os tamanhos) ═══
+   Fonte única da identidade: os tokens --hid-* no topo deste ficheiro.
+   Regra: o mesmo componente tem o mesmo aspecto em qualquer página.
+     • Cartão-herói (carteira, saldo, Premium) = roxo --hid-hero
+     • Páginas de utilidade (Perfil, Carteira, Painel): ícones num só tom —
+       verde suave da marca; a acção principal em verde cheio. Sem arco-íris.
+       (O gradiente por papel rosa/roxo/azul/laranja fica só na Home e no Explorar.)
+     • Verde da marca = botões, separadores, estados activos, FAB
+     • Cores de estado (vermelho/âmbar/verde) só para estados, nunca decoração */
+.hp-wallet,.dx-card,body .hm .dx-card,.wx-card:not(.wx-hero),body .hm .wx-card,
+.wallet-card,body.ui-v2 .wallet-card,.pm2-hero,.prem-hero{
+  background-color:#6d28d9!important;background-image:var(--hid-hero)!important;
+  box-shadow:var(--hid-hero-sh)!important;border:0!important;color:#fff}
+.dx-card{border-radius:var(--hid-card-r)}
+.dx-pill.main,.hp-wallet-add{color:#5b21b6}
+.pm2-btn--solid{color:#5b21b6}
+.pm2-hero .pm2-btn--ghost{background:rgba(255,255,255,.16)}
+
+/* Atalhos do Painel = atalhos da Home */
+.dx-act{border-radius:var(--hid-card-r);border:var(--hid-card-b);box-shadow:var(--hid-card-sh);background:var(--surf)}
+.dx-act.main{background:var(--surf);border:var(--hid-card-b)}
+.dx-act .dx-act-i{width:38px;height:38px;border-radius:14px;color:var(--b-700)!important;
+  background:var(--grn-bg)!important;box-shadow:none}
+.dx-act .dx-act-i svg{stroke:currentColor;color:inherit}
+.dx-act.main .dx-act-i{background:var(--g-green)!important;color:#fff!important;box-shadow:0 8px 14px -8px rgba(var(--ac-0-160-50-rgb),0.6)}
+
+/* "Mais funções": cartões como o resto da app (antes eram botões soltos) */
+#mx-menu{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px!important}
+#mx-menu .btn{justify-content:flex-start;text-align:left;white-space:normal;line-height:1.25;min-height:54px;padding:10px 14px;
+  border-radius:var(--hid-card-r);border:var(--hid-card-b);background:var(--surf);color:var(--text);box-shadow:var(--hid-card-sh)}
+#mx-menu .btn.btn-dark{background:var(--g-green);color:#fff;border-color:transparent;box-shadow:0 6px 12px -8px rgba(var(--ac-0-160-50-rgb),0.6)}
+@media(min-width:700px){#mx-menu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Atalhos da Home no tema escuro: mantêm o gradiente por papel (antes ficavam
+   monocromáticos e diferentes do Painel/Carteira). Especificidade alta de propósito
+   para ganhar às regras escuras inline da home.html. */
+:root[data-theme="dark"] .qg4 .q1 s,:root[data-theme="dark"] .qg2 .q1 s{background:var(--hid-rose)}
+:root[data-theme="dark"] .qg4 .q2 s,:root[data-theme="dark"] .qg2 .q2 s{background:var(--hid-purple)}
+:root[data-theme="dark"] .qg4 .q3 s,:root[data-theme="dark"] .qg2 .q3 s{background:var(--hid-blue)}
+:root[data-theme="dark"] .qg4 .q4 s,:root[data-theme="dark"] .qg2 .q4 s{background:var(--hid-cyan)}
+:root[data-theme="dark"] .qg4 .q5 s,:root[data-theme="dark"] .qg2 .q5 s{background:var(--hid-orange)}
+:root[data-theme="dark"] .qg4 .q s svg,:root[data-theme="dark"] .qg2 .q s svg{stroke:#fff;color:#fff}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .qg4 .q1 s,:root:not([data-theme="light"]) .qg2 .q1 s{background:var(--hid-rose)}
+  :root:not([data-theme="light"]) .qg4 .q2 s,:root:not([data-theme="light"]) .qg2 .q2 s{background:var(--hid-purple)}
+  :root:not([data-theme="light"]) .qg4 .q3 s,:root:not([data-theme="light"]) .qg2 .q3 s{background:var(--hid-blue)}
+  :root:not([data-theme="light"]) .qg4 .q4 s,:root:not([data-theme="light"]) .qg2 .q4 s{background:var(--hid-cyan)}
+  :root:not([data-theme="light"]) .qg4 .q5 s,:root:not([data-theme="light"]) .qg2 .q5 s{background:var(--hid-orange)}
+}
+
+/* ═══ Verde só para acções e estados activos ═══════════════════════════
+   Decoração (ícones de título, linhas de menu, cartão de publicar) usa as
+   cores por papel da identidade — não o verde da marca. */
+.sec-ico{background:var(--hid-purple)!important}
+.sec-ico--rose{background:var(--hid-rose)!important}
+.sec-ico--purple{background:var(--hid-purple)!important}
+.sec-ico--orange{background:var(--hid-orange)!important}
+.sec-ico--blue{background:var(--hid-blue)!important}
+.sec-ico--cyan{background:var(--hid-cyan)!important}
+.xp-head-ico.xp-head-ico--orange{background:var(--hid-orange)!important}
+.xp-head-ico.xp-head-ico--rose{background:var(--hid-rose)!important}
+.xp-head-ico.xp-head-ico--purple{background:var(--hid-purple)!important}
+.xp-head-ico.xp-head-ico--blue{background:var(--hid-blue)!important}
+
+/* Perfil: linhas do menu — todas com o mesmo tom; vermelho só em "Sair" */
+body .pf-row .pf-row-ico{background:var(--grn-bg)!important;color:var(--b-700)!important;box-shadow:none}
+body .pf-row .pf-row-ico svg{stroke:currentColor!important;color:inherit!important}
+body .pf-row.danger .pf-row-ico{background:var(--red-bg)!important;color:var(--red)!important}
+
+/* Cartão "O que está a vender hoje": neutro, os 3 botões já têm cor própria */
+.hp-compose{background:var(--surf)!important;border:var(--hid-card-b)!important;box-shadow:var(--hid-card-sh)!important}
+.hp-act--prod{background:linear-gradient(150deg,#eaf1fe,#cfdffa)!important}
+.hp-act--prod svg{background:var(--hid-blue)!important}
+:root[data-theme="dark"] .hp-act--prod{background:linear-gradient(150deg,#16203a,#1b2d4a)!important}
+
+/* ═══ Utilidade sóbria: Carteira, Painel, Perfil ═══════════════════════════
+   Avisos da carteira: cartão neutro igual aos outros; só o círculo do ícone
+   leva a cor do estado (verde = info, âmbar = atenção, vermelho = erro). */
+body .hm .wx-note{background:var(--surf);border:1px solid var(--brd);box-shadow:none}
+body .hm .wx-note .wx-note-i,body .hm .wx-note.info .wx-note-i{background:var(--grn-bg);color:var(--b-700)}
+body .hm .wx-note.warn .wx-note-i{background:rgba(245,158,11,.14);color:var(--a-600)}
+body .hm .wx-note.err{border-color:rgba(239,68,68,.35)}
+body .hm .wx-note.err .wx-note-i{background:var(--red-bg);color:var(--red)}
+body .hm .wx-note .wx-note-i.bare{background:none}
+body .hm .wx-pill{background:var(--b-600)}
+body .hm .wx-note.warn .wx-pill{background:var(--a-600)}
+
+/* Painel: contentores com os mesmos raios/sombra dos cartões da Home */
+body .hm .dx-box,body .hm .dx-panel,body .hm .dx-note{border-radius:var(--hid-card-r);box-shadow:var(--hid-card-sh)}
+body .hm .dx-stat,body .hm .dx-act{border-radius:16px;box-shadow:var(--hid-card-sh)}
+/* "Ver todas" como ligação de texto, não como botão com contorno */
+body .hm .dx-link{border:0;background:none;min-height:32px;padding:0 2px;color:var(--b-700);font-weight:700}
+:root[data-theme="dark"] body .hm .dx-link{color:var(--b-400)}
+body .hm .dx-h h2{font-family:var(--f-display);font-weight:var(--fw-bold);font-size:15px}
+
+/* Meu Bazar: métricas num só tom (eram verde/azul/âmbar misturados) */
+.mb-metric .mb-metric-ico{background:var(--grn-bg)!important;color:var(--b-700)!important}
+
+/* Tema escuro: ícones suaves em verde claro (o 700 fica pouco legível) */
+:root[data-theme="dark"] .qa-tile .qa-tile-ico,
+:root[data-theme="dark"] .pf-row-ico,
+:root[data-theme="dark"] body .pf-row .pf-row-ico,
+:root[data-theme="dark"] .wx-act:not(:nth-child(1)) .wx-act-i,
+:root[data-theme="dark"] .dx-act:not(.main) .dx-act-i,
+:root[data-theme="dark"] .mb-metric .mb-metric-ico,
+:root[data-theme="dark"] body .hm .wx-note:not(.warn):not(.err) .wx-note-i{color:var(--b-400)!important}
+:root[data-theme="dark"] body .pf-row.danger .pf-row-ico{color:var(--red)!important}
+
+/* ═══ Camada profissional (v214) — só acabamento, sem mexer em layout ═══
+   Rótulos em minúsculas normais (sem MAIÚSCULAS espaçadas), números
+   tabulares, hierarquia tipográfica única e foco visível. */
+body .pf-section-title,body #view .pf-section-title,.hm-group-title{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-weight:700!important;color:var(--t2)!important;margin:20px 2px 8px}
+.hm-head h1,.dx-head h1,.pg-head h1{font-family:var(--f-display);letter-spacing:-.02em;font-weight:700}
+.hm-head p,.dx-head p{color:var(--t3);font-size:14px;margin-top:2px}
+.wx-card,.dx-stat,.mf-hero-stat,.xp-pc,.pfc-ring span,.fr-tab small{font-variant-numeric:tabular-nums}
+.hm-rows,.hm-rows-in,.fr-row,.dx-stat,.dx-note,.wx-note,.mf-tab{border-radius:16px}
+.hm-row,.fr-row,.pf-row,.wx-act,.qa-tile,.mf-tab,.xp-tab,.fr-tab,.ps-tab{-webkit-tap-highlight-color:transparent}
+.hm-row:focus-visible,.fr-row:focus-visible,.pf-row:focus-visible,.wx-act:focus-visible,.qa-tile:focus-visible,.mf-tab:focus-visible,.xp-tab:focus-visible,.fr-tab:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--b-600,#00a032);outline-offset:2px}
+.hm-row+.hm-row{border-top:1px solid var(--brd)}
+.dx-note-t,.wx-note-t{font-weight:700}
+.dx-note,.wx-note{border:1px solid var(--brd);box-shadow:none}
+.empty h3{font-family:var(--f-display);font-weight:700;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){.hm-row,.fr-row,.pf-row,.wx-act,.qa-tile{transition:none!important}}

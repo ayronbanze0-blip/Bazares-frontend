@@ -1,0 +1,234 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Hero da landing (index.html) — ronda 141
+   • fundo "branco escuro" (cinzento-gelo, tipo Facebook) com cartões brancos por cima
+   • tipografia clara: título escuro Sora 800, apoio Inter 600 em --t4
+   • ícones SEM bolhas/fundos (só traço)
+   • o próprio app fala: histórias + publicação com produto, cortado a desvanecer
+   • só tokens (--b-*, --text, --surf …): segue o acento e o tema escuro
+   Só toca no hero e no topbar da landing (body.pg-landing).
+   ═══════════════════════════════════════════════════════════════════ */
+
+.hero.hero--light{
+  --hv-bg:#F0F2F5;
+  --hv-card:#FFFFFF;
+  --hv-line:rgba(15,23,42,.08);
+  --hv-shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px -14px rgba(15,23,42,.28);
+}
+:root[data-theme="dark"] .hero.hero--light{
+  --hv-bg:var(--surf2,#1B1C21);
+  --hv-card:var(--surf,#141519);
+  --hv-line:rgba(255,255,255,.08);
+  --hv-shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.7);
+}
+
+/* — base: sem altura forçada, sem camadas decorativas — */
+body .hero.hero--app.hero--light{min-height:0!important;background:var(--hv-bg);color:var(--text);margin-bottom:0}
+body .hero.hero--app.hero--light .hero-bg{background:var(--hv-bg);filter:none}
+body .hero.hero--app.hero--light .hero-flag,
+body .hero.hero--app.hero--light .hero-glow-green,
+body .hero.hero--app.hero--light .hero-glow-gold,
+body .hero.hero--app.hero--light .hero-glow-terra,
+body .hero.hero--app.hero--light .hero-dots{display:none}
+
+body .hero.hero--app.hero--light .hero-content{
+  position:relative!important;left:auto;right:auto;top:auto!important;bottom:auto!important;
+  display:flex;flex-direction:column;align-items:stretch;gap:18px;
+  max-width:560px;margin:0 auto;color:var(--text);
+  padding:calc(var(--tb-h,56px) + 12px) 18px 22px!important;
+}
+
+/* — topbar da landing: texto escuro sobre o branco-escuro — */
+body.pg-landing #topbar{color:var(--text)}
+body.pg-landing .tb-logo-tagline{display:none}
+body.pg-landing .tb-logo-name{color:var(--text)}
+body.pg-landing .tb-logo-name span{color:var(--b-600)}
+[data-theme=dark] body.pg-landing .tb-logo-name span,
+body.pg-landing[data-theme=dark] .tb-logo-name span{color:var(--b-400)}
+body.pg-landing .tb-btn,body.pg-landing #topbar .tb-btn{color:var(--text);background:transparent!important}
+@media (hover:hover){body.pg-landing #topbar .tb-btn:hover{background:rgba(15,23,42,.06)!important;color:var(--text)}}
+body.pg-landing #topbar .tb-btn:active{background:rgba(15,23,42,.08)!important}
+body.pg-landing #topbar .btn-ghost{color:var(--text)!important;border-color:var(--brd2)!important;background:transparent}
+body.pg-landing .tb-div{background:var(--brd2)}
+body.pg-landing #topbar .btn-terra{background:var(--b-500);color:var(--ac-8-36-15,#07210F);border:0;box-shadow:none}
+
+/* — texto: poucas palavras, bem legíveis — */
+body .hero.hero--app.hero--light .hx-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin:0;padding:0;
+  background:none;border:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;
+  font-size:13px;font-weight:600;line-height:1;color:var(--t4);letter-spacing:0;
+}
+body .hero.hero--app.hero--light .hx-eyebrow b{font-weight:600;color:var(--t4)}
+body .hero.hero--app.hero--light .hx-flag{border-radius:2px;box-shadow:0 0 0 1px var(--hv-line)}
+
+body .hero.hero--app.hero--light .hv-copy{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+body .hero.hero--app.hero--light .hx-title{
+  font-family:var(--f-display);font-size:clamp(32px,9.4vw,40px);line-height:1.08;font-weight:800;
+  letter-spacing:-.025em;margin:0;color:var(--text);text-shadow:none;
+}
+body .hero.hero--app.hero--light .hx-title em{
+  font-style:normal;color:var(--text);text-shadow:none;
+  background:linear-gradient(transparent 62%,color-mix(in srgb,var(--b-500) 38%,transparent) 62% 92%,transparent 92%);
+  padding:0 2px;margin:0 -2px;
+}
+
+/* três pilares numa linha — ícone solto, sem bolha */
+body .hero.hero--app.hero--light .hx-pillars{
+  display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;margin:0;
+  font-size:15px;font-weight:600;line-height:1.2;color:var(--t4);max-width:none;
+}
+body .hero.hero--app.hero--light .hx-pillars span{display:inline-flex;align-items:center;gap:7px}
+body .hero.hero--app.hero--light .hx-pillars svg{flex:none;width:18px;height:18px;color:var(--b-700);background:none;border-radius:0}
+:root[data-theme="dark"] .hero.hero--light .hx-pillars svg{color:var(--b-400)}
+
+/* — botões — */
+body .hero.hero--app.hero--light .hx-cta{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;width:100%;margin:6px 0 0}
+body .hero.hero--app.hero--light .hx-btn{
+  min-height:48px;padding:0 14px;border-radius:14px;font-size:15px;font-weight:700;letter-spacing:-.005em;
+  width:100%;min-width:0;white-space:nowrap;
+}
+body .hero.hero--app.hero--light .hx-btn--main{
+  background:var(--b-500);color:var(--ac-8-36-15,#07210F);border:0;
+  box-shadow:0 8px 18px -10px rgba(var(--ac-0-224-67-rgb),.75);
+}
+body .hero.hero--app.hero--light .hx-btn--ghost{
+  min-height:48px;background:var(--hv-card);color:var(--text);border:1px solid var(--hv-line);
+  box-shadow:var(--hv-shadow);font-weight:700;-webkit-backdrop-filter:none;backdrop-filter:none;
+}
+@media (hover:hover){
+  body .hero.hero--app.hero--light .hx-btn--main:hover{background:var(--b-400)}
+  body .hero.hero--app.hero--light .hx-btn--ghost:hover{background:var(--hv-card);border-color:var(--brd2)}
+}
+
+/* — o app a falar: dois cartões compactos de produto (sem imagem grande, sem círculos) — */
+.hv-app{display:flex;flex-direction:column;gap:10px;pointer-events:none;user-select:none}
+.hv-row{display:flex;align-items:center;gap:12px;padding:10px;background:var(--hv-card);border-radius:14px;box-shadow:var(--hv-shadow)}
+.hv-row img{display:block;flex:none;width:64px;height:64px;object-fit:cover;border-radius:10px;background:var(--surf2)}
+.hv-info{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.hv-info b{font-size:14px;font-weight:700;line-height:1.2;color:var(--text)}
+.hv-info small{font-size:12px;font-weight:500;line-height:1.2;color:var(--t4)}
+.hv-info i{font-style:normal;font-family:var(--f-display);font-size:14px;font-weight:700;line-height:1.2;color:var(--text)}
+.hv-row em{font-style:normal;flex:none;padding:9px 14px;border-radius:10px;background:var(--b-500);color:var(--ac-8-36-15,#07210F);font-size:13px;font-weight:700;line-height:1}
+
+/* — carregamento do splash sobre fundo claro — */
+body .hero.hero--light .hero-loading span{color:var(--t4)}
+body .hero.hero--light .hero-loading-spinner{border-color:rgba(15,23,42,.14);border-top-color:var(--b-500)}
+
+/* — ecrãs estreitos — */
+@media (max-width:359px){
+  body .hero.hero--app.hero--light .hx-btn{font-size:14px;padding:0 10px}
+  body .hero.hero--app.hero--light .hx-pillars{gap:6px 12px}
+}
+
+/* — computador / tablet: texto à esquerda, app à direita — */
+@media (min-width:900px){
+  body .hero.hero--app.hero--light{border-radius:var(--rxxl,24px);margin:0 0 8px}
+  body .hero.hero--app.hero--light .hero-content{
+    flex-direction:row;align-items:center;justify-content:space-between;gap:56px;max-width:1040px;
+    padding:calc(var(--tb-h,64px) + 36px) 32px 0!important;
+  }
+  body .hero.hero--app.hero--light .hv-copy{flex:1 1 0;max-width:480px;gap:14px;padding-bottom:36px}
+  body .hero.hero--app.hero--light .hx-title{font-size:clamp(44px,4.6vw,58px)}
+  body .hero.hero--app.hero--light .hx-pillars{font-size:16px}
+  body .hero.hero--app.hero--light .hx-cta{grid-template-columns:auto auto;justify-content:start}
+  body .hero.hero--app.hero--light .hx-btn{width:auto;min-width:190px;min-height:52px;font-size:16px}
+  .hv-app{flex:0 0 380px;align-self:center;padding-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){body .hero.hero--light .hero-loading-spinner{animation:none}}
+
+/* ═══ Ecrã de boas-vindas da APP (visitante, sem sessão) — tipo Facebook ═══
+   Sem topbar, sem secções de site, sem rodapé, sem scroll: logo + frase + 2 botões. */
+body.pg-welcome #topbar,body.pg-welcome #sidebar,body.pg-welcome .overlay{display:none!important}
+body.pg-welcome,body.pg-welcome #main{overflow:hidden}
+body.pg-welcome #main{padding:0!important;margin:0!important}
+body.pg-welcome .pg-body{padding:0!important;margin:0!important;max-width:none}
+body .hero.hero--app.hero--light.hero--welcome{
+  display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;
+  height:100vh;height:100dvh;min-height:0!important;margin:0!important;border-radius:0!important;
+  padding:max(18px,env(safe-area-inset-top)) 24px max(22px,env(safe-area-inset-bottom));
+}
+.hero--welcome .wl-top{display:flex;justify-content:center}
+.hero--welcome .wl-stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.hero--welcome .wl-mid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;position:relative;z-index:1}
+.hero--welcome .wl-logo{display:block;width:84px;height:84px;border-radius:22px;overflow:hidden;background:var(--bz-grad,var(--b-500));box-shadow:0 10px 24px -12px rgba(var(--ac-0-224-67-rgb),.7)}
+.hero--welcome .wl-logo>*{display:block;width:100%;height:100%}
+.hero--welcome .wl-name{font-family:var(--f-display);font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--text)}
+.hero--welcome .wl-name span{color:var(--b-600)}
+:root[data-theme="dark"] .hero--welcome .wl-name span{color:var(--b-400)}
+.hero--welcome .wl-title{font-family:var(--f-display);font-size:clamp(22px,6.4vw,28px);font-weight:700;line-height:1.2;letter-spacing:-.02em;color:var(--text);text-shadow:none;margin:6px 0 0;max-width:16ch}
+.hero--welcome .hx-pillars{justify-content:center;margin:0}
+.hero--welcome .wl-actions{display:flex;flex-direction:column;gap:10px;width:100%;max-width:420px;margin:0 auto}
+body .hero.hero--welcome .hx-btn{width:100%;min-height:52px;font-size:16px;border-radius:14px}
+.hero--welcome .wl-link{align-self:center;margin-top:4px;padding:10px 14px;background:none;border:0;font-family:inherit;font-size:15px;font-weight:600;color:var(--t4);cursor:pointer}
+.hero--welcome .wl-link:active{opacity:.6}
+@media (max-height:640px){.hero--welcome .wl-logo{width:64px;height:64px;border-radius:18px}.hero--welcome .wl-mid{gap:8px}}
+
+/* — texto disperso + animações — */
+.hero--welcome .wl-w{position:absolute;white-space:nowrap;font-weight:700;letter-spacing:-.01em;line-height:1;color:var(--t4);
+  opacity:0;animation:wl-in .7s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(.35s + var(--i)*.09s)}
+.hero--welcome .wl-wi{display:inline-flex;align-items:center;gap:7px;animation:wl-float calc(5s + var(--i)*.45s) ease-in-out infinite;animation-delay:var(--d)}
+.hero--welcome .wl-wi svg{flex:none;color:var(--b-700);background:none}
+:root[data-theme="dark"] .hero--welcome .wl-wi svg{color:var(--b-400)}
+.hero--welcome .wl-w:nth-of-type(odd){color:var(--text)}
+@keyframes wl-in{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes wl-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* logo a respirar + ondas suaves da cor da marca */
+.hero--welcome .wl-logo{position:relative;animation:wl-pop .8s cubic-bezier(.16,1,.3,1) both,wl-breathe 4.5s ease-in-out 1s infinite}
+.hero--welcome .wl-logo::before,.hero--welcome .wl-logo::after{content:'';position:absolute;inset:0;border-radius:inherit;border:2px solid var(--b-500);opacity:0;animation:wl-ripple 3.6s ease-out 1s infinite;pointer-events:none}
+.hero--welcome .wl-logo::after{animation-delay:2.2s}
+.hero--welcome .wl-logo{overflow:visible}
+.hero--welcome .wl-logo>*{border-radius:inherit}
+@keyframes wl-pop{from{opacity:0;transform:scale(.7) translateY(10px)}to{opacity:1;transform:none}}
+@keyframes wl-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes wl-ripple{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+.hero--welcome .wl-name{animation:wl-rise .6s cubic-bezier(.16,1,.3,1) .15s both}
+.hero--welcome .wl-title{animation:wl-rise .6s cubic-bezier(.16,1,.3,1) .25s both}
+.hero--welcome .wl-actions>*{animation:wl-rise .6s cubic-bezier(.16,1,.3,1) both}
+.hero--welcome .wl-actions>:nth-child(1){animation-delay:.5s}
+.hero--welcome .wl-actions>:nth-child(2){animation-delay:.6s}
+.hero--welcome .wl-actions>:nth-child(3){animation-delay:.7s}
+@keyframes wl-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* brilho que passa no botão Entrar */
+.hero--welcome .hx-btn--main{position:relative;overflow:hidden}
+.hero--welcome .hx-btn--main::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:wl-sheen 4.2s ease-in-out 1.6s infinite}
+@keyframes wl-sheen{0%{left:-60%}35%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){
+  .hero--welcome *,.hero--welcome *::before,.hero--welcome *::after{animation:none!important}
+  .hero--welcome .wl-w{opacity:1}
+}
+
+/* — tipografia mais pequena e calma — */
+.hero--welcome .wl-name{font-size:24px}
+.hero--welcome .wl-title{font-size:clamp(17px,4.9vw,20px);font-weight:600;line-height:1.25;max-width:22ch;color:var(--t4);margin-top:2px}
+.hero--welcome .wl-logo{width:76px;height:76px;border-radius:20px}
+body .hero.hero--welcome .hx-btn{min-height:48px;font-size:15px}
+.hero--welcome .wl-link{font-size:14px}
+.hero--welcome .wl-w{font-weight:600}
+.hero--welcome .hx-eyebrow{font-size:12px}
+.hero--welcome .wl-top{margin-top:10px}
+
+/* — animações de rede social — */
+.hero--welcome .wl-bars{position:absolute;top:max(10px,env(safe-area-inset-top));left:16px;right:16px;display:flex;gap:4px;z-index:2}
+.hero--welcome .wl-bars i{flex:1;height:3px;border-radius:3px;background:rgba(15,23,42,.12);overflow:hidden;position:relative}
+:root[data-theme="dark"] .hero--welcome .wl-bars i{background:rgba(255,255,255,.18)}
+.hero--welcome .wl-bars i::after{content:'';position:absolute;inset:0;background:var(--b-500);transform-origin:left;transform:scaleX(0)}
+.hero--welcome .wl-bars i:nth-child(1)::after{animation:wl-b1 9.6s linear infinite}
+.hero--welcome .wl-bars i:nth-child(2)::after{animation:wl-b2 9.6s linear infinite}
+.hero--welcome .wl-bars i:nth-child(3)::after{animation:wl-b3 9.6s linear infinite}
+.hero--welcome .wl-bars i:nth-child(4)::after{animation:wl-b4 9.6s linear infinite}
+@keyframes wl-b1{0%{transform:scaleX(0)}25%,99%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes wl-b2{0%,25%{transform:scaleX(0)}50%,99%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes wl-b3{0%,50%{transform:scaleX(0)}75%,99%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes wl-b4{0%,75%{transform:scaleX(0)}99%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+
+.hero--welcome .wl-hearts{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hero--welcome .wl-heart{position:absolute;bottom:2%;fill:#FF3B5C;opacity:0;animation:wl-heart var(--du) ease-in infinite;animation-delay:calc(1.4s + var(--dl))}
+.hero--welcome .wl-heart:nth-child(3n){fill:var(--b-500)}
+.hero--welcome .wl-heart:nth-child(3n+1){fill:#FFB020}
+@keyframes wl-heart{0%{opacity:0;transform:translate(0,0) scale(.5)}12%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),-380px) scale(1.15)}}
+/* "Gosto" dá um toque de coração */
+.hero--welcome .wl-w.is-like .wl-wi svg{color:#FF3B5C;animation:wl-like 3.2s ease-in-out 1.5s infinite;transform-origin:center}
+@keyframes wl-like{0%,100%{transform:scale(1)}8%{transform:scale(1.5)}16%{transform:scale(.95)}24%{transform:scale(1.2)}34%{transform:scale(1)}}
+.hero--welcome .wl-lheart{transform-box:fill-box;transform-origin:center;animation:wl-like 3.2s ease-in-out 1.2s infinite}
+.hero--welcome .wl-logo{overflow:visible}
+@media (prefers-reduced-motion:reduce){.hero--welcome .wl-heart{display:none}.hero--welcome .wl-bars i:first-child::after{transform:scaleX(1)}}
