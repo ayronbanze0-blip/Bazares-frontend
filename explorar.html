@@ -2,175 +2,636 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Descobrir — Bazares</title>
+<title>Descobrir — Sokofy</title>
 <meta name="robots" content="index, follow">
-<meta name="description" content="Descobre os produtos, lojas e ofertas mais populares do momento no Bazares, o marketplace social de Moçambique.">
+<meta name="description" content="Descubra os produtos, lojas e ofertas mais populares do momento no Sokofy, o marketplace social de Moçambique.">
 <link rel="canonical" href="https://bazares.pages.dev/explorar.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Descobrir — Bazares">
-<meta property="og:description" content="Descobre os produtos, lojas e ofertas mais populares do momento no Bazares, o marketplace social de Moçambique.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Descobrir — Sokofy">
+<meta property="og:description" content="Descubra os produtos, lojas e ofertas mais populares do momento no Sokofy, o marketplace social de Moçambique.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/explorar.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Descobrir — Bazares">
-<meta name="twitter:description" content="Descobre os produtos, lojas e ofertas mais populares do momento no Bazares, o marketplace social de Moçambique.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Descobrir — Sokofy">
+<meta name="twitter:description" content="Descubra os produtos, lojas e ofertas mais populares do momento no Sokofy, o marketplace social de Moçambique.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <style>
-/* ── Secções com título + "Ver todas" (Histórias / Lojas em destaque /
-   Categorias), tal como no mockup do Descobrir. ─────────────────── */
-.exp-sec{margin-bottom:22px}
-.exp-sec-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;padding:0 1px}
-.exp-sec-title{display:flex;align-items:center;gap:6px;font-family:var(--f-display);font-size:15px;font-weight:800;color:var(--text)}
-.exp-sec-title svg{color:var(--a-500)}
-.exp-sec-more{display:flex;align-items:center;gap:2px;font-size:12.5px;font-weight:700;color:var(--b-500);cursor:pointer;flex-shrink:0}
-
-/* ── Hero — carrossel único que junta os slides de marca ("Explora o
-   melhor do Bazares", "Vende mais", "Compra com confiança") e os
-   banners de "Ofertas por categoria" num só carrossel, com swipe
-   nativo (scroll-snap), avanço automático a cada 4s e indicadores. */
-.exp-hero-carousel{position:relative;border-radius:var(--rl);overflow:hidden;margin-bottom:10px;box-shadow:var(--sh0)}
-.exp-hero-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.exp-hero-track::-webkit-scrollbar{display:none}
-.exp-hero-slide{flex:0 0 100%;min-width:100%;scroll-snap-align:start;scroll-snap-stop:always}
-.exp-hero-slide--txt{
-  display:flex;align-items:center;gap:16px;padding:22px 20px 30px;height:172px;box-sizing:border-box;
-  background:linear-gradient(155deg,var(--b-500) 0%,var(--b-700) 100%);position:relative;overflow:hidden;
+/* Estilos da página — sem definições duplicadas. */
+#view.xp{--xp-gut:16px;--xp-peek:40px}
+.exp-sec{margin-bottom:var(--sp-8)}
+.xp-bleed{margin-inline:calc(-1*var(--xp-gut));padding-inline:var(--xp-gut);scroll-padding-inline:var(--xp-gut)}
+.xp-strip{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.xp-strip::-webkit-scrollbar{display:none}
+@media (min-width:400px) and (max-width:899px){
+  #topbar[data-page="explorar.html"] .tb-logo-tagline{display:block!important;text-transform:none;letter-spacing:0;font-size:var(--fs-meta);font-weight:var(--fw-medium);margin-top:2px;white-space:nowrap}
 }
-.exp-hero-slide--txt::before{content:'';position:absolute;inset:0;background:var(--capulana-pattern);opacity:.35}
-.exp-hero-slide--txt::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 82% 15%,rgba(255,255,255,.14) 0%,transparent 60%)}
-.exp-hero-text{flex:1;min-width:0;position:relative;z-index:1}
-.exp-hero-text h1{font-family:var(--f-display);font-size:clamp(16px,4.6vw,19px);font-weight:800;line-height:1.15;color:#fff;letter-spacing:-.01em}
-.exp-hero-text h1 span{color:var(--b-400)}
-.exp-hero-text p{font-size:11.5px;color:rgba(255,255,255,.72);margin-top:5px;line-height:1.45}
-.exp-hero-btn{margin-top:10px;display:inline-flex;align-items:center;gap:7px;background:#fff;color:var(--b-700);border:none;
-  border-radius:var(--pill);padding:8px 16px;font-size:11.5px;font-weight:800;font-family:var(--f-body);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-.exp-hero-slide--txt .exp-hero-img{flex-shrink:0;width:32%;max-width:96px;aspect-ratio:1/1;border-radius:var(--rl);overflow:hidden;position:relative;z-index:1;
-  box-shadow:0 10px 26px rgba(0,0,0,.4)}
+@media (max-width:899px){
+  #topbar[data-page="explorar.html"] .tb-opt, #topbar[data-page="explorar.html"] .tb-darkmode, #topbar[data-page="explorar.html"] .tb-profile-btn, #topbar[data-page="explorar.html"] .tb-div{display:none!important}
+  #topbar[data-page="explorar.html"] .tb-actions{gap:6px}
+  #topbar[data-page="explorar.html"] .tb-logo-name{font-weight:var(--fw-black);letter-spacing:.01em}
+  #topbar[data-page="explorar.html"] .tb-search{flex:1;max-width:none;min-width:0}
+}
+.xp-tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:2px;padding-bottom:6px;margin-bottom:var(--sp-3)}
+.xp-tabs::-webkit-scrollbar{display:none}
+.xp-tab{flex:1 1 auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 8px;border-radius:999px;border:1px solid var(--brd);background:var(--surf);color:var(--t2);
+  font-family:var(--f-body);font-size:var(--fs-sm);font-weight:var(--fw-semibold);cursor:pointer;white-space:nowrap;transition:transform .12s ease,background .18s ease,color .18s ease}
+.xp-tab svg{width:17px;height:17px;flex:0 0 auto}
+.xp-tab span{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:419px){
+  .xp-tab:not(.on) svg{display:none}
+  .xp-tab.on{flex-grow:1.3}
+}
+@media (min-width:480px){
+  .xp-tab{flex:1 1 0;gap:8px;padding:0 16px;font-size:var(--fs-body-sm)}
+  .xp-tab svg{width:19px;height:19px}
+}
+.xp-tab:active{transform:scale(.96)}
+.xp-tab.on{background:linear-gradient(135deg,var(--b-500) 0%,var(--b-700) 100%);color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px rgba(var(--ac-0-160-50-rgb),0.55)}
+.exp-hero-carousel{position:relative;margin-bottom:var(--sp-2)}
+.exp-hero-track{position:relative;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:6px;overscroll-behavior-x:contain}
+.exp-hero-track::-webkit-scrollbar{display:none}
+.exp-hero-slide--txt{display:flex;align-items:center;gap:12px;padding:12px 14px;box-sizing:border-box;gap:3.5cqw;padding:3.4cqw 4.5cqw;
+  background:linear-gradient(150deg,var(--b-600) 0%,var(--b-800) 100%)}
+.exp-hero-slide--txt::before{content:'';position:absolute;inset:0;background:var(--capulana-pattern);opacity:.12}
+.exp-hero-text{flex:1;min-width:0;position:relative;z-index:1;overflow:hidden}
+.exp-hero-slide .exp-hero-text h2{font-family:var(--f-display);font-size:var(--fs-lg);font-size:5.4cqw;font-weight:var(--fw-bold);line-height:1.15;color:#fff;letter-spacing:var(--ls-snug)}
+.exp-hero-slide .exp-hero-text h2 span{color:inherit}
+.exp-hero-slide .exp-hero-text p{font-size:var(--fs-meta);font-size:3.1cqw;color:rgba(255,255,255,.85);margin-top:3px;margin-top:1cqw;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.exp-hero-btn{margin-top:7px;margin-top:2.2cqw;display:inline-flex;align-items:center;gap:4px;gap:1.2cqw;height:26px;height:7.6cqw;min-height:24px;background:#fff;color:var(--b-800);border:none;
+  border-radius:999px;padding:0 12px;padding:0 3.6cqw;font-size:var(--fs-meta);font-size:3.1cqw;font-weight:var(--fw-semibold);font-family:var(--f-body);cursor:pointer}
+.exp-hero-btn:active{transform:scale(.97)}
+.exp-hero-slide--txt .exp-hero-img{flex-shrink:0;width:80px;width:24cqw;aspect-ratio:1/1;border-radius:var(--radius-card);overflow:hidden;position:relative;z-index:1;box-shadow:var(--shadow-md)}
 .exp-hero-slide--txt .exp-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
-.exp-hero-slide--img{display:block;width:100%;height:130px;border:none;padding:0;cursor:pointer;position:relative;overflow:hidden;background:#0b1f14;background-size:cover;background-position:center}
-.exp-hero-slide--img::before{content:'';position:absolute;inset:-14px;z-index:0;background-image:inherit;background-size:cover;background-position:center;filter:blur(18px) brightness(.9) saturate(1.3);transform:scale(1.15)}
-.exp-hero-slide--img img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;display:block}
-.exp-hero-dots{display:flex;gap:5px;justify-content:center;margin-top:10px;margin-bottom:22px}
+.exp-hero-slide--img{display:block;border:none;padding:0;cursor:pointer;background:var(--n-900)}
+.exp-hero-slide--img img{width:100%;height:100%;object-fit:cover;display:block}
+.exp-hero-dots{display:flex;gap:6px;justify-content:center;margin-bottom:var(--sp-6)}
 .exp-hero-dots span{width:6px;height:6px;border-radius:50%;background:var(--brd2);transition:width .25s ease,background .25s ease;cursor:pointer}
-.exp-hero-dots span.on{width:16px;border-radius:3px;background:var(--b-500)}
-
-/* ── Lojas em destaque — cartões horizontais com logo, categoria,
-   avaliação, localização e botão de Seguir (largura e proporções a
-   bater com o mockup: avatar maior, botão Seguir a toda a largura). */
-.exp-store-strip{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x proximity}
-.exp-store-card{flex-shrink:0;width:calc(37.5% - 5px);min-width:129px;scroll-snap-align:start;background:var(--surf);border:1px solid var(--brd);border-radius:var(--rl);padding:12px;cursor:pointer;display:flex;flex-direction:column;transition:transform .12s ease,border-color .15s ease}
-.exp-store-card:active{transform:scale(.97);border-color:var(--b-200)}
-.exp-store-top{display:flex;align-items:center;gap:8px;margin-bottom:9px}
-.exp-store-name{font-size:13px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.exp-store-cat{font-size:10.5px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
-.exp-store-rating{display:flex;align-items:center;gap:4px;font-size:10.5px;color:var(--t3);margin-bottom:5px}
-.exp-store-loc{display:flex;align-items:center;gap:3px;font-size:10.5px;color:var(--t4);margin-bottom:10px}
-.exp-store-loc svg{flex-shrink:0}
-.exp-store-follow{margin-top:auto}
-.exp-store-card .btn-follow-off,.exp-store-card .btn-follow-on{display:block;width:100%;text-align:center;padding:7px 10px!important;font-size:11.5px}
-
-/* ── Categorias — reaproveita .cat-strip / .cat-chip já usados no
-   resto da app (ícone + rótulo, "Tudo" activo a verde). ─────────── */
-.exp-sort{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 4px}
-.exp-sort-btn{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:var(--pill);border:1.5px solid var(--brd);background:var(--surf);font-size:12.5px;font-weight:700;color:var(--t2);cursor:pointer}
-.exp-sort-btn.on{background:var(--g-green);border-color:transparent;color:#fff}
+.exp-hero-dots span.on{width:18px;border-radius:3px;background:var(--b-600)}
+.xp-cats-wrap{position:relative;margin-bottom:var(--sp-8)}
+.xp-cats{gap:10px;padding-top:4px;padding-bottom:10px}
+.xp-cat{flex:0 0 auto;width:84px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 4px 10px;border-radius:16px;
+  background:var(--surf);border:1px solid var(--brd);box-shadow:var(--sh0);cursor:pointer;color:var(--t2);font-family:var(--f-body);
+  transition:transform .12s ease,box-shadow .18s ease}
+.xp-cat:active{transform:scale(.95)}
+.xp-cat-ico{width:42px;height:42px;border-radius:50%;display:grid;place-items:center}
+.xp-cat-ico svg{width:22px;height:22px}
+.xp-cat-lbl{font-size:var(--fs-2xs);font-weight:var(--fw-semibold);line-height:1.2;text-align:center;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xp-cat.on{background:linear-gradient(160deg,var(--b-500) 0%,var(--b-700) 100%);border-color:transparent;color:#fff;box-shadow:0 10px 20px -10px rgba(var(--ac-0-160-50-rgb),0.6)}
+.xp-cat.on .xp-cat-ico{background:rgba(255,255,255,.2)!important;color:#fff!important}
+.xp-cats-next{position:absolute;right:0;top:50%;transform:translateY(-62%);width:40px;height:40px;border-radius:50%;border:1px solid var(--brd);background:var(--surf);
+  color:var(--text);display:grid;place-items:center;box-shadow:var(--shadow-md);cursor:pointer;transition:opacity .2s ease,transform .12s ease;z-index:2}
+.xp-cats-next:active{transform:translateY(-62%) scale(.92)}
+.xp-cats-next svg{width:18px;height:18px}
+.xp-cats-wrap.is-end .xp-cats-next{opacity:0;pointer-events:none}
+.xp-head{display:flex;align-items:center;gap:12px;margin-bottom:var(--sp-3)}
+.xp-head-ico{width:38px;height:38px;flex:0 0 auto;display:grid;place-items:center;border-radius:12px;color:#fff}
+.xp-head-ico svg{width:22px;height:22px}
+.xp-head-text{flex:1;min-width:0}
+.xp-head-text h2{font-family:var(--f-display);font-size:var(--fs-xl);font-weight:var(--fw-bold);line-height:1.15;color:var(--text);letter-spacing:var(--ls-snug)}
+.xp-head-text p{font-size:var(--fs-sm);color:var(--t3);margin-top:2px;line-height:1.3}
+.xp-head-link{flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;min-height:36px;background:none;border:none;color:var(--b-700);cursor:pointer;
+  font-family:var(--f-body);font-size:var(--fs-body-sm);font-weight:var(--fw-bold);white-space:nowrap}
+.xp-head-link svg{width:16px;height:16px}
+.xp-dest{gap:12px;padding-top:2px;padding-bottom:14px;scroll-snap-type:x proximity}
+.xp-pc{flex:0 0 auto;width:158px;border-radius:16px;background:var(--surf);border:1px solid var(--brd);box-shadow:var(--sh0);overflow:hidden;position:relative;cursor:pointer;scroll-snap-align:start;transition:transform .12s ease}
+.xp-pc:active{transform:scale(.98)}
+.xp-pc-img{aspect-ratio:1/1;background:var(--surf2);position:relative;overflow:hidden}
+.xp-pc-img img{width:100%;height:100%;object-fit:cover;display:block}
+.xp-pc-nophoto{position:absolute;inset:0;display:grid;place-items:center;color:var(--t4);font-size:var(--fs-xs)}
+.xp-pc-badge{position:absolute;top:8px;left:8px;max-width:calc(100% - 52px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:999px;font-size:var(--fs-2xs);font-weight:var(--fw-bold);padding:3px 9px;color:#fff;background:var(--b-600);line-height:1.3}
+.xp-pc-badge.disc{background:#EF4444}
+.xp-pc-fav{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:50%;border:none;background:rgba(255,255,255,.94);color:#475569;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 6px rgba(15,23,42,.18)}
+.xp-pc-fav svg{width:17px;height:17px}
+.xp-pc-fav:has(svg[fill="currentColor"]){color:#EF4444}
+.xp-pc-body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:4px}
+.xp-pc-name{font-size:var(--fs-body-sm);font-weight:var(--fw-bold);color:var(--text);line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xp-pc-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.xp-pc-price b{font-family:var(--f-display);font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--b-700)}
+.xp-pc-price s{font-size:var(--fs-xs);color:var(--t4)}
+.xp-pc-meta{display:flex;align-items:center;gap:4px;font-size:var(--fs-xs);color:var(--t3);min-width:0}
+.xp-pc-meta svg{width:13px;height:13px;flex:0 0 auto}
+.xp-pc-meta span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xp-pc-meta .star{color:#F59E0B}
+.xp-pc-meta b{color:var(--t2);font-weight:var(--fw-semibold)}
+.xp-pc.skel-card{pointer-events:none}
+.xp-pc.skel-card .xp-pc-img,.xp-pc.skel-card .ln{background:linear-gradient(90deg,var(--surf2) 0%,var(--surf3,var(--brd)) 50%,var(--surf2) 100%);background-size:200% 100%;animation:xpShim 1.2s linear infinite}
+.xp-pc.skel-card .ln{height:11px;border-radius:6px}
+@keyframes xpShim{from{background-position:200% 0}to{background-position:-200% 0}}
+.xp-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--sp-2);width:100%;min-height:96px;padding:var(--sp-4);border:1px dashed var(--brd2,var(--brd));border-radius:var(--radius-card);background:var(--surf);color:var(--t3);font-size:var(--fs-body-sm);line-height:var(--lh-normal);text-align:center}
+.xp-empty .xp-head-link{min-height:36px;padding:0 var(--sp-3);border:1.5px solid var(--brd);border-radius:999px;background:var(--surf);font-size:var(--fs-sm)}
+.xp-trend{gap:12px;padding-top:2px;padding-bottom:14px}
+.xp-tr{flex:0 0 auto;width:136px;border-radius:16px;overflow:hidden;background:var(--surf);border:1px solid var(--brd);box-shadow:var(--sh0);cursor:pointer;transition:transform .12s ease}
+.xp-tr:active{transform:scale(.97)}
+.xp-tr-art{height:86px;position:relative;display:grid;place-items:center;overflow:hidden}
+.xp-tr-art::before,.xp-tr-art::after{content:'';position:absolute;border-radius:50%;background:rgba(255,255,255,.35)}
+.xp-tr-art::before{width:70px;height:70px;right:-18px;top:-22px}
+.xp-tr-art::after{width:44px;height:44px;left:-12px;bottom:-16px}
+.xp-tr-art svg{width:40px;height:40px;position:relative;z-index:1;filter:drop-shadow(0 4px 6px rgba(15,23,42,.18))}
+.xp-tr-foot{display:flex;align-items:center;gap:6px;padding:9px 10px 10px}
+.xp-tr-foot>div{flex:1;min-width:0}
+.xp-tr-name{font-size:var(--fs-body-sm);font-weight:var(--fw-bold);color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xp-tr-count{font-size:var(--fs-xs);color:var(--t3);margin-top:1px}
+.xp-tr-go{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--surf2);color:var(--t2);display:grid;place-items:center}
+.xp-tr-go svg{width:15px;height:15px}
+.xp-reels{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;margin-bottom:var(--sp-8);position:relative;overflow:hidden;cursor:pointer;color:#fff;
+  background:linear-gradient(110deg,var(--b-800) 0%,var(--b-600) 62%,var(--b-500) 100%);box-shadow:var(--sh0);border:none;width:100%;text-align:left;font-family:var(--f-body)}
+.xp-reels:active{transform:scale(.99)}
+.xp-reels-play{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;position:relative;z-index:1}
+.xp-reels-play svg{width:22px;height:22px;margin-left:2px}
+.xp-reels-text{flex:1;min-width:0;position:relative;z-index:1}
+.xp-reels-text b{display:block;font-family:var(--f-display);font-size:var(--fs-md);font-weight:var(--fw-bold)}
+.xp-reels-text span{display:block;font-size:var(--fs-xs);color:rgba(255,255,255,.85);margin-top:2px}
+.xp-reels-cta{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;background:#fff;color:var(--b-700);font-size:var(--fs-xs);font-weight:var(--fw-bold);position:relative;z-index:1;white-space:nowrap}
+.xp-reels-cta svg{width:14px;height:14px}
+.xp-reels-thumbs{display:none;position:absolute;right:150px;top:0;bottom:0;align-items:center;gap:0;z-index:0}
+.xp-reels-thumbs img{width:54px;height:78px;object-fit:cover;border-radius:12px;border:2px solid rgba(255,255,255,.85);margin-left:-14px;box-shadow:0 8px 16px -8px rgba(0,0,0,.5)}
+.xp-reels-thumbs img:nth-child(1){transform:rotate(-8deg)}
+.xp-reels-thumbs img:nth-child(2){transform:rotate(3deg) translateY(-3px)}
+.xp-reels-thumbs img:nth-child(3){transform:rotate(10deg)}
+@media (min-width:520px){
+  .xp-reels-thumbs.has{display:flex}
+}
+.exp-sort{display:flex;gap:var(--sp-1);padding:var(--sp-1);background:var(--surf2);border-radius:var(--radius-ctl);overflow-x:auto;scrollbar-width:none}
+.exp-sort::-webkit-scrollbar{display:none}
+.exp-sort-btn{flex:1;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 var(--sp-3);border-radius:10px;border:none;background:transparent;font-size:var(--fs-body-sm);font-weight:var(--fw-semibold);color:var(--t3);cursor:pointer;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.exp-sort-btn.on{background:var(--surf);color:var(--text);box-shadow:var(--shadow-sm)}
+[data-theme="dark"] .xp-pc-price b,[data-theme="dark"] .xp-head-link{color:var(--b-400)}
+[data-theme="dark"] .exp-hero-dots span.on{background:var(--b-500)}
+.exp-hero-slide .exp-hero-text p{font-size:max(11px,3.1cqw)}
+.exp-hero-btn{font-size:max(11px,3.2cqw);min-height:30px;height:max(30px,7.6cqw);padding-inline:max(12px,3cqw)}
+.exp-hero-slide .exp-hero-text h2{font-size:max(15px,5.4cqw)}
+.exp-hero-track.xp-bleed{margin-inline:0;padding-inline:0;scroll-padding-inline:0;gap:10px}
+.exp-hero-slide:not(.is-active){opacity:1;transform:none}
+@media(max-width:760px){
+  .xp-dest{gap:11px;padding-bottom:8px}
+  .xp-pc-price s{font-size:var(--fs-meta)}
+  .xp-pc-meta span{white-space:normal;overflow:visible;text-overflow:clip}
+  .xp-trend{gap:10px;padding-bottom:8px}
+  .xp-tr-count{font-size:var(--fs-meta)}
+  .xp-tr-go svg{width:13px;height:13px}
+  .xp-tr-go{width:22px;height:22px;display:none}
+  #exp-grid .p-body{padding:8px 10px 10px}
+  .exp-sec{margin-bottom:var(--sp-5)}
+  .xp-head{gap:8px;margin-bottom:8px}
+  .xp-head-ico{width:32px;height:32px;border-radius:10px}
+  .xp-head-ico svg{width:18px;height:18px}
+  .xp-head-text h2{font-size:var(--fs-lg)}
+  .xp-head-text p{font-size:var(--fs-meta);margin-top:1px}
+  .xp-head-link{min-height:28px;font-size:var(--fs-sm)}
+  .xp-pc{width:112px;border-radius:16px}
+  .xp-pc-img{aspect-ratio:auto;height:92px}
+  .xp-pc-body{padding:7px 8px 8px;gap:2px}
+  .xp-pc-name{font-size:var(--fs-meta);line-height:1.3;white-space:normal;overflow:visible;text-overflow:clip}
+  .xp-pc-price b{font-size:var(--fs-body)}
+  .xp-pc-meta{font-size:var(--fs-meta);align-items:flex-start}
+  .xp-pc-badge{top:6px;left:6px;font-size:var(--fs-2xs);padding:2px 6px}
+  .xp-pc-fav{top:6px;right:6px;width:24px;height:24px}
+  .xp-pc-fav svg{width:13px;height:13px}
+  .xp-tr{width:100px;border-radius:16px}
+  .xp-tr-art{height:46px}
+  .xp-tr-art svg{width:26px;height:26px}
+  .xp-tr-foot{padding:6px 7px 7px;gap:4px}
+  .xp-tr-name{font-size:var(--fs-meta);white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25;overflow-wrap:normal;word-break:keep-all}
+  .xp-reels{padding:9px 12px;border-radius:16px;margin-bottom:var(--sp-5)}
+  .xp-reels-play{width:34px;height:34px}
+  .xp-reels-play svg{width:16px;height:16px}
+  .xp-reels-text b{font-size:var(--fs-body)}
+  .xp-reels-text span{font-size:var(--fs-meta)}
+  .xp-reels-cta{height:30px;padding:0 11px;font-size:var(--fs-meta)}
+  .exp-sort-btn{min-height:32px;font-size:var(--fs-sm);padding:0 10px}
+  #exp-grid.p-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  body #exp-grid .p-img{aspect-ratio:auto;height:104px}
+  body #exp-grid .p-body{padding:6px 7px 8px}
+  #exp-grid .p-name{font-size:var(--fs-meta);line-height:1.25}
+  #exp-grid .p-price{font-size:var(--fs-sm)}
+  #exp-grid .p-price-old{font-size:var(--fs-meta)}
+  #exp-grid .p-store,#exp-grid .p-loc{font-size:var(--fs-meta)}
+  #exp-grid .p-badge{font-size:var(--fs-2xs);padding:2px 5px}
+  #exp-grid .p-fav,#exp-grid .p-more{width:24px;height:24px}
+  #exp-grid .p-store>span[style*="color:var(--t4)"]{display:none}
+  #exp-grid .p-body>div[style*="font-size:var(--fs-meta)"]{font-size:var(--fs-meta)!important;line-height:1.2}
+  #exp-grid .p-body>div[style*="font-size:var(--fs-meta)"] svg{width:9px;height:9px}
+  #exp-grid .p-price-row span[style*="font-size:var(--fs-meta)"]{font-size:var(--fs-meta)!important}
+  #exp-grid .stock-low{font-size:var(--fs-2xs);padding:1px 5px}
+  body .exp-hero-slide--txt,body .exp-hero-slide--img{height:auto;aspect-ratio:8/3}
+  .exp-hero-track{padding-bottom:0}
+  .exp-hero-carousel{margin-bottom:4px}
+  .exp-hero-dots{margin-bottom:10px;gap:5px}
+  .exp-hero-dots span{width:5px;height:5px}
+  .exp-hero-dots span.on{width:14px}
+  .xp-tabs{margin-bottom:4px;padding-bottom:2px;gap:5px}
+  .xp-tab{min-height:34px;font-size:var(--fs-sm);gap:4px}
+  .xp-tab svg{width:15px;height:15px}
+  .xp-cats{padding-bottom:6px;gap:8px}
+  .xp-cat{width:62px;padding:6px 2px 5px;gap:3px;border-radius:12px}
+  .xp-cat-ico{width:26px;height:26px}
+  .xp-cat-ico svg{width:15px;height:15px}
+  .xp-cat-lbl{font-size:var(--fs-meta);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:normal;word-break:keep-all}
+  .xp-cats-wrap{margin-bottom:12px}
+  .xp-cats-next{width:28px;height:28px}
+  .exp-hero-slide .exp-hero-text h2{font-size:max(14px,5cqw)}
+  .exp-hero-btn{min-height:26px;height:max(26px,7cqw)}
+}
+.exp-hero-carousel{border-radius:var(--radius-special,20px);box-shadow:0 10px 22px -14px rgba(var(--ac-0-120-40-rgb),0.55),var(--sh0);background:var(--n-900)}
+.exp-hero-clip{position:relative;overflow:hidden;border-radius:var(--radius-special,20px);clip-path:inset(0 round var(--radius-special,20px));isolation:isolate;transform:translateZ(0)}
+.exp-hero-track.xp-bleed{gap:0;margin:0;padding:0;scroll-padding:0;border-radius:0}
+.exp-hero-slide{flex:0 0 100%;aspect-ratio:12/5;scroll-snap-align:start;scroll-snap-stop:always;border-radius:0;overflow:hidden;container-type:inline-size;position:relative;box-shadow:none;transition:transform .35s ease,opacity .35s ease;width:100%;min-width:100%}
+.exp-hero-slide.is-enter{animation:expHeroIn .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes expHeroIn{from{opacity:0;transform:scale(1.035)}to{opacity:1;transform:none}}
+.exp-hero-count{position:absolute;right:10px;top:10px;z-index:3;min-width:38px;padding:3px 9px;border-radius:999px;background:rgba(10,18,14,.45);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;font:700 11px/1.3 var(--f-display);letter-spacing:.02em;text-align:center;pointer-events:none}
+.exp-hero-dots span{position:relative;overflow:hidden}
+.exp-hero-dots span.on{background:var(--b-200,var(--ac-182-245-203))}
+.exp-hero-dots span.on::after{content:'';position:absolute;inset:0;border-radius:inherit;background:var(--b-600);transform-origin:left;animation:expDot 4s linear forwards}
+.exp-hero-dots.paused span.on::after{animation-play-state:paused}
+@keyframes expDot{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){
+  .exp-hero-slide{transition:none}
+  .xp-pc.skel-card .xp-pc-img,.xp-pc.skel-card .ln{animation:none}
+  .exp-hero-slide.is-enter,.exp-hero-dots span.on::after{animation:none}
+  .exp-hero-dots span.on{background:var(--b-600)}
+}
+.xp-trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 var(--sp-6,20px);background:var(--surf);border:1px solid var(--brd);
+  border-radius:var(--hid-card-r,20px);box-shadow:var(--hid-card-sh,0 4px 12px -8px rgba(17,24,39,.25));overflow:hidden}
+.xp-trust-i+.xp-trust-i::before{content:'';position:absolute;left:0;top:10px;bottom:10px;width:1px;background:var(--brd)}
+.xp-trust-ico{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;color:#fff;flex:none}
+.xp-trust-ico svg{width:16px;height:16px;stroke:#fff}
+.xp-trust-ico--g{background:var(--hid-green,linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54)))}
+.xp-trust-ico--b{background:var(--hid-blue,linear-gradient(135deg,#3b82f6,#1d4ed8))}
+.xp-trust-ico--o{background:var(--hid-orange,linear-gradient(135deg,#fb923c,#ea580c))}
+.xp-trust-i b{display:block;min-width:0;font:700 11px/1.22 var(--f-display);color:var(--text);overflow-wrap:break-word}
+.xp-trust{position:relative}
+.xp-trust::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--capulana-pattern-brand);background-size:28px 28px;opacity:.5;pointer-events:none}
+.xp-trust::after{display:none}
+.xp-trust-i{display:flex;align-items:center;gap:7px;padding:9px 8px 10px;position:relative;min-width:0}
+.xp-trust-i b{text-wrap:balance;hyphens:manual;font-size:var(--fs-meta)}
+.xp-cat{width:92px;padding:12px 6px 10px}
+.xp-cat-lbl{white-space:nowrap!important;font-size:var(--fs-sm)!important;letter-spacing:-.01em;padding:0 2px}
+.xp-pc-name{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal!important;overflow:hidden!important;text-overflow:ellipsis;min-height:2.5em}
+/* Ordem do texto = a dos cartões grandes: nome → avaliação → local → preço (ao fundo) */
+.xp-pc{display:flex;flex-direction:column}
+.xp-pc-body{flex:1;min-width:0}
+.xp-pc-name{hyphens:manual;overflow-wrap:break-word}
+.xp-pc-meta--rate{white-space:nowrap}
+.xp-pc-meta--rate b{color:var(--t2)}
+.xp-pc-meta--rate span:last-child{color:var(--t4)}
+.xp-pc-meta--loc{align-items:flex-start}
+.xp-pc-meta--loc svg{margin-top:1px}
+.xp-pc-meta--loc span{min-width:0;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+.xp-pc-price{margin-top:auto;padding-top:4px;align-items:baseline}
+.xp-pc-price b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.xp-pc-price s{white-space:nowrap}
+.exp-hero-slide--txt .exp-hero-img img[src*="vantagens"]{object-fit:contain;background:#fff}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://bazares.pages.dev/index.html"}, {"@type": "ListItem", "position": 2, "name": "Descobrir", "item": "https://bazares.pages.dev/explorar.html"}]}</script>
 </head>
 <body>
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><h1 class="sr-only">Explorar</h1><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
-let _expSort = 'sales';
+let _expSort = 'recommended';
 let _expCat = '';
 let _expPage = 1;
 let _expMeta = {};
+let _expDone = false; // lista esgotada (ou vazia) — impede o scroll infinito de voltar a pedir sem parar
 
+// ─── Ícones locais da página (traço, herdam currentColor) ────────────
+const XP_I = {
+  compass:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="15.8 8.2 13.6 13.6 8.2 15.8 10.4 10.4 15.8 8.2" fill="currentColor" stroke="none"/></svg>',
+  users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16" fill="currentColor" stroke="none"/></svg>',
+  playSolid:'<svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20"/></svg>',
+  grid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg>',
+  chevR:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>',
+  arrowR:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+  heart:'<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+  heartOn:'<svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+  flame:'<svg viewBox="0 0 24 24"><defs><linearGradient id="xpFl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#E11D48"/></linearGradient></defs><path fill="url(#xpFl)" d="M12.8 2.2c.4 3-1 4.6-2.4 6.2C8.9 10 7.5 11.6 7.5 14a4.7 4.7 0 0 0 9.4.3c0-1.5-.6-2.6-1.4-3.6-.2 1-.7 1.7-1.5 2 .5-3-.1-6.7-1.2-10.5z"/><path fill="#fff" fill-opacity=".55" d="M12 22a3.2 3.2 0 0 1-3.2-3.2c0-1.7 1.3-2.5 2.1-3.7.3 1 1.2 1.3 1.9 1.9.7.6 1.4 1.3 1.4 2.4A2.2 2.2 0 0 1 12 22z"/></svg>',
+  store:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.2-5h15.6L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-4h4v4"/></svg>',
+  bag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><polyline points="8.5 12 11 14.5 15.5 9.5"/></svg>',
+  truck:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="6" width="13" height="10" rx="1.5"/><path d="M14.5 9.5h4l3 3.5V16h-7"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>',
+  phonepay:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg>',
+  trend:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 17 9 10 13 14 21 6"/><polyline points="15 6 21 6 21 12"/></svg>'
+};
+
+// Nomes curtos para os cartões de categoria (o filtro usa sempre o nome real).
+const XP_CAT_SHORT = { 'Telemóveis e Acessórios':'Telemóveis', 'Saúde e Beleza':'Beleza', 'Electrodomésticos':'Electrodom.' };
+
+function xpFmtCount(n){
+  n = Number(n) || 0;
+  if (n >= 1000) return (Math.round(n / 100) / 10).toString().replace(/\.0$/, '') + 'k';
+  return String(n);
+}
+
+// ─── Estrutura ───────────────────────────────────────────────────────
 initPage({ active:'explorar.html', onReady: async(user) => {
-  if(user) mountBottomNav('descobrir', user.role, 0);
+  if (user) mountBottomNav('descobrir', user.role, Bazares.State.get('unreadChat') || 0);
 
   const view = document.getElementById('view');
+  view.classList.add('xp');
+  // A margem lateral real da página (muda com o ecrã) — as faixas
+  // horizontais sangram até à borda a partir dela.
+  const gut = parseFloat(getComputedStyle(view).paddingLeft) || 16;
+  view.style.setProperty('--xp-gut', gut + 'px');
+
   view.innerHTML = `
-    <div class="exp-hero-carousel" id="exp-hero-carousel">
-      <div class="exp-hero-track" id="exp-hero-track"></div>
+    <nav class="xp-tabs xp-bleed" aria-label="Secções">
+      <button type="button" class="xp-tab on" aria-current="page">${XP_I.compass}<span>Explorar</span></button>
+      <button type="button" class="xp-tab" onclick="xpTab('following')">${XP_I.users}<span>Seguindo</span></button>
+      <button type="button" class="xp-tab" onclick="xpTab('foryou')">${XP_I.spark}<span>Para si</span></button>
+      <button type="button" class="xp-tab" onclick="xpTab('videos')">${XP_I.play}<span>Vídeos</span></button>
+    </nav>
+
+    <div class="exp-hero-carousel">
+      <div class="exp-hero-clip">
+        <div class="exp-hero-track xp-bleed" id="exp-hero-track"></div>
+        <span class="exp-hero-count" id="exp-hero-count" aria-hidden="true">1/8</span>
+      </div>
     </div>
     <div class="exp-hero-dots" id="exp-hero-dots"></div>
 
-    <div class="exp-sec">
-      <div class="exp-sec-hd">
-        <div class="exp-sec-title">${icon('star',15,2)} Lojas em destaque</div>
-        <div class="exp-sec-more" onclick="go('bazars.html')">Ver todas <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></div>
-      </div>
-      <div id="exp-bazars" class="exp-store-strip"><div style="padding:20px"><span class="spinner spinner-dark"></span></div></div>
+    <div class="xp-cats-wrap" id="xp-cats-wrap">
+      <div class="xp-cats xp-strip xp-bleed" id="xp-cats"></div>
+      <button type="button" class="xp-cats-next" id="xp-cats-next" aria-label="Mais categorias">${XP_I.chevR}</button>
     </div>
 
-    <div class="exp-sec">
-      <div class="exp-sec-hd">
-        <div class="exp-sec-title">Categorias</div>
-        <div class="exp-sec-more" onclick="go('category.html')">Ver todas <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+    <section class="xp-trust" aria-label="Porque comprar no Sokofy">
+      <div class="xp-trust-i"><span class="xp-trust-ico xp-trust-ico--g">${XP_I.shield}</span><b>Compra segura</b></div>
+      <div class="xp-trust-i"><span class="xp-trust-ico xp-trust-ico--b">${XP_I.truck}</span><b>Entrega nacional</b></div>
+      <div class="xp-trust-i"><span class="xp-trust-ico xp-trust-ico--o">${XP_I.phonepay}</span><b>M‑Pesa e e‑Mola</b></div>
+    </section>
+
+    <section class="exp-sec" id="xp-dest-sec">
+      <div class="xp-head">
+        <span class="xp-head-ico xp-head-ico--orange">${XP_I.flame}</span>
+        <div class="xp-head-text"><h2>Destaques</h2><p>Mais procurados esta semana</p></div>
+        <button type="button" class="xp-head-link press" onclick="xpSeeAllDest()">Ver todos ${XP_I.chevR}</button>
       </div>
-      <div class="cat-strip reveal" id="exp-cat-strip"></div>
+      <div class="xp-dest xp-strip xp-bleed" id="xp-dest"></div>
+    </section>
+
+    <section class="exp-sec" id="xp-trend-sec" hidden>
+      <div class="xp-head">
+        <span class="xp-head-ico xp-head-ico--rose">${XP_I.trend}</span>
+        <div class="xp-head-text"><h2>Tendências</h2><p>O que está em alta agora</p></div>
+        <button type="button" class="xp-head-link press" onclick="go('category.html')">Ver mais ${XP_I.chevR}</button>
+      </div>
+      <div class="xp-trend xp-strip xp-bleed" id="xp-trend"></div>
+    </section>
+
+    <button type="button" class="xp-reels press" id="xp-reels" onclick="go('reels.html')">
+      <span class="xp-reels-play">${XP_I.playSolid}</span>
+      <span class="xp-reels-text"><b>Reels em alta</b><span>Descubra conteúdos incríveis</span></span>
+      <span class="xp-reels-thumbs" id="xp-reels-thumbs" aria-hidden="true"></span>
+      <span class="xp-reels-cta">Ver vídeos ${XP_I.arrowR}</span>
+    </button>
+
+    <div class="exp-sec">
+      <div class="xp-head">
+        <span class="xp-head-ico xp-head-ico--purple">${XP_I.store}</span>
+        <div class="xp-head-text"><h2>Lojas em destaque</h2><p>Vendedores mais bem avaliados</p></div>
+        <button type="button" class="xp-head-link press" onclick="go('bazars.html')">Ver todas ${XP_I.chevR}</button>
+      </div>
+      <div id="exp-bazars" class="exp-store-strip"></div>
     </div>
 
+    <div class="xp-head">
+      <span class="xp-head-ico xp-head-ico--blue">${XP_I.bag}</span>
+      <div class="xp-head-text"><h2>Produtos</h2><p>Ordene como preferir</p></div>
+    </div>
     <div class="exp-sort" id="exp-sort">
-      <button class="exp-sort-btn on" data-sort="sales" onclick="setExpSort('sales')">${icon('flame',14,2)} Em alta</button>
-      <button class="exp-sort-btn" data-sort="new" onclick="setExpSort('new')">${icon('sparkle',13,2)} Recentes</button>
-      <button class="exp-sort-btn" data-sort="rating" onclick="setExpSort('rating')">${icon('star',13,2)} Mais avaliados</button>
+      <button class="exp-sort-btn on" data-sort="recommended" onclick="setExpSort('recommended')">Para si</button>
+      <button class="exp-sort-btn" data-sort="sales" onclick="setExpSort('sales')">Em alta</button>
+      <button class="exp-sort-btn" data-sort="new" onclick="setExpSort('new')">Recentes</button>
+      <button class="exp-sort-btn" data-sort="rating" onclick="setExpSort('rating')">Mais avaliados</button>
     </div>
 
-    <div id="exp-grid" class="p-grid" style="margin-top:14px"><div style="text-align:center;padding:40px;grid-column:1/-1"><span class="spinner spinner-dark"></span></div></div>
+    <div id="exp-grid" class="p-grid u-mt-14"></div>
     <div id="exp-loadmore" style="text-align:center;padding:20px;min-height:1px"></div>
   `;
 
-  renderCatStrip('exp-cat-strip', _expCat, cat=>{ _expCat = cat; loadExplore(1); });
+  renderExpCats();
+  // Reserva já o espaço das secções ainda por carregar (esqueletos do mesmo tamanho),
+  // antes de qualquer pedido à rede — senão ficam com altura 0 e tudo aparece apinhado.
+  document.getElementById('xp-dest').innerHTML = xpDestSkeleton();
+  skeletonExpStoreCards(document.getElementById('exp-bazars'), 4);
+  skeletonCards(document.getElementById('exp-grid'), 6);
+  await loadExpBanners();
+  initExpHeroCarousel();
+  loadExpHighlights();
+  loadExpTrends();
+  loadExpReelThumbs();
   loadExpBazars();
   loadExplore(1);
-  initExpHeroCarousel();
 }});
 
-// ─── Carrossel do Hero — 3 slides de marca (Explora/Vende mais/Compra
-// com confiança) + 5 banners de "Ofertas por categoria" (Ofertas
-// gerais/Tecnologia/Casa e Jardim/Beleza/Desportos) = 8 slides ao
-// todo, todos no mesmo carrossel. Swipe nativo via scroll-snap,
-// avanço automático a cada 4s, indicadores sincronizados com a
-// posição real do scroll (funciona tanto no auto-avanço como no
-// swipe manual do utilizador). ──────────────────────────────────
+// ─── Separadores: Explorar (esta página) · Seguindo / Para si (os dois
+// feeds da Home) · Vídeos (Reels). ──────────────────────────────────
+function xpTab(which){
+  if (which === 'videos') { go('reels.html'); return; }
+  if (!Session.user) { go('login.html'); return; }
+  if (which === 'following') go('home.html', { tab:'following' });
+  else go('home.html');
+}
+
+// ─── Categorias em cartões (filtram Destaques + grelha de produtos) ─
+function renderExpCats(){
+  const el = document.getElementById('xp-cats');
+  const wrap = document.getElementById('xp-cats-wrap');
+  const next = document.getElementById('xp-cats-next');
+  if (!el) return;
+  const card = (label, value, ico, color) => {
+    const on = _expCat === value;
+    const bg = color ? `style="background:${color}1F;color:${color}"` : `style="background:var(--surf2);color:var(--b-700)"`;
+    return `<button type="button" class="xp-cat${on ? ' on' : ''}" data-cat="${esc(value)}" onclick="xpPickCat(this)">
+      <span class="xp-cat-ico" ${bg}>${ico}</span><span class="xp-cat-lbl">${esc(label)}</span></button>`;
+  };
+  el.innerHTML = card('Tudo', '', XP_I.grid, '') +
+    CATS.map(c => card(XP_CAT_SHORT[c.l] || c.l, c.l, c.ico, c.color || '#64748B')).join('');
+  const sync = () => {
+    const end = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
+    wrap.classList.toggle('is-end', end);
+  };
+  el.addEventListener('scroll', sync, { passive:true });
+  next.onclick = () => el.scrollBy({ left: Math.max(200, el.clientWidth * .7), behavior:'smooth' });
+  requestAnimationFrame(sync);
+}
+function xpPickCat(btn){
+  const cat = btn.dataset.cat || '';
+  if (cat === _expCat) return;
+  _expCat = cat;
+  document.querySelectorAll('#xp-cats .xp-cat').forEach(b => b.classList.toggle('on', b === btn));
+  btn.scrollIntoView({ behavior:'smooth', inline:'center', block:'nearest' });
+  loadExpHighlights();
+  loadExplore(1);
+}
+
+// ─── Destaques ───────────────────────────────────────────────────────
+let _xpDestGen = 0;
+function xpSeeAllDest(){ go('products.html', { sort:'sales', category:_expCat || undefined }); }
+
+function xpProductCard(p, i){
+  const imgUrl = cldImg(p.images?.[0]?.url || '', 400);
+  const oldPrice = p.originalPrice || p.oldPrice || p.comparePrice || 0;
+  const hasDiscount = oldPrice > p.price;
+  const pct = hasDiscount ? Math.round((1 - p.price / oldPrice) * 100) : 0;
+  // Selo: desconto real primeiro; senão o nº 1 da lista por vendas; senão "Destaque".
+  const badge = hasDiscount ? `<span class="xp-pc-badge disc">-${pct}%</span>`
+    : (i === 0 ? `<span class="xp-pc-badge">Em alta</span>`
+    : (p.featured ? `<span class="xp-pc-badge">Destaque</span>` : ''));
+  const showFav = !Session.user || bzCanBuy(Session.user);
+  return `
+    <div class="xp-pc" id="xpc-${esc(p.id)}" onclick="capturePhotoFlip(this);go('product.html',{id:'${escJsAttr(p.slug || p.id)}'})">
+      <div class="xp-pc-img">
+        ${imgUrl ? `<img decoding="async" src="${esc(imgUrl)}" alt="${esc(p.name)}" loading="lazy" onerror="imgFallback(this)">` : `<span class="xp-pc-nophoto">Sem foto</span>`}
+        ${badge}
+        ${showFav ? `<button type="button" class="xp-pc-fav" aria-label="Guardar nos favoritos" onclick="event.stopPropagation();toggleFavorite('${escJsAttr(p.id)}',this)">${p.isFavorite ? XP_I.heartOn : XP_I.heart}</button>` : ''}
+      </div>
+      <div class="xp-pc-body">
+        <div class="xp-pc-name" title="${esc(p.name)}">${esc(p.name)}</div>
+        ${p.ratingCount ? `<div class="xp-pc-meta xp-pc-meta--rate"><span class="star">${XP_I.star}</span><b>${Number(p.rating || 0).toFixed(1)}</b><span>(${p.ratingCount})</span></div>` : ''}
+        ${p.location ? `<div class="xp-pc-meta xp-pc-meta--loc">${XP_I.pin}<span>${esc(shortLocation(p.location))}</span></div>` : ''}
+        <div class="xp-pc-price"><b>${fmtMT(p.price)}</b>${hasDiscount ? `<s>${fmtMT(oldPrice)}</s>` : ''}</div>
+      </div>
+    </div>`;
+}
+
+// Esqueleto dos Destaques — mesmo tamanho dos cartões reais (reserva o espaço).
+function xpDestSkeleton(){
+  return Array.from({ length: 4 }, () => `
+    <div class="xp-pc skel-card"><div class="xp-pc-img"></div>
+      <div class="xp-pc-body"><div class="ln" style="width:80%"></div><div class="ln" style="width:55%"></div><div class="ln" style="width:65%"></div></div></div>`).join('');
+}
+
+async function loadExpHighlights(){
+  const el = document.getElementById('xp-dest');
+  if (!el) return;
+  const gen = ++_xpDestGen;
+  el.innerHTML = xpDestSkeleton();
+  try{
+    const r = await api.get('/products', { category: _expCat || undefined, sort:'sales', page:1, limit:10 });
+    if (gen !== _xpDestGen) return; // mudou de categoria entretanto
+    const items = r?.data?.products || [];
+    el.innerHTML = items.length
+      ? items.map(xpProductCard).join('')
+      : `<div class="xp-empty">Ainda sem destaques ${_expCat ? 'nesta categoria' : 'por agora'}.</div>`;
+  }catch(e){
+    if (gen !== _xpDestGen) return;
+    el.innerHTML = `<div class="xp-empty">Não foi possível carregar os destaques. <button type="button" class="xp-head-link" onclick="loadExpHighlights()">Tentar novamente</button></div>`;
+  }
+}
+
+// ─── Tendências: categorias com mais produtos activos ───────────────
+async function loadExpTrends(){
+  const sec = document.getElementById('xp-trend-sec');
+  const el = document.getElementById('xp-trend');
+  if (!sec || !el) return;
+  try{
+    const r = await api.get('/products/categories-overview');
+    const cats = (r?.data?.categories || []).filter(c => c.count > 0)
+      .sort((a, b) => b.count - a.count).slice(0, 8);
+    if (!cats.length) return;
+    el.innerHTML = cats.map(c => {
+      const meta = CATS.find(x => x.l === c.category);
+      const color = meta?.color || '#64748B';
+      const label = XP_CAT_SHORT[c.category] || c.category;
+      return `
+      <div class="xp-tr press" onclick="go('products.html',{category:'${escJsAttr(c.category)}'})" role="button" tabindex="0" aria-label="${esc(label)}, ${c.count} produtos">
+        <div class="xp-tr-art" style="background:linear-gradient(135deg,${color}2E 0%,${color}66 100%);color:${color}">${meta?.ico || XP_I.grid}</div>
+        <div class="xp-tr-foot">
+          <div><div class="xp-tr-name">${esc(label)}</div><div class="xp-tr-count" title="${c.count} produtos">${xpFmtCount(c.count)} ${Number(c.count) === 1 ? 'produto' : 'produtos'}</div></div>
+          <span class="xp-tr-go">${XP_I.chevR}</span>
+        </div>
+      </div>`;
+    }).join('');
+    sec.hidden = false;
+  }catch{ /* secção opcional — fica escondida se falhar */ }
+}
+
+// ─── Reels em alta: miniaturas reais (só em ecrãs largos) ───────────
+async function loadExpReelThumbs(){
+  const box = document.getElementById('xp-reels-thumbs');
+  if (!box || window.innerWidth < 520) return;
+  try{
+    const r = await api.get('/reels', { page:1, limit:3 });
+    const urls = (r?.data?.reels || []).map(x => {
+      const imgs = x.images?.length ? x.images.map(i => i.url) : (x.imageUrl ? [x.imageUrl] : []);
+      return x.videoUrl ? cldVideoPoster(x.videoUrl, 200) : (imgs[0] ? cldImg(imgs[0], 200) : '');
+    }).filter(Boolean).slice(0, 3);
+    if (!urls.length) return;
+    box.innerHTML = urls.map(u => `<img decoding="async" src="${esc(u)}" alt="" loading="lazy" onerror="this.remove()">`).join('');
+    box.classList.add('has');
+  }catch{ /* decorativo */ }
+}
+
+// ─── Carrossel do Hero — 3 slides de marca + 5 banners de categoria
+// (8 no total). Cada slide ocupa quase toda a largura e o SEGUINTE
+// ESPREITA à direita (e o anterior à esquerda), como no mockup. Swipe
+// nativo por scroll-snap, avanço automático a cada 4s e indicadores
+// sincronizados com a posição real do scroll. ────────────────────────
 const EXP_HERO_SLIDES = [
-  { type:'txt', h1: 'Explora o melhor <span>do Bazares</span>', sub: 'Descobre lojas, produtos e novidades perto de ti.', img: 'img/hero-market.jpg', cta:'DESCOBRIR', cat:null },
-  { type:'txt', h1: 'Vende mais <span>com o teu bazar</span>', sub: 'Uma loja online completa para impulsionar as tuas vendas.', img: 'images/vantagens/01_vende_mais.png', cta:'COMEÇAR A VENDER', href:'my-bazar.html' },
-  { type:'txt', h1: 'Compra com <span>confiança</span>', sub: 'Compras seguras, vendedores verificados e entrega em todo o país.', img: 'images/vantagens/02_compra_confianca.png', cta:'COMPRAR AGORA', href:'products.html' },
-  { type:'img', img:'images/banners/ofertas.jpg', alt:'As melhores ofertas — até 30% OFF', cat:'' },
-  { type:'img', img:'images/banners/tecnologia.jpg', alt:'Tecnologia', cat:'Electrónicos' },
-  { type:'img', img:'images/banners/casa-jardim.jpg', alt:'Casa e Jardim', cat:'Casa e Jardim' },
-  { type:'img', img:'images/banners/beleza.jpg', alt:'Beleza', cat:'Saúde e Beleza' },
-  { type:'img', img:'images/banners/desportos.jpg', alt:'Desportos', cat:'Desporto' }
+  { type:'txt', h1: 'Explore o melhor <span>do Sokofy</span>', sub: 'Descubra lojas, produtos e novidades perto de si.', ico:'compass', cta:'Descobrir', cat:null },
+  { type:'txt', h1: 'Venda mais <span>com o seu bazar</span>', sub: 'Uma loja online completa para impulsionar as suas vendas.', img: 'images/vantagens/01_vende_mais.png', cta:'Começar a vender', href:'my-bazar.html' },
+  { type:'txt', h1: 'Compre com <span>confiança</span>', sub: 'Compras seguras, vendedores verificados e entrega em todo o país.', img: 'images/vantagens/02_compra_confianca.png', cta:'Comprar agora', href:'products.html' },
+  { type:'txt', h1: 'As melhores <span>ofertas</span>', sub: 'Promoções e descontos de vendedores de todo o país.', ico:'percent', cta:'Ver ofertas', cat:'' },
+  { type:'txt', h1: 'Tecnologia <span>sempre à mão</span>', sub: 'Telemóveis, acessórios e eletrónicos de lojas verificadas.', ico:'bulb', cta:'Ver tecnologia', cat:'Electrónicos' },
+  { type:'txt', h1: 'Casa <span>e jardim</span>', sub: 'Tudo para decorar, arrumar e cuidar do seu espaço.', ico:'home', cta:'Ver casa e jardim', cat:'Casa e Jardim' },
+  { type:'txt', h1: 'Beleza <span>e cuidados</span>', sub: 'Produtos de beleza e saúde de bazares de confiança.', ico:'heart', cta:'Ver beleza', cat:'Saúde e Beleza' },
+  { type:'txt', h1: 'Desporto <span>em movimento</span>', sub: 'Equipamento e roupa para treinar e jogar.', ico:'trophy', cta:'Ver desporto', cat:'Desporto' }
 ];
+// Banners geridos pelo admin (GET /banners): entram a seguir aos slides fixos. Sem banners ou com
+// falha de rede, o carrossel fica como estava. Impressão e clique são contados no backend.
+async function loadExpBanners(){
+  try{
+    const r=await api.get('/banners',{ placement:'EXPLORE' });
+    const list=(r?.data?.banners||r?.data?.items||[]).filter(b=>b&&b.imageUrl);
+    list.forEach(b=>{
+      EXP_HERO_SLIDES.push({ type:'img', img:b.imageUrl, alt:b.title||'Destaque', cat:'', banner:b });
+      api.post(`/banners/${encodeURIComponent(b.id)}/impression`,{}).catch(()=>{});
+    });
+  }catch(_){}
+}
+function _expBannerOpen(b){
+  api.post(`/banners/${encodeURIComponent(b.id)}/click`,{}).catch(()=>{});
+  const v=b.linkValue||'';
+  if(b.linkType==='PRODUCT'&&v) go('product.html',{id:v});
+  else if(b.linkType==='BAZAR'&&v) go('bazar.html',{id:v});
+  else if(b.linkType==='CATEGORY'&&v) setExpCatFromBanner(v);
+  else if(b.linkType==='URL'&&/^https?:\/\//i.test(v)) window.open(v,'_blank','noopener');
+}
 let _expHeroIdx = 0, _expHeroTimer = null;
 
 function _expHeroGo(idx){
   const s = EXP_HERO_SLIDES[idx];
-  if(s.type==='img'){ setExpCatFromBanner(s.cat); }
+  if(s.banner){ _expBannerOpen(s.banner); return; }
+  if(s.type==='img' || typeof s.cat==='string'){ setExpCatFromBanner(s.cat); }
   else if(s.href){ go(s.href); }
   else { document.getElementById('exp-grid')?.scrollIntoView({behavior:'smooth',block:'start'}); }
 }
@@ -180,23 +641,34 @@ function initExpHeroCarousel(){
   const dotsEl = document.getElementById('exp-hero-dots');
   if(!track || !dotsEl) return;
   track.innerHTML = EXP_HERO_SLIDES.map((s,i) => s.type==='img' ? `
-    <button type="button" class="exp-hero-slide exp-hero-slide--img" aria-label="${esc(s.cta || s.alt || 'Ver destaque')}" style="background-image:url('${s.img}')" onclick="_expHeroGo(${i})"><img src="${s.img}" alt="${esc(s.alt||'')}" loading="lazy"></button>
+    <button type="button" class="exp-hero-slide exp-hero-slide--img${i===0?' is-active':''}" aria-label="${esc(s.alt || 'Ver destaque')}" onclick="_expHeroGo(${i})"><img decoding="async" src="${s.img}" alt="${esc(s.alt||'')}" loading="lazy" draggable="false"></button>
   ` : `
-    <div class="exp-hero-slide exp-hero-slide--txt">
+    <div class="exp-hero-slide exp-hero-slide--txt${i===0?' is-active':''}">
       <div class="exp-hero-text">
-        <h1>${s.h1}</h1>
+        <h2>${s.h1}</h2>
         <p>${s.sub}</p>
-        <button class="exp-hero-btn" onclick="_expHeroGo(${i})">${icon('send',14,2.4)} ${s.cta}</button>
+        <button class="exp-hero-btn" onclick="_expHeroGo(${i})">${s.cta}</button>
       </div>
-      <div class="exp-hero-img"><img src="${s.img}" alt="" loading="lazy"></div>
+      ${s.img ? `<div class="exp-hero-img"><img decoding="async" src="${s.img}" alt="" loading="lazy" draggable="false"></div>` : `<div class="exp-hero-img exp-hero-img--ico" aria-hidden="true">${icon(s.ico||'store',34,1.7)}</div>`}
     </div>
   `).join('');
   dotsEl.innerHTML = EXP_HERO_SLIDES.map((_,i) => `<span class="${i===0?'on':''}" onclick="_expHeroScrollTo(${i})"></span>`).join('');
 
+  const slides = () => Array.from(track.children);
+  const gutPx = () => parseFloat(getComputedStyle(track).paddingLeft) || 0;
+  const markActive = (i) => {
+    _expHeroIdx = i;
+    dotsEl.querySelectorAll('span').forEach((d,idx) => d.classList.toggle('on', idx === i));
+    slides().forEach((s,idx) => s.classList.toggle('is-active', idx === i));
+    const cnt = document.getElementById('exp-hero-count');
+    if (cnt) cnt.textContent = (i + 1) + '/' + EXP_HERO_SLIDES.length;
+  };
+  // O slide "activo" é o que está mais perto do início da área visível.
   const syncDots = () => {
-    const w = track.clientWidth || 1;
-    _expHeroIdx = Math.round(track.scrollLeft / w);
-    dotsEl.querySelectorAll('span').forEach((d,i) => d.classList.toggle('on', i === _expHeroIdx));
+    const x = track.scrollLeft + gutPx();
+    let best = 0, bestD = Infinity;
+    slides().forEach((s, i) => { const d = Math.abs(s.offsetLeft - x); if (d < bestD) { bestD = d; best = i; } });
+    if (best !== _expHeroIdx) markActive(best);
   };
   let scrollRaf = null;
   track.addEventListener('scroll', () => {
@@ -204,29 +676,52 @@ function initExpHeroCarousel(){
     scrollRaf = requestAnimationFrame(syncDots);
   }, { passive:true });
 
+  // Usa a posição REAL do elemento (offsetLeft) em vez de multiplicar
+  // larguras arredondadas — imune ao desvio de fracções de pixel dos
+  // ecrãs Android. Corrige à força a posição final passado o tempo da
+  // transição suave (alguns WebViews não terminam no ponto de encaixe).
+  // Avanço automático e toque nos pontos: o banner novo aparece no lugar do
+  // anterior com um fade (nunca se vêem dois ao mesmo tempo). O deslize
+  // continua a existir só quando é o dedo a arrastar.
+  function _expHeroSnapTo(i, smooth){
+    const el = slides()[i];
+    if (!el) return;
+    markActive(i);
+    const left = Math.max(0, el.offsetLeft - gutPx());
+    track.style.scrollSnapType = 'none';
+    track.scrollTo({ left, behavior: 'auto' });
+    if (smooth) {
+      el.classList.remove('is-enter'); void el.offsetWidth; el.classList.add('is-enter');
+      el.addEventListener('animationend', () => el.classList.remove('is-enter'), { once:true });
+    }
+    Bazares.pageTimeout.set(() => {
+      if (track.isConnected) {
+        if (Math.abs(track.scrollLeft - Math.min(left, track.scrollWidth - track.clientWidth)) > 2) track.scrollLeft = left;
+        track.style.scrollSnapType = '';
+      }
+    }, 60);
+  }
+
   const restartAutoplay = () => {
     if (_expHeroTimer) clearInterval(_expHeroTimer);
     _expHeroTimer = setInterval(() => {
-      const next = (_expHeroIdx + 1) % EXP_HERO_SLIDES.length;
-      track.scrollTo({ left: next * track.clientWidth, behavior:'smooth' });
+      _expHeroSnapTo((_expHeroIdx + 1) % EXP_HERO_SLIDES.length, true);
     }, 4000);
   };
-  // Pausa o avanço automático enquanto o dedo está no ecrã (swipe manual)
-  // e retoma 4s depois de largar, para o gesto do utilizador nunca ser
-  // interrompido a meio por um avanço automático.
-  track.addEventListener('touchstart', () => { if (_expHeroTimer) clearInterval(_expHeroTimer); }, { passive:true });
-  track.addEventListener('touchend', restartAutoplay, { passive:true });
+  // Pausa o avanço automático enquanto o dedo está no ecrã e retoma ao largar.
+  track.addEventListener('touchstart', () => { if (_expHeroTimer) clearInterval(_expHeroTimer); dotsEl.classList.add('paused'); }, { passive:true });
+  track.addEventListener('touchend', () => { dotsEl.classList.remove('paused'); restartAutoplay(); }, { passive:true });
   restartAutoplay();
-  // Ronda 38 — sem isto, ao sair desta página via SPA o intervalo do
-  // carrossel ficava preso no closure desta execução e continuava a
-  // correr para sempre em segundo plano.
-  document.addEventListener('bz:spa-leave', () => { if (_expHeroTimer) clearInterval(_expHeroTimer); }, { once:true });
-}
+  window._expHeroScrollTo = (i) => { _expHeroSnapTo(i, true); restartAutoplay(); };
 
-window._expHeroScrollTo = function(i){
-  const track = document.getElementById('exp-hero-track');
-  if (track) track.scrollTo({ left: i * track.clientWidth, behavior:'smooth' });
-};
+  // Sem isto, ao sair desta página via SPA o intervalo ficava preso no
+  // closure e corria para sempre; idem o IntersectionObserver do scroll
+  // infinito (isolate() expõe as variáveis do topo a `window`).
+  document.addEventListener('bz:spa-leave', () => {
+    if (_expHeroTimer) clearInterval(_expHeroTimer);
+    if (_expIO) _expIO.disconnect();
+  }, { once:true });
+}
 
 function setExpSort(sort){
   _expSort = sort;
@@ -234,44 +729,28 @@ function setExpSort(sort){
   loadExplore(1);
 }
 
-// ─── Banners de categoria — clicar num banner filtra a grelha de
-// produtos por essa categoria (mesmo filtro dos chips de Categorias)
-// e desloca a página até à grelha, para o resultado ficar visível. ──
+// ─── Banners de categoria — tocar filtra Destaques + grelha por essa
+// categoria (como os cartões de categoria) e desce até à grelha. ─────
 function setExpCatFromBanner(cat){
-  _expCat = cat;
+  _expCat = cat || '';
+  document.querySelectorAll('#xp-cats .xp-cat').forEach(b => b.classList.toggle('on', (b.dataset.cat || '') === _expCat));
+  loadExpHighlights();
   loadExplore(1);
-  document.getElementById('exp-grid')?.scrollIntoView({behavior:'smooth',block:'start'});
+  document.getElementById('xp-dest-sec')?.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
 // ─── Lojas em destaque — cartões com logo, categoria, avaliação,
 // localização e botão de Seguir (reaproveita feedFollowBtnHtml/
-// feedToggleFollow, os mesmos usados no feed, para que o estado de
-// "A seguir" fique sempre sincronizado em toda a app). ─────────────
+// feedToggleFollow, os mesmos do feed). ──────────────────────────────
 async function loadExpBazars(){
   const el = document.getElementById('exp-bazars');
+  skeletonExpStoreCards(el, 4);
   try{
     const r = await api.get('/bazars', { sort: 'rating', limit: 12 });
     const bazars = r?.data?.bazars || [];
-    el.innerHTML = bazars.map(b=>{
-      const verified = !!(b.seller?.verifiedSeller || b.verified);
-      const rating = b.seller?.rating || 0;
-      const ratingCount = b.seller?.ratingCount || 0;
-      return `
-      <div class="exp-store-card" onclick="go('bazar.html',{id:'${escJsAttr(b.slug||b.id)}'})">
-        <div class="exp-store-top">
-          ${storeAvatar(b.name,42,bazarLogo(b),verified)}
-          <div style="min-width:0">
-            <div class="exp-store-name">${esc(b.name)}</div>
-            <div class="exp-store-cat">${esc(b.category||'Loja')}</div>
-          </div>
-        </div>
-        <div class="exp-store-rating">${stars(rating)} ${ratingCount ? rating.toFixed(1)+' ('+ratingCount+')' : 'Sem avaliações'}</div>
-        ${b.location ? `<div class="exp-store-loc"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ${esc(b.location)}</div>` : ''}
-        <div class="exp-store-follow" onclick="event.stopPropagation()">${feedFollowBtnHtml(b.id, !!b.isFollowing)}</div>
-      </div>`;
-    }).join('') || `<div style="padding:20px;color:var(--t4);font-size:12.5px">Ainda sem lojas para mostrar.</div>`;
-  }catch{
-    el.innerHTML = '';
+    el.innerHTML = bazars.map(expStoreCardHtml).join('') || `<div class="xp-empty">Ainda sem lojas para mostrar.</div>`;
+  }catch(e){
+    el.innerHTML = `<div class="xp-empty">Não foi possível carregar as lojas.<button type="button" class="xp-head-link" onclick="loadExpBazars()">Tentar novamente</button></div>`;
   }
 }
 
@@ -281,7 +760,7 @@ function _setupExpInfiniteScroll(){
   if (!sentinel) return;
   if (_expIO) _expIO.disconnect();
   _expIO = new IntersectionObserver(entries=>{
-    if (entries[0].isIntersecting && !_expLoading && (!_expMeta.pages || _expMeta.page < _expMeta.pages)) loadExplore(_expPage+1);
+    if (entries[0].isIntersecting && !_expLoading && !_expDone) loadExplore(_expPage+1);
   }, { rootMargin: '600px 0px' });
   _expIO.observe(sentinel);
 }
@@ -291,20 +770,22 @@ async function loadExplore(page){
   _expLoading = true;
   const grid = document.getElementById('exp-grid');
   const loadmoreEl = document.getElementById('exp-loadmore');
-  if(page===1) grid.innerHTML = `<div style="text-align:center;padding:40px;grid-column:1/-1"><span class="spinner spinner-dark"></span></div>`;
+  if(page===1){ _expDone = false; skeletonCards(grid, 6); }
   else loadmoreEl.innerHTML = `<span class="spinner spinner-dark"></span>`;
   try{
     const r = await api.get('/products', { category: _expCat||undefined, sort: _expSort, page, limit: 24 });
     const products = r?.data?.products || [];
     _expMeta = r?.data?.meta || {};
-    if(page===1) grid.innerHTML = products.length ? '' : `<div class="empty" style="grid-column:1/-1"><h3>Sem resultados</h3><p>Experimenta outra categoria</p></div>`;
-    grid.insertAdjacentHTML('beforeend', products.map(productCard).join(''));
+    // Fim da lista: vazia, página incompleta, ou o servidor diz que não há mais páginas.
+    _expDone = !products.length || (_expMeta.pages ? (_expMeta.page || page) >= _expMeta.pages : products.length < 24);
+    if(page===1) grid.innerHTML = products.length ? '' : `<div class="empty u-col-span"><h3>Sem resultados</h3><p>Experimente outra categoria</p></div>`;
+    grid.insertAdjacentHTML('beforeend', bzVisibleProducts(products).map(productCard).join(''));
     _expPage = page;
     loadmoreEl.innerHTML = '';
     _setupExpInfiniteScroll();
   }catch(e){
-    if(page===1) grid.innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${esc(apiErrorMessage(e))}</h3></div>`;
-    else loadmoreEl.innerHTML = `<button type="button" class="btn btn-soft btn-sm" onclick="loadExplore(${page})">Tentar novamente</button>`;
+    if(page===1) grid.innerHTML = errorStateHtml(apiErrorMessage(e), 'loadExplore(1)');
+    else { _expDone = true; loadmoreEl.innerHTML = `<button type="button" class="btn btn-soft btn-sm" onclick="_expDone=false;loadExplore(${page})">Tentar novamente</button>`; }
   } finally {
     _expLoading = false;
   }

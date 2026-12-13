@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Menu — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Menu do Sokofy — atalhos para a sua loja, compras, carteira, comunidades e definições.">
+<link rel="canonical" href="https://bazares.pages.dev/menu.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Menu — Sokofy">
+<meta property="og:description" content="Menu do Sokofy — atalhos para a sua loja, compras, carteira, comunidades e definições.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/menu.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Menu — Sokofy">
+<meta name="twitter:description" content="Menu do Sokofy — atalhos para a sua loja, compras, carteira, comunidades e definições.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript><link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+body{background:var(--surf2)}
+.mn{padding:12px 12px max(28px,env(safe-area-inset-bottom,0px));min-height:calc(100dvh - var(--tb-h,56px))}
+.mn button{font-family:var(--f-body);text-align:left;color:var(--text)}
+.mn-card{display:flex;align-items:center;gap:12px;width:100%;background:var(--surf);border:1px solid var(--brd);border-radius:14px;padding:12px 14px}
+.mn-card:active,.mn-q:active,.mn-row:active{background:var(--surf2)}
+.mn-me b{display:block;font-size:16px;font-weight:700;line-height:1.25}
+.mn-me small{display:block;font-size:13px;color:var(--t3)}
+.mn-go{margin-left:auto;color:var(--t4);display:inline-flex;flex:none}
+.mn-find{position:relative;display:block;margin:12px 0 0;padding:0;text-transform:none;letter-spacing:0}
+.mn-find>span{position:absolute;left:14px;width:18px;height:18px;margin:0;top:50%;transform:translateY(-50%);color:var(--t3);display:flex;pointer-events:none}
+.mn-find>span svg{width:18px;height:18px}
+.mn-find input{box-sizing:border-box;width:100%;height:44px;border-radius:12px;border:1px solid var(--brd);background:var(--surf);padding:0 14px 0 42px!important;font:500 14px var(--f-body);color:var(--text)}
+.mn-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.mn-q{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:13px 4px 11px;background:var(--surf);border:1px solid var(--brd);border-radius:14px;font-size:12px;font-weight:600;text-align:center!important}
+.mn-ico{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none}
+.mn-ico{--c:var(--b-600);color:var(--c);background:color-mix(in srgb,var(--c) 13%,var(--surf))}
+.mn-ico[data-c=g]{--c:#15803D}
+.mn-ico[data-c=o]{--c:#C2410C}
+.mn-ico[data-c=v]{--c:#6D28D9}
+.mn-ico[data-c=r]{--c:#BE123C}
+.mn-ico[data-c=t]{--c:#0F766E}
+.mn-ico[data-c=s]{--c:#334155}
+:root[data-theme="dark"] .mn-ico[data-c=b]{--c:var(--b-400)}
+:root[data-theme="dark"] .mn-ico[data-c=g]{--c:#4ADE80}
+:root[data-theme="dark"] .mn-ico[data-c=o]{--c:#FB923C}
+:root[data-theme="dark"] .mn-ico[data-c=v]{--c:#A78BFA}
+:root[data-theme="dark"] .mn-ico[data-c=r]{--c:#FB7185}
+:root[data-theme="dark"] .mn-ico[data-c=t]{--c:#2DD4BF}
+:root[data-theme="dark"] .mn-ico[data-c=s]{--c:#CBD5E1}
+.mn-q:active .mn-ico,.mn-row:active .mn-ico{transform:scale(.94)}
+.mn-ico{transition:transform .12s ease}
+
+.mn-q em{position:absolute;top:7px;right:calc(50% - 28px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--red);color:#fff;font-style:normal;font-size:11px;font-weight:700;display:grid;place-items:center;border:2px solid var(--surf)}
+.mn-shop{margin-top:8px}
+.mn-shop b{display:block;font-size:15px;font-weight:700}
+.mn-shop small{font-size:12px;color:var(--t3)}
+.mn-shop .mn-ico{background:var(--b-600);color:#fff}
+.mn-sec{font-size:13px;font-weight:700;color:var(--t3);margin:18px 4px 8px}
+.mn-grplist{position:static;max-height:none;box-shadow:none;margin:0;background:var(--surf);border:1px solid var(--brd);border-radius:14px;overflow:hidden}
+.mn-row{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;padding:10px 14px;font-size:14px;font-weight:500}
+.mn-row+.mn-row{border-top:1px solid var(--brd)}
+.mn-row .mn-ico{width:32px;height:32px;border-radius:10px}
+.mn-row.gold .mn-ico{background:var(--amb-50,#fdf3dc);color:var(--amb-600,#b7791f)}
+:root[data-theme="dark"] .mn-row.gold .mn-ico{background:color-mix(in srgb,#FFC120 16%,var(--surf));color:#FFC120}
+.mn-nb{margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--red);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
+.mn-nb+.mn-go{margin-left:6px}
+.mn-empty{text-align:center;color:var(--t3);padding:36px 12px}
+.mn-empty b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
+.mn-out{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:18px;padding:13px;border-radius:14px;background:var(--surf);border:1px solid var(--brd);font-size:15px;font-weight:700;color:var(--red)!important;text-align:center!important}
+.mn-out:active{background:var(--surf2)}
+.mn [hidden]{display:none!important}
+@media (min-width:640px){.mn{max-width:560px;margin:0 auto}}
+</style>
+</head>
+<body data-require-auth="1">
+<header id="topbar"></header>
+<div class="overlay" id="overlay"></div>
+<aside id="sidebar" class="closed"></aside>
+<main id="main">
+  <div class="mn" id="mn"></div>
+</main>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script>
+<script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","mais.html","menu.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
+<script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script>
+initPage({ active: 'menu.html', requireAuth: true, onReady: (user) => mnInit(user) });
+
+// Cada atalho tem a sua cor (só SVG, sem emojis). O dourado fica reservado ao Premium.
+const MN_TILES = [
+  ['my-bazar.html', 'store', 'O meu Bazar'],
+  ['dashboard.html', 'pulse', 'Painel'],
+  ['chat.html', 'chat', 'Mensagens'],
+  ['my-orders.html', 'box', 'Encomendas'],
+  ['cart.html', 'cart', 'Carrinho'],
+  ['favorites.html', 'heart', 'Favoritos'],
+  ['comunidades.html', 'users', 'Comunidades'],
+  ['amigos.html', 'users', 'Amigos'],
+  ['reels.html', 'play', 'Reels'],
+  ['explorar.html', 'compass', 'Explorar'],
+  ['meufeed.html', 'grid', 'O meu feed'],
+  ['my-products.html', 'tag', 'Produtos'],
+  ['kit-vendedor.html', 'image', 'Kit do vendedor'],
+  ['wallet.html', 'wallet', 'Carteira'],
+  ['premium.html', 'star', 'Premium'],
+  ['ranking.html', 'trophy', 'Ranking'],
+  ['notifications.html', 'bell', 'Notificações'],
+  ['finance.html', 'bars', 'Finanças'],
+  ['mais.html', 'clipboard', 'Mais funções']
+];
+const MN_ADMIN = [
+  ['admin.html', 'pulse', 'Visão geral'],
+  ['admin-users.html', 'user', 'Utilizadores'],
+  ['admin-products.html', 'box', 'Produtos'],
+  ['admin-orders.html', 'cart', 'Encomendas'],
+  ['admin-finance.html', 'bars', 'Financeiro'],
+  ['admin-wallet.html', 'wallet', 'Carteiras'],
+  ['admin-premium.html', 'star', 'Códigos Premium'],
+  ['admin-denuncias.html', 'flag', 'Denúncias'],
+  ['admin-broadcast.html', 'megaphone', 'Alertas'],
+  ['admin-reports.html', 'clipboard', 'Relatórios']
+];
+const MN_SETTINGS = [
+  ['settings.html', 'settings', 'Definições'],
+  ['pessoa.html?edit=1', 'user', 'Editar perfil'],
+  ['pessoa.html?edit=info', 'envelope', 'Informações da conta'],
+  ['pessoa.html?edit=addr', 'pin', 'Endereço de levantamento'],
+  ['privacy.html', 'lock', 'Privacidade'],
+  ['terms.html', 'clipboard', 'Termos de utilização']
+];
+const MN_ACT = [
+  ['@saved', 'bookmark', 'Guardados'],
+  ['@recent', 'clock', 'Vistos recentemente'],
+  ['@again', 'refresh', 'Comprar de novo'],
+  ['@deals', 'percent', 'Ofertas e promoções'],
+  ['comparar.html', 'sliders', 'Comparar produtos'],
+  ['lista.html', 'cart', 'Lista de compras'],
+  ['@disp', 'flag', 'As minhas disputas'],
+  ['meufeed.html', 'grid', 'Os meus posts'],
+  ['rascunhos.html', 'type', 'Rascunhos'],
+  ['@addr', 'pin', 'Moradas de entrega'],
+  ['@verif', 'check', 'Verificação da conta']
+];
+const MN_HELP = [
+  ['support.html', 'support', 'Centro de ajuda'],
+  ['seller-guidelines.html', 'store', 'Regras para vendedores'],
+  ['refund-policy.html', 'rotateLeft', 'Política de reembolso']
+];
+
+// Cor por ícone (significado, não decoração): verde = dinheiro/compras, laranja = produtos/vendas,
+// violeta = comunidade, rosa = favoritos/alertas, verde-azulado = descoberta/ajuda, cinzento-escuro = definições.
+const MN_COL = { store:'o', pulse:'v', chat:'b', box:'o', cart:'g', heart:'r', users:'v', play:'r', compass:'t', grid:'b', tag:'o', image:'v',
+  wallet:'g', star:'o', trophy:'o', bell:'o', bars:'g', clipboard:'s', user:'b', settings:'s', envelope:'t', pin:'r', lock:'s',
+  bookmark:'v', clock:'s', refresh:'t', percent:'r', sliders:'s', flag:'o', type:'s', check:'g', support:'t', rotateLeft:'o', megaphone:'o' };
+const MN_COL_HREF = { 'amigos.html':'b', 'comunidades.html':'v', 'referrals.html':'r', 'terms.html':'s', 'seller-guidelines.html':'o', 'finance.html':'g', 'dashboard.html':'v', 'my-products.html':'o', 'lista.html':'g', '@disp':'o', '@verif':'g', 'mais.html':'s' };
+const mnColor = (href, ico) => MN_COL_HREF[href] || MN_COL[ico] || 'b';
+
+function mnGo(href) {
+  if (href[0] === '@') return `goMais('${href.slice(1)}')`;
+  const [page, qs] = href.split('?');
+  if (!qs) return `go('${page}')`;
+  const o = {}; new URLSearchParams(qs).forEach((v, k) => { o[k] = v; });
+  return `go('${page}',${JSON.stringify(o)})`;
+}
+const MN_ATTR = h => mnGo(h).replace(/"/g, '&quot;');
+// Selos só com números reais (estado da app); sem número = sem selo.
+function mnBadge(href) {
+  let n = 0;
+  try {
+    if (href === 'chat.html') n = +Bazares.State.get('unreadChat') || 0;
+    if (href === 'notifications.html') n = +Bazares.State.get('unreadNotif') || 0;
+  } catch (e) {}
+  return n > 0 ? (n > 9 ? '9+' : String(n)) : '';
+}
+function mnRow([href, ico, label], gold) {
+  const nb = mnBadge(href);
+  return `<button class="mn-row${gold ? ' gold' : ''}" data-k="${esc(label.toLowerCase())}" onclick="${MN_ATTR(href)}"><span class="mn-ico" data-c="${mnColor(href, ico)}">${icon(ico, 17, 2)}</span><span>${esc(label)}</span>${nb ? `<span class="mn-nb">${nb}</span>` : ''}<span class="mn-go">${icon('chevronRight', 16, 2.2)}</span></button>`;
+}
+function mnQuick([href, ico, label]) {
+  const nb = mnBadge(href);
+  return `<button class="mn-q" onclick="${MN_ATTR(href)}"><span class="mn-ico" data-c="${mnColor(href, ico)}">${icon(ico, 19, 2)}</span>${esc(label)}${nb ? `<em>${nb}</em>` : ''}</button>`;
+}
+// Grupos (usam as mesmas listas de rotas de antes; nada foi retirado).
+const MN_QUICK = [['my-orders.html', 'box', 'Encomendas'], ['chat.html', 'chat', 'Mensagens'], ['cart.html', 'cart', 'Carrinho'], ['favorites.html', 'heart', 'Favoritos']];
+function mnGroups(isAdmin) {
+  const pick = (list, hrefs) => hrefs.map(h => list.find(x => x[0] === h)).filter(Boolean);
+  const all = [...MN_TILES, ...MN_ACT, ...MN_SETTINGS, ...MN_HELP];
+  const g = [
+    ['Vender', pick(all, ['my-products.html', 'dashboard.html', 'finance.html'])],
+    ['Compras', pick(all, ['@again', 'lista.html', 'comparar.html', '@recent', '@saved', '@deals', '@disp', '@addr'])],
+    ['Comunidade', pick(all, ['explorar.html', 'reels.html', 'comunidades.html', 'amigos.html', 'meufeed.html', 'rascunhos.html', 'ranking.html'])],
+    ['Carteira e conta', pick(all, ['wallet.html', 'premium.html', 'notifications.html', '@verif', 'mais.html']).concat([['referrals.html', 'heart', 'Convidar amigos']])],
+    ['Definições', pick(all, ['settings.html', 'pessoa.html?edit=1', 'pessoa.html?edit=info', 'pessoa.html?edit=addr', 'privacy.html'])],
+    ['Ajuda', pick(all, ['support.html', 'seller-guidelines.html', 'refund-policy.html', 'terms.html'])]
+  ];
+  if (isAdmin) g.splice(5, 0, ['Administração', MN_ADMIN]);
+  return g;
+}
+function mnFilter(v) {
+  const q = (v || '').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  let total = 0;
+  document.querySelectorAll('.mn-grp').forEach(g => {
+    let n = 0;
+    g.querySelectorAll('.mn-row').forEach(r => {
+      const k = (r.dataset.k || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || k.includes(q); r.hidden = !ok; if (ok) n++;
+    });
+    g.hidden = !n; total += n;
+  });
+  document.querySelectorAll('.mn-top').forEach(e => { e.hidden = !!q; });
+  const none = document.getElementById('mn-none'); if (none) none.hidden = total > 0;
+}
+function mnInit(user) {
+  const root = document.getElementById('mn');
+  if (!root || !user) return;
+  const isAdmin = user.role === 'ADMIN';
+  const photo = (typeof userPhoto === 'function') ? userPhoto(user) : null;
+  root.innerHTML =
+    `<div class="mn-me-row"><button class="mn-card mn-me" onclick="go('pessoa.html')">${avatar(user.name, 48, photo)}<span style="min-width:0"><b>${esc(user.name || '')}</b><small>Ver o seu perfil</small></span><span class="mn-go">${icon('chevronRight', 18, 2.2)}</span></button><button class="mn-gear" onclick="go('settings.html')" aria-label="Definições" title="Definições">${icon('settings', 22, 1.9)}<em>Definições</em></button></div>`
+    + `<label class="mn-find"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><input type="search" placeholder="Procurar no menu" aria-label="Procurar no menu" autocomplete="off" oninput="mnFilter(this.value)"></label>`
+    + `<div class="mn-quick mn-top">${MN_QUICK.map(mnQuick).join('')}</div>`
+    + `<button class="mn-card mn-shop mn-top" onclick="go('my-bazar.html')"><span class="mn-ico">${icon('store', 19, 2)}</span><span><b>O meu Bazar</b><small>Produtos, encomendas e link da loja</small></span><span class="mn-go">${icon('chevronRight', 18, 2.2)}</span></button>`
+    + mnGroups(isAdmin).map(([t, rows]) => `<section class="mn-grp"><div class="mn-sec">${t}</div><div class="mn-grplist">${rows.map(r => mnRow(r, r[0] === 'premium.html')).join('')}</div></section>`).join('')
+    + `<div class="mn-empty" id="mn-none" hidden><b>Nada encontrado</b>Tente outra palavra, por exemplo "carteira".</div>`
+    + `<button class="mn-out" onclick="mnConfirmOut()">${icon('logout', 18, 2)}Terminar sessão</button>`;
+}
+function mnConfirmOut() {
+  openModal(`<div class="modal-hd"><h3>Terminar sessão?</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close', 18, 2)}</button></div><p style="font-size:14px;color:var(--t3);margin-bottom:16px">Vai precisar de entrar outra vez para ver as suas encomendas e mensagens.</p><div class="u-flex-g9"><button class="btn btn-ghost u-flex1" onclick="closeModal()">Cancelar</button><button class="btn btn-danger u-flex1" onclick="closeModal();doLogout()">Terminar</button></div>`);
+}
+</script>
+</body></html>

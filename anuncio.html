@@ -2,43 +2,45 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Novo post — Bazares</title>
+<title>Novo post — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Novo post no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Novo post no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/anuncio.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Novo post — Bazares">
-<meta property="og:description" content="Novo post no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Novo post — Sokofy">
+<meta property="og:description" content="Novo post no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/anuncio.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Novo post — Bazares">
-<meta name="twitter:description" content="Novo post no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Novo post — Sokofy">
+<meta name="twitter:description" content="Novo post no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <style>
 .hashtag-chip{display:inline-flex;align-items:center;gap:5px;background:var(--b-50);color:var(--grn);font-size:12px;font-weight:700;padding:5px 10px;border-radius:var(--pill)}
 .hashtag-chip button{background:none;border:none;color:inherit;cursor:pointer;padding:0;display:flex;font-size:13px;line-height:1}
 
-.ann-wrap{display:grid;grid-template-columns:1fr;gap:26px;max-width:920px;margin:0 auto}
-@media(min-width:760px){.ann-wrap{grid-template-columns:300px 1fr;align-items:start}}
+.ann-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;max-width:920px;margin:0 auto}
+@media(min-width:760px){.ann-wrap{grid-template-columns:300px minmax(0,1fr);align-items:start}}
 
-.ann-stage{position:sticky;top:14px;padding:22px 0 8px;border-radius:var(--rxxl);background:radial-gradient(120% 100% at 50% 0%,rgba(0,224,67,.14),transparent 65%),var(--surf2)}
+.ann-stage{position:sticky;top:14px;padding:22px 0 8px;border-radius:var(--rxxl);background:radial-gradient(120% 100% at 50% 0%,rgba(var(--ac-0-224-67-rgb),0.14),transparent 65%),var(--surf2)}
 .ann-stage::before{content:'';position:absolute;inset:0;background-image:var(--capulana-pattern);background-size:70px 70px;opacity:.06;border-radius:inherit;pointer-events:none}
 .ann-stage-hint{text-align:center;font-size:11px;color:var(--t4);margin-top:12px}
 .ann-preview-card{width:264px;margin:0 auto;background:var(--surf);border-radius:var(--rl);border:1px solid var(--brd);overflow:hidden;box-shadow:0 14px 34px -12px rgba(0,0,0,.22);position:relative;z-index:1}
@@ -47,10 +49,10 @@
 .ann-pv-dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:4px}
 .ann-pv-dots span{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.55)}
 .ann-pv-dots span.on{background:#fff}
-.ann-pv-count{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.5);color:#fff;font-size:10px;font-weight:700;padding:2px 7px;border-radius:var(--pill)}
+.ann-pv-count{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.5);color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:var(--pill)}
 
 .ann-quick-tags{display:flex;flex-wrap:wrap;gap:8px}
-.ann-qt{padding:8px 13px 8px 11px;border-radius:var(--pill);border:1.5px solid var(--brd);background:var(--surf);font-size:12.5px;font-weight:700;cursor:pointer;color:var(--t2);transition:var(--ease);display:inline-flex;align-items:center;gap:6px}
+.ann-qt{padding:8px 13px 8px 11px;border-radius:var(--pill);border:1.5px solid var(--brd);background:var(--surf);font-size:13px;font-weight:700;cursor:pointer;color:var(--t2);transition:var(--ease);display:inline-flex;align-items:center;gap:6px}
 .ann-qt svg{flex-shrink:0;opacity:.8}
 .ann-qt.active{border-color:var(--grn);color:#fff;background:var(--g-green);box-shadow:var(--sh-green)}
 .ann-qt.active svg{opacity:1}
@@ -60,25 +62,25 @@
 
 .ann-tip{display:flex;gap:10px;align-items:flex-start;background:var(--b-50);border:1px solid var(--b-200);border-radius:var(--rl);padding:13px 14px;margin-bottom:18px}
 .ann-tip .ico{flex-shrink:0;color:var(--grn);margin-top:1px}
-.ann-tip strong{display:block;font-size:12.5px;color:var(--text);margin-bottom:2px}
-.ann-tip p{font-size:11.5px;color:var(--t3);margin:0;line-height:1.4}
+.ann-tip strong{display:block;font-size:13px;color:var(--text);margin-bottom:2px}
+.ann-tip p{font-size:12px;color:var(--t3);margin:0;line-height:1.4}
 .ann-tip-x{margin-left:auto;background:none;border:none;color:var(--t4);cursor:pointer;padding:2px;flex-shrink:0}
 
-.ann-media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-@media(min-width:420px){.ann-media-grid{grid-template-columns:repeat(6,1fr)}}
+.ann-media-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:420px){.ann-media-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .ann-mg-cell{aspect-ratio:1;border-radius:14px;position:relative;overflow:hidden}
-.ann-mg-add{border:2px dashed var(--grn);background:var(--b-50);color:var(--grn);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;font-size:10.5px;font-weight:700;transition:var(--ease)}
-.ann-mg-add:hover{background:var(--b-100)}
+.ann-mg-add{border:2px dashed var(--grn);background:var(--b-50);color:var(--grn);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;font-size:11px;font-weight:700;transition:var(--ease)}
+@media (hover:hover){.ann-mg-add:hover{background:var(--b-100)}}
 .ann-mg-ghost{border:1.5px solid var(--brd);background:var(--surf2);display:flex;align-items:center;justify-content:center;color:var(--t4);opacity:.6}
 .ann-mg-cell img{width:100%;height:100%;object-fit:cover;display:block}
-.ann-format-hint{display:flex;align-items:center;gap:8px;background:var(--b-50);color:var(--grn);font-size:11.5px;font-weight:600;padding:9px 12px;border-radius:var(--r);margin-top:10px}
+.ann-format-hint{display:flex;align-items:center;gap:8px;background:var(--b-50);color:var(--grn);font-size:12px;font-weight:600;padding:9px 12px;border-radius:var(--r);margin-top:10px}
 .ann-format-hint svg{flex-shrink:0}
 .ann-lock-note{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:var(--t4);margin-top:12px}
 
 .ann-thumb{position:relative;width:64px;height:64px;border-radius:12px;overflow:hidden;flex-shrink:0;border:2px solid var(--brd)}
 .ann-thumb img{width:100%;height:100%;object-fit:cover}
-.ann-thumb-rm{position:absolute;top:1px;right:1px;width:17px;height:17px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;border:none;cursor:pointer;padding:0}
-.ann-thumb-cover{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.55);color:#fff;font-size:8px;font-weight:700;text-align:center;padding:1.5px 0;letter-spacing:.02em}
+.ann-thumb-rm{position:absolute;top:1px;right:1px;width:17px;height:17px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;border:none;cursor:pointer;padding:0}
+.ann-thumb-cover{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.55);color:#fff;font-size:11px;font-weight:700;text-align:center;padding:1.5px 0;letter-spacing:.02em}
 .ann-thumb-add{width:64px;height:64px;border-radius:12px;flex-shrink:0;border:2px dashed var(--brd2);background:var(--surf2);color:var(--t3);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:24px;font-weight:400;line-height:1}
 .nr-product-picker{display:flex;flex-direction:column;gap:8px}
 .nr-product-chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -88,29 +90,33 @@
 .nr-product-chip span{font-size:11px;color:var(--t3)}
 .nr-product-chip button{background:none;border:none;color:var(--t3);cursor:pointer;padding:2px;display:flex}
 .nr-picker-row{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:var(--r);border:1px solid var(--brd);background:var(--surf);cursor:pointer;text-align:left;width:100%;transition:var(--ease)}
-.nr-picker-row:hover{background:var(--surf2);border-color:var(--brd2)}
+@media (hover:hover){.nr-picker-row:hover{background:var(--surf2);border-color:var(--brd2)}}
 .nr-picker-row img{width:38px;height:38px;border-radius:8px;object-fit:cover;background:var(--surf2);flex-shrink:0}
 </style>
 </head>
 <body data-require-auth="1" data-roles="SELLER">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/form-kit.js?v=1800200040" defer></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-<script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1788700000"></script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/image-editor.js?v=1788710001"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+<script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/image-editor.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _myBazar = null;
 let _annTags = [];
 let _annQuick = [];
 let _annImages = [];
+let _annBgId = null; // fundo de texto (1-8) — só usado quando _annImages está vazio
+let _annPollOptions = []; // sondagem: 2-4 opções de texto — só usada quando _annImages está vazio (mesma regra do fundo, e mutuamente exclusiva com ele)
+let _annPollMulti = false;
+let _annPollDays = 3; // 0 = sem limite
 // Ronda 42 — mesmo cuidado do novoproduto.html: revoga objectURLs de fotos ainda não gravadas ao sair via SPA.
 document.addEventListener('bz:spa-leave', () => { _annImages.forEach(it => { if (it?.kind === 'new' && it?.previewUrl) URL.revokeObjectURL(it.previewUrl); }); }, { once: true });
 let _annActiveImg = 0;
 let _annProducts = [];
 let _annLinkedProduct = null;
-const MAX_ANN_IMAGES = 6;
+const MAX_ANN_IMAGES = 20; // igual ao servidor (src/config/uploadLimits.js)
 const MAX_ANN_QUICK = 2;
 const ANN_QUICK_TAGS = [
   { label:'Promoção', ic:'percent' },
@@ -144,15 +150,15 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
   const view = document.getElementById('view');
   if(!_myBazar){
     view.innerHTML = `<div class="card" style="max-width:480px;margin:40px auto;text-align:center;padding:36px">
-      <h3 style="margin-bottom:8px">Ainda sem Bazar</h3>
-      <p style="margin-bottom:20px">Cria o teu Bazar primeiro para poderes publicar posts.</p>
+      <h3 class="u-mb-8">Ainda sem Bazar</h3>
+      <p class="u-mb-20">Crie o seu Bazar primeiro para poder publicar posts.</p>
       <button class="btn btn-primary" onclick="go('my-bazar.html')">Criar o meu Bazar</button>
     </div>`;
     return;
   }
 
   _editAnnouncementId = getParam('edit');
-  if(_editAnnouncementId) document.title = 'Editar post — Bazares';
+  if(_editAnnouncementId) document.title = 'Editar post — Sokofy';
   let editData = null;
   if(_editAnnouncementId){
     try{
@@ -168,21 +174,15 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
     _annQuick = parsed.quick;
     _annTags = parsed.hashtags;
     _annImages = (editData.images||[]).map(im => ({ kind:'existing', id: im.id, url: im.url, previewUrl: im.url }));
+    _annBgId = editData.backgroundId || null;
   }
 
   view.innerHTML = `
-    <div class="pg-hero pg-hero--compact">
-      ${_editAnnouncementId ? '' : `<button type="button" class="pg-hero-corner" onclick="openAnnDrafts()">${icon('folder',14,2)} Rascunhos</button>`}
-      <div class="pg-hero-content">
-        <div class="section-pill">${icon('megaphone',16)} Post</div>
-        <h1>${_editAnnouncementId ? 'Editar Post' : 'Criar Post'}</h1>
-        <p>Uma publicação no feed — texto, várias fotos e etiquetas, para os teus seguidores verem</p>
-      </div>
-    </div>
+    <header class="hm-head hm-head--row"><div class="hm-head-main"><h1>${_editAnnouncementId ? 'Editar Post' : 'Criar Post'}</h1><p>Uma publicação no feed — texto, várias fotos e etiquetas, para os seus seguidores verem</p></div>${_editAnnouncementId ? '' : `<button type="button" class="btn btn-ghost btn-sm hm-head-act" onclick="openAnnDrafts()">${icon('folder',14,2)} Rascunhos</button>`}</header>
 
     <div id="ann-tip" class="ann-tip" style="max-width:920px;margin:0 auto 18px">
       <span class="ico">${icon('bulb',18,1.8)}</span>
-      <div style="flex:1">
+      <div class="u-flex1">
         <strong>Dica rápida</strong>
         <p>Um bom post com contexto claro tem até 5x mais alcance.</p>
       </div>
@@ -194,25 +194,25 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
         <div class="ann-stage">
           <div class="ann-preview-card">
             <div style="display:flex;align-items:center;gap:9px;padding:11px 12px">
-              ${storeAvatar(_myBazar.name,32,bazarLogo(_myBazar))}
-              <div style="flex:1;min-width:0">
+              ${storeAvatar(_myBazar.name,32,bazarLogo(_myBazar),false,bazarOwner(_myBazar,Session.user))}
+              <div class="u-flex1-min0">
                 <div style="display:flex;align-items:center;gap:4px">
-                  <strong style="font-size:12.5px">${esc(_myBazar.name)}</strong>
+                  <strong style="font-size:13px">${esc(_myBazar.name)}</strong>
                   ${_myBazar.seller?.isPremium?`<span style="color:var(--a-500);display:inline-flex"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="11" height="11">${ICONS.star}</svg></span>`:''}
                 </div>
-                <div style="font-size:10px;color:var(--t4)">agora mesmo</div>
+                <div style="font-size:11px;color:var(--t4)">agora mesmo</div>
               </div>
             </div>
             <div class="ann-pv-media" id="ann-pv-media">
               <span id="ann-pv-empty" style="display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;padding:0 20px;text-align:center">
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="opacity:.55"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-                A tua foto aparece aqui
+                A sua foto aparece aqui
               </span>
               <div class="ann-pv-count" id="ann-pv-count" style="display:none"></div>
               <div class="ann-pv-dots" id="ann-pv-dots"></div>
             </div>
             <div style="padding:10px 12px">
-              <p id="ann-pv-text" style="font-size:12px;color:var(--t2);margin:0;white-space:pre-wrap;min-height:16px">O que se passa na tua loja hoje?</p>
+              <p id="ann-pv-text" style="font-size:12px;color:var(--t2);margin:0;white-space:pre-wrap;min-height:16px">O que se passa na sua loja hoje?</p>
               <div id="ann-pv-tags" style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px"></div>
             </div>
           </div>
@@ -222,18 +222,18 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
 
       <div class="card reveal">
         <div class="form-sec-label"><b>1</b> Etiqueta (máx. 2)</div>
-        <p class="form-sec-hint">Ajuda quem segue a tua loja a perceber o contexto num relance</p>
+        <p class="form-sec-hint">Ajuda quem segue a sua loja a perceber o contexto num relance</p>
         <div class="fg">
           <label>Etiqueta rápida (opcional)</label>
           <div class="ann-quick-tags" id="ann-quick-tags"></div>
           <div class="ann-custom-tag-row" id="ann-custom-tag-row">
-            <input id="ann-custom-tag-input" placeholder="A tua etiqueta..." maxlength="20" style="flex:1" onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomAnnTag();}">
+            <input class="u-flex1" id="ann-custom-tag-input" placeholder="A sua etiqueta..." maxlength="20" onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomAnnTag();}">
             <button type="button" class="btn btn-tag-add btn-sm" onclick="addCustomAnnTag()">Adicionar</button>
           </div>
         </div>
-        <div class="form-sec-label"><b>2</b> O que se passa na tua loja hoje?</div>
+        <div class="form-sec-label"><b>2</b> O que se passa na sua loja hoje?</div>
         <div class="fg">
-          <textarea id="ann-text" rows="4" placeholder="O que se passa na tua loja hoje?" maxlength="500">${esc(parsed?.body || '')}</textarea>
+          <textarea id="ann-text" rows="4" placeholder="O que se passa na sua loja hoje?" maxlength="500">${esc(parsed?.body || '')}</textarea>
           <div class="field-counter"><span id="ann-count">${parsed?.body?.length || 0}</span>/500</div>
           <button type="button" class="btn btn-ai btn-sm" id="ann-ai-gen-btn" onclick="generateAnnouncementCaption()" style="margin-top:8px;width:100%;justify-content:center">
             <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M3 12h3M18 12h3M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
@@ -248,28 +248,40 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
           <input type="file" id="ann-image" accept="image/jpeg,image/jpg,image/png,image/webp" multiple hidden>
           <div class="ann-format-hint">${icon('image',15,2)} Formato recomendado: 1:1 (quadrado) ou 4:5 (vertical)</div>
         </div>
-        <div class="form-sec-label"><b>4</b> Hashtags (opcional)</div>
-        <p class="form-sec-hint">Aumenta o alcance do teu post na pesquisa</p>
+        <div class="fg" id="ann-bg-fg" style="display:${_annImages.length?'none':''}">
+          <label>Ou escolha um fundo para um post só de texto</label>
+          <div id="ann-bg-picker">${postBgPickerHtml(_annBgId, 'onPickAnnBg')}</div>
+        </div>
+        ${_editAnnouncementId ? '' : `
+        <div class="form-sec-label" id="ann-poll-sec-label"><b>4</b> Sondagem (opcional)</div>
+        <p class="form-sec-hint">Pergunte a quem segue a sua loja e receba respostas em tempo real</p>
+        <div class="fg ann-poll-highlight" id="ann-poll-fg" style="display:${(_annImages.length||_annBgId)?'none':''}">
+          <div id="ann-poll-box"></div>
+          <p class="ann-poll-cta">${icon('pulse',15,2.2)} As sondagens costumam ter mais interação do que um post normal — é uma óptima forma de conhecer os seus seguidores.</p>
+        </div>`}
+        <div class="form-sec-label"><b>${_editAnnouncementId?'4':'5'}</b> Hashtags (opcional)</div>
+        <p class="form-sec-hint">Aumente o alcance do seu post na pesquisa</p>
         <div class="fg">
           <div class="field-with-icon" style="display:flex;gap:8px">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg>
-            <input id="ann-tag-input" placeholder="Ex: promoção, novidade" style="flex:1" onkeydown="if(event.key==='Enter'){event.preventDefault();addHashtag();}">
+            <input class="u-flex1" id="ann-tag-input" placeholder="Ex: promoção, novidade" onkeydown="if(event.key==='Enter'){event.preventDefault();addHashtag();}">
             <button type="button" class="btn btn-tag-add btn-sm" onclick="addHashtag()">Adicionar</button>
           </div>
           <div id="ann-tags" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"></div>
         </div>
 
-        <div class="form-sec-label"><span class="field-label-info"><b>5</b> Associar produto (opcional) <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" title="O produto aparece como etiqueta clicável sobre o post"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span></div>
+        <div class="form-sec-label"><span class="field-label-info"><b>${_editAnnouncementId?'5':'6'}</b> Associar produto (opcional) <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" title="O produto aparece como etiqueta clicável sobre o post"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span></div>
         <div class="fg nr-product-picker">
           <div class="nr-product-chips" id="ann-product-chips"></div>
           <button type="button" class="btn btn-ghost btn-sm" id="ann-product-add-btn" onclick="openAnnProductPicker()">${icon('plus',14,2.2)} Adicionar produto</button>
         </div>
 
         <div style="display:flex;gap:9px;padding-top:6px">
-          <button class="btn btn-primary" style="flex:1" id="ann-submit" onclick="postAnnouncement()">${icon('send',15,2.2)} ${_editAnnouncementId ? 'Guardar alterações' : 'Publicar Post'}</button>
+          <button class="btn btn-primary u-flex1" id="ann-submit" onclick="postAnnouncement()">${icon('send',15,2.2)} ${_editAnnouncementId ? 'Guardar alterações' : 'Publicar Post'}</button>
           <button class="btn btn-ghost" onclick="goBack()">Cancelar</button>
         </div>
-        <p class="ann-lock-note">${icon('lock',13,2)} O teu post será visível para todos os visitantes do Bazares.</p>
+        ${_editAnnouncementId ? '' : `<button type="button" class="btn btn-ghost btn-block u-mt-8" onclick="saveAnnDraft()">${icon('folder',15,2)} Guardar rascunho</button>`}
+        <p class="ann-lock-note">${icon('lock',13,2)} O seu post será visível para todos os visitantes do Sokofy.</p>
       </div>
     </div>`;
 
@@ -291,7 +303,11 @@ initPage({ active:'anuncio.html', requireAuth:true, roles:['SELLER'], onReady: a
   // uma foto — na primeira visita à página não havia nenhuma forma
   // visível de acionar o input de ficheiro escondido.
   renderAnnThumbs();
+  renderAnnPollBox();
   renderAnnPreview();
+  const _annDraftId = new URLSearchParams(location.search).get('draft');
+  if (_annDraftId && !_editAnnouncementId) restoreAnnDraft(Number(_annDraftId));
+  watchUnsaved('#ann-text, #ann-image');
 }});
 
 function renderAnnQuickTags(){
@@ -299,10 +315,10 @@ function renderAnnQuickTags(){
   const quickLabels = ANN_QUICK_TAGS.map(t=>t.label);
   const customActive = _annQuick.filter(t=>!quickLabels.includes(t));
   el.innerHTML = ANN_QUICK_TAGS.map(t=>
-    `<button type="button" class="ann-qt${_annQuick.includes(t.label)?' active':''}" data-qt="${esc(t.label)}" onclick="toggleQuickTag('${esc(t.label)}')">${icon(t.ic,14,2.2)}${esc(t.label)}</button>`
+    `<button type="button" class="ann-qt${_annQuick.includes(t.label)?' active':''}" data-qt="${esc(t.label)}" onclick="toggleQuickTag('${escJsAttr(t.label)}')">${icon(t.ic,14,2.2)}${esc(t.label)}</button>`
   ).join('') +
   customActive.map(t=>
-    `<button type="button" class="ann-qt active" onclick="toggleQuickTag('${esc(t)}')">${icon('pencil',14,2.2)}${esc(t)}</button>`
+    `<button type="button" class="ann-qt active" onclick="toggleQuickTag('${escJsAttr(t)}')">${icon('pencil',14,2.2)}${esc(t)}</button>`
   ).join('') +
   `<button type="button" class="ann-qt ann-qt-custom" onclick="toggleCustomTagRow()">${icon('pencil',14,2.2)}Personalizar etiqueta</button>`;
 }
@@ -343,6 +359,7 @@ function dismissAnnTip(){
 }
 
 function addAnnFiles(fileList){
+  _bzDirty = true;
   const accepted = ['image/jpeg','image/jpg','image/png','image/webp'];
   for(const file of Array.from(fileList)){
     if(_annImages.length >= MAX_ANN_IMAGES){ toast(`Máximo de ${MAX_ANN_IMAGES} fotos por post.`,'warn'); break; }
@@ -379,13 +396,16 @@ function editAnnImage(i){
 function renderAnnThumbs(){
   const el = document.getElementById('ann-thumbs');
   const cells = [];
-  for(let i=0;i<MAX_ANN_IMAGES;i++){
+  // Com um limite de 20, desenhar 20 caixas vazias seria um muro: mostra as fotos, o "Adicionar" e
+  // uma fila de espaços vazios (mínimo 6) — a grelha cresce à medida que se juntam fotos.
+  const slots = Math.min(MAX_ANN_IMAGES, Math.max(6, _annImages.length + 1));
+  for(let i=0;i<slots;i++){
     if(i < _annImages.length){
       cells.push(`<div class="ann-mg-cell">
         <img loading="lazy" decoding="async" src="${_annImages[i].previewUrl}" alt="">
         ${i===0?'<div class="ann-thumb-cover">CAPA</div>':''}
         <button type="button" class="imgup-edit" style="top:1px;left:1px;bottom:auto;right:auto;width:17px;height:17px" onclick="editAnnImage(${i})" title="Editar foto">${icon('pencil',10,2.2)}</button>
-        <button type="button" class="ann-thumb-rm" onclick="removeAnnImage(${i})">✕</button>
+        <button type="button" class="ann-thumb-rm" onclick="removeAnnImage(${i})" aria-label="Remover"><svg class="ico-inline" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       </div>`);
     } else if(i === _annImages.length){
       cells.push(`<div class="ann-mg-cell ann-mg-add" onclick="document.getElementById('ann-image').click()">${icon('plus',18,2.4)}<span>Adicionar</span></div>`);
@@ -396,12 +416,76 @@ function renderAnnThumbs(){
   el.innerHTML = cells.join('');
 }
 
+// Fotos, fundo de texto e sondagem são mutuamente exclusivos (só um
+// de cada vez, como no Facebook) — esconde as opções que já não se
+// aplicam sempre que uma das três muda.
+function _annSyncMediaMode(){
+  const hasImages = _annImages.length > 0;
+  const hasPoll = _annPollOptions.length > 0;
+  const bgFg = document.getElementById('ann-bg-fg');
+  const pollFg = document.getElementById('ann-poll-fg');
+  if(bgFg) bgFg.style.display = (hasImages || hasPoll) ? 'none' : '';
+  if(pollFg) pollFg.style.display = (hasImages || _annBgId) ? 'none' : '';
+}
+function renderAnnPollBox(){
+  const el = document.getElementById('ann-poll-box');
+  if(!el) return;
+  if(!_annPollOptions.length){
+    el.innerHTML = `<button type="button" class="btn btn-ghost btn-sm" onclick="startAnnPoll()">${icon('plus',16,2.4)} Sondagem</button>`;
+    return;
+  }
+  el.innerHTML = `
+    <div class="ann-poll-editor">
+      ${_annPollOptions.map((opt,i)=>`
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px">
+          <input type="text" value="${escJsAttr(opt)}" placeholder="Opção ${i+1}" maxlength="80" oninput="_annPollOptions[${i}]=this.value">
+          ${_annPollOptions.length>2?`<button type="button" class="ann-thumb-rm" style="position:static" onclick="removeAnnPollOption(${i})" aria-label="Remover"><svg class="ico-inline" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>`:''}
+        </div>`).join('')}
+      ${_annPollOptions.length<4?`<button type="button" class="btn btn-ghost btn-sm" onclick="addAnnPollOption()">${icon('plus',15,2.4)} Adicionar opção</button>`:''}
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;margin-top:10px">
+        <span>Permitir escolher mais que uma opção</span>
+        <label class="switch"><input type="checkbox" ${_annPollMulti?'checked':''} onchange="_annPollMulti=this.checked"><span class="switch__track"></span><span class="switch__thumb"></span></label>
+      </div>
+      <div class="fg" style="margin-top:8px">
+        <label>Duração</label>
+        <select id="ann-poll-days" onchange="_annPollDays=parseInt(this.value,10)">
+          <option value="1" ${_annPollDays===1?'selected':''}>1 dia</option>
+          <option value="3" ${_annPollDays===3?'selected':''}>3 dias</option>
+          <option value="7" ${_annPollDays===7?'selected':''}>7 dias</option>
+          <option value="0" ${_annPollDays===0?'selected':''}>Sem limite</option>
+        </select>
+      </div>
+      <button type="button" class="btn-ghost" style="font-size:12px;color:var(--danger,#c0392b);margin-top:6px" onclick="cancelAnnPoll()">Remover sondagem</button>
+    </div>`;
+  Bazares.enhanceSelect(document.getElementById('ann-poll-days'), 'Duração da sondagem');
+}
+function startAnnPoll(){ _annPollOptions = ['',''] ; renderAnnPollBox(); _annSyncMediaMode(); }
+function addAnnPollOption(){ if(_annPollOptions.length<4){ _annPollOptions.push(''); renderAnnPollBox(); } }
+function removeAnnPollOption(i){ _annPollOptions.splice(i,1); renderAnnPollBox(); }
+function cancelAnnPoll(){ _annPollOptions=[]; renderAnnPollBox(); _annSyncMediaMode(); }
+
+// Escolher um fundo desmarca-o se já estiver seleccionado (toca outra
+// vez no mesmo swatch para voltar a post normal sem fundo).
+function onPickAnnBg(id){
+  _annBgId = (_annBgId === id) ? null : id;
+  document.getElementById('ann-bg-picker').innerHTML = postBgPickerHtml(_annBgId, 'onPickAnnBg');
+  _annSyncMediaMode();
+  renderAnnPreview();
+}
+
 function renderAnnPreview(){
   const media = document.getElementById('ann-pv-media');
   const empty = document.getElementById('ann-pv-empty');
   const dots = document.getElementById('ann-pv-dots');
   const count = document.getElementById('ann-pv-count');
   media.querySelectorAll('img').forEach(i=>i.remove());
+  media.querySelectorAll('.post-bg-card').forEach(n=>n.remove());
+  const text = document.getElementById('ann-text')?.value?.trim() || '';
+
+  // Fotos, fundo e sondagem são mutuamente exclusivos — ver
+  // _annSyncMediaMode() (mostra/esconde o que já não se aplica).
+  _annSyncMediaMode();
+
   if(_annImages.length){
     empty.style.display = 'none';
     const img = document.createElement('img');
@@ -416,16 +500,22 @@ function renderAnnPreview(){
       count.style.display = 'none';
       dots.innerHTML = '';
     }
+  } else if(_annBgId){
+    empty.style.display = 'none';
+    count.style.display = 'none';
+    dots.innerHTML = '';
+    media.insertAdjacentHTML('afterbegin', postBgCardHtml(_annBgId, text, 140));
   } else {
     empty.style.display = '';
     count.style.display = 'none';
     dots.innerHTML = '';
   }
 
-  const text = document.getElementById('ann-text')?.value?.trim() || '';
-  document.getElementById('ann-pv-text').textContent = text || 'O que se passa na tua loja hoje?';
+  // Texto já aparece dentro do próprio cartão de fundo — evita duplicar.
+  document.getElementById('ann-pv-text').style.display = _annBgId && !_annImages.length ? 'none' : '';
+  document.getElementById('ann-pv-text').textContent = text || 'O que se passa na sua loja hoje?';
   document.getElementById('ann-pv-tags').innerHTML = _annQuick.map(t=>
-    `<span class="hashtag-chip" style="font-size:10px;padding:3px 8px">${esc(t)}</span>`).join('');
+    `<span class="hashtag-chip" style="font-size:11px;padding:3px 8px">${esc(t)}</span>`).join('');
 }
 
 async function generateAnnouncementCaption(){
@@ -458,7 +548,7 @@ function addHashtag(){
 function removeHashtag(i){ _annTags.splice(i,1); renderHashtags(); }
 function renderHashtags(){
   document.getElementById('ann-tags').innerHTML = _annTags.map((t,i)=>
-    `<span class="hashtag-chip">#${esc(t)}<button type="button" onclick="removeHashtag(${i})">✕</button></span>`).join('');
+    `<span class="hashtag-chip">#${esc(t)}<button type="button" onclick="removeHashtag(${i})" aria-label="Remover"><svg class="ico-inline" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></span>`).join('');
 }
 
 function renderAnnProductChips(){
@@ -470,24 +560,24 @@ function renderAnnProductChips(){
   if(!p){ el.innerHTML=''; addBtn.style.display=''; return; }
   el.innerHTML = `<div class="nr-product-chip">
     <img loading="lazy" decoding="async" src="${cldImg(p.images?.[0]?.url, 60)}" alt="">
-    <div><b>${esc(p.name)}</b><br><span>${fmtMT(p.price)}</span></div>
-    <button type="button" onclick="removeAnnProduct()">✕</button>
+    <div><b>${esc(p.name)}</b><br><span style="color:var(--b-600);font-weight:700">${fmtMT(p.price)}</span></div>
+    <button type="button" onclick="removeAnnProduct()" aria-label="Remover"><svg class="ico-inline" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>`;
   addBtn.style.display = 'none';
 }
 function removeAnnProduct(){ _annLinkedProduct = null; renderAnnProductChips(); }
 function openAnnProductPicker(){
-  if(!_annProducts.length){ toast('Ainda não tens produtos no teu Bazar.','warn'); return; }
-  const html = `<div class="card" style="max-width:420px">
-    <h3 style="margin-bottom:12px">Associar produto</h3>
+  if(!_annProducts.length){ toast('Ainda não tem produtos no seu Bazar.','warn'); return; }
+  const html = `<div class="card u-maxw-420">
+    <h3 class="u-mb-12">Associar produto</h3>
     <div style="display:flex;flex-direction:column;gap:8px;max-height:340px;overflow-y:auto">
       ${_annProducts.map(p=>`
         <button type="button" class="nr-picker-row" onclick="selectAnnProduct('${p.id}')">
           <img loading="lazy" decoding="async" src="${cldImg(p.images?.[0]?.url, 60)}" alt="">
-          <span style="flex:1"><b style="display:block;font-size:12.5px">${esc(p.name)}</b><span style="font-size:11.5px;color:var(--t4)">${fmtMT(p.price)}</span></span>
+          <span class="u-flex1"><b style="display:block;font-size:13px">${esc(p.name)}</b><span style="font-size:12px;color:var(--b-600);font-weight:700">${fmtMT(p.price)}</span></span>
         </button>`).join('')}
     </div>
-    <button class="btn btn-ghost btn-block" style="margin-top:14px" onclick="closeModal()">Cancelar</button>
+    <button class="btn btn-ghost btn-block u-mt-14" onclick="closeModal()">Cancelar</button>
   </div>`;
   openModal(html);
 }
@@ -510,14 +600,27 @@ async function postAnnouncement(){
   if(!_myBazar) return;
   const text = document.getElementById('ann-text')?.value?.trim();
   if(!text || text.length<3){ toast('Escreva algo para publicar.','warn'); return; }
+  const activePollOptions = _annPollOptions.map(o=>o.trim()).filter(Boolean);
+  if(_annPollOptions.length && activePollOptions.length<2){ toast('Preencha pelo menos 2 opções da sondagem (ou remove-a).','warn'); return; }
+  if(activePollOptions.length && _annImages.length){ toast('Uma sondagem não pode ter fotos — escolha só uma das duas.','warn'); return; }
   const btn = document.getElementById('ann-submit');
   setLoading(btn, true);
+  const pp = PublishProgress.start({ title: _editAnnouncementId ? 'A guardar o post' : 'A publicar o post' });
+  pp.to(4, 'A preparar…');
+  let _annLeft = false;
+  document.addEventListener('bz:spa-leave', () => { _annLeft = true; }, { once: true });
   try{
     const prefix = _annQuick.length ? `[${_annQuick.join(' · ')}]\n` : '';
     const fullText = prefix + text + (_annTags.length ? `\n\n${_annTags.map(t=>'#'+t).join(' ')}` : '');
     const fd = new FormData();
     fd.append('text', fullText);
     fd.append('productId', _annLinkedProduct || '');
+    // Fundo só é enviado quando não há nenhuma foto — o backend também
+    // valida isto, mas evita ambiguidade no pedido.
+    fd.append('backgroundId', (!_annImages.length && _annBgId) ? _annBgId : '');
+    if(!_editAnnouncementId && activePollOptions.length){
+      fd.append('poll', JSON.stringify({ options: activePollOptions, allowMultiple: _annPollMulti, durationDays: _annPollDays }));
+    }
 
     if(_editAnnouncementId){
       // Edição: mantém as fotos existentes que não foram removidas
@@ -525,34 +628,44 @@ async function postAnnouncement(){
       const keepImageIds = _annImages.filter(im=>im.kind==='existing').map(im=>im.id);
       fd.append('keepImageIds', JSON.stringify(keepImageIds));
       const newImgs = _annImages.filter(im=>im.kind==='new');
-      if(newImgs.length) toast(`A preparar ${newImgs.length} imagem${newImgs.length>1?'ns':''} para envio…`,'info');
-      for(const im of newImgs){ fd.append('images', await compressAnnImage(im.file)); }
-      const res = await api.putForm(`/bazars/${_myBazar.id}/announcements/${_editAnnouncementId}`, fd);
+      if(newImgs.length) pp.label(`A preparar ${newImgs.length} imagem${newImgs.length>1?'ns':''}…`);
+      let _d = 0;
+      for(const im of newImgs){ fd.append('images', await compressAnnImage(im.file)); _d++; pp.to(4 + (_d/newImgs.length)*26); }
+      pp.to(30, 'A enviar…');
+      const res = await api.putFormProgress(`/bazars/${_myBazar.id}/announcements/${_editAnnouncementId}`, fd, (f) => { pp.upload(f); if(f>=1) pp.waitServer('A guardar as alterações…'); });
       const uploadErrors = res?.data?.imageUploadErrors;
+      markUnsavedClean();
+      if(_annLeft){ pp.fail(); return; }
+      await pp.done('Post actualizado');
       if(uploadErrors?.length){
         toast(`Post actualizado, mas ${uploadErrors.length===1?'a foto não foi aceite':`${uploadErrors.length} fotos não foram aceites`}: ${uploadErrors[0]}`,'warn');
       } else {
-        toast('Post actualizado!','ok');
+        toast('Post actualizado.','ok',3800,{silent:true});
       }
       go('anuncios.html');
       return;
     }
 
-    if(_annImages.length) toast(`A preparar ${_annImages.length} imagem${_annImages.length>1?'ns':''} para envio…`,'info');
-    for(const im of _annImages){ fd.append('images', await compressAnnImage(im.file)); }
-    const res = await api.postForm(`/bazars/${_myBazar.id}/announcements`, fd);
+    if(_annImages.length) pp.label(`A preparar ${_annImages.length} imagem${_annImages.length>1?'ns':''}…`);
+    let _dn = 0;
+    for(const im of _annImages){ fd.append('images', await compressAnnImage(im.file)); _dn++; pp.to(4 + (_dn/_annImages.length)*26); }
+    pp.to(30, 'A enviar…');
+    const res = await api.postFormProgress(`/bazars/${_myBazar.id}/announcements`, fd, (f) => { pp.upload(f); if(f>=1) pp.waitServer('A publicar o post…'); });
     // O backend cria o post mesmo que o upload de UMA OU MAIS fotos
     // falhe (ex.: falha momentânea do Cloudinary) — sem isto, o post
     // ficava publicado sem imagem e o vendedor só descobria mais tarde,
     // ao ver o post "vazio" no feed.
     const uploadErrors = res?.data?.imageUploadErrors;
+    markUnsavedClean();
+    if(_annLeft){ pp.fail(); return; }
+    await pp.done('Post publicado');
     if(uploadErrors?.length){
       toast(`Post publicado, mas ${uploadErrors.length===1?'a foto não foi aceite':`${uploadErrors.length} fotos não foram aceites`}: ${uploadErrors[0]}`,'warn');
     } else {
-      toast('Post publicado!','ok');
+      toast('Post publicado.','ok',3800,{silent:true});
     }
-    go('anuncios.html');
-  }catch(e){ setLoading(btn, false); toast(apiErrorMessage(e),'err'); }
+    { const _d = window.Mente ? Mente.destino('post') : {pagina:'home.html',params:{novo:1}}; go(_d.pagina,_d.params); }
+  }catch(e){ pp.fail(); setLoading(btn, false); if(!_annLeft) toast(apiErrorMessage(e),'err'); }
 }
 
 function saveAnnDraft(){
@@ -569,6 +682,7 @@ function saveAnnDraft(){
   });
   drafts = drafts.slice(0,5);
   localStorage.setItem('bz_ann_drafts', JSON.stringify(drafts));
+  markUnsavedClean();
   toast('Rascunho guardado.','ok');
 }
 function openAnnDrafts(){
@@ -579,17 +693,17 @@ function openAnnDrafts(){
       <b>${esc(d.text ? (d.text.slice(0,40) + (d.text.length>40?'…':'')) : 'Sem texto')}</b>
       <span>${d.tags?.length ? '#'+d.tags.join(' #')+' · ' : ''}${new Date(d.savedAt).toLocaleDateString('pt-PT')}</span>
       <div style="display:flex;gap:8px;margin-top:8px">
-        <button type="button" class="btn btn-primary btn-sm" style="flex:1" onclick="restoreAnnDraft(${d.id})">Restaurar</button>
+        <button type="button" class="btn btn-primary btn-sm u-flex1" onclick="restoreAnnDraft(${d.id})">Restaurar</button>
         <button type="button" class="btn btn-ghost btn-sm" onclick="deleteAnnDraft(${d.id})" aria-label="Eliminar rascunho">${icon('trash',14,2)}</button>
       </div>
     </div>`).join('')
-    : `<p style="font-size:12.5px;color:var(--t4);text-align:center;padding:20px 0">Ainda não tens rascunhos guardados.</p>`;
-  const html = `<div class="card" style="max-width:420px">
-    <h3 style="margin-bottom:4px">Rascunhos</h3>
-    <p style="font-size:12.5px;color:var(--t3);margin-bottom:16px">Nota: as fotos não são guardadas — volta a adicioná-las ao restaurar.</p>
-    <div style="display:flex;flex-direction:column;gap:8px">${list}</div>
-    <button type="button" class="btn btn-ghost btn-block" style="margin-top:16px" onclick="saveAnnDraft();closeModal();openAnnDrafts()">${icon('folder',15,2)} Guardar rascunho atual</button>
-    <button class="btn btn-ghost btn-block" style="margin-top:8px" onclick="closeModal()">Fechar</button>
+    : `<p style="font-size:13px;color:var(--t4);text-align:center;padding:20px 0">Ainda não tem rascunhos guardados.</p>`;
+  const html = `<div class="card u-maxw-420">
+    <h3 class="u-mb-4">Rascunhos</h3>
+    <p style="font-size:13px;color:var(--t3);margin-bottom:16px">Nota: as fotos não são guardadas — volta a adicioná-las ao restaurar.</p>
+    <div class="u-flex-col-g8">${list}</div>
+    <button type="button" class="btn btn-ghost btn-block u-mt-16" onclick="saveAnnDraft();closeModal();openAnnDrafts()">${icon('folder',15,2)} Guardar rascunho atual</button>
+    <button class="btn btn-ghost btn-block u-mt-8" onclick="closeModal()">Fechar</button>
   </div>`;
   openModal(html);
 }

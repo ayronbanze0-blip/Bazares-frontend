@@ -2,13 +2,14 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
 <link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
@@ -26,29 +27,29 @@
 <link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 <link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
 
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Bazares — Marketplace Moçambicano</title>
+<title>Sokofy — Marketplace Moçambicano</title>
 <meta name="robots" content="index, follow">
-<meta name="description" content="Compra e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços. Publica em segundos, paga com M-Pesa ou e-Mola.">
+<meta name="description" content="Compre e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços. Publica em segundos, paga com M-Pesa ou e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bazares — Marketplace Moçambicano">
-<meta property="og:description" content="Compra e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços.">
-<meta property="og:image" content="/icons/icon-512.png">
+<meta property="og:title" content="Sokofy — Marketplace Moçambicano">
+<meta property="og:description" content="Compre e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços.">
+<meta property="og:image" content="/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bazares — Marketplace Moçambicano">
-<meta name="twitter:description" content="Compra e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços.">
-<meta name="twitter:image" content="/icons/icon-512.png">
+<meta name="twitter:title" content="Sokofy — Marketplace Moçambicano">
+<meta name="twitter:description" content="Compre e vende em Moçambique com segurança: produtos, imóveis, veículos, empregos e serviços.">
+<meta name="twitter:image" content="/icons/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bazares",
+  "name": "Sokofy",
   "url": "https://bazares.pages.dev/",
   "logo": "https://bazares.pages.dev/icons/icon-512.png"
 }
@@ -57,7 +58,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Bazares",
+  "name": "Sokofy",
   "url": "https://bazares.pages.dev/",
   "potentialAction": {
     "@type": "SearchAction",
@@ -68,9 +69,11 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
-<link rel="stylesheet" href="/css/splash.css?v=1788700000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<link rel="stylesheet" href="/css/hero-landing.css?v=1800000001">
+<link rel="stylesheet" href="/css/splash.css?v=1800200050">
 <script>
   /* O splash corre logo aqui no <head>, antes de config.js (que só é
      carregado no body). Sem isto, o splash pediria as estatísticas ao
@@ -80,18 +83,18 @@
      endereço do backend mudar, atualizar aqui também. */
   window.BAZARES_API_BASE = 'https://bazare-s.onrender.com';
 </script>
-<script src="/js/splash.js?v=1788700000"></script>
+<script src="/js/splash.js?v=1800200050"></script>
 </head>
 <body>
 <header id="topbar"></header>
 <div class="overlay" id="overlay"></div>
 <aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 initPage({ active:'index.html', onReady: async(user) => {
   if(user){
@@ -107,43 +110,27 @@ initPage({ active:'index.html', onReady: async(user) => {
   // depende de rede. Os números de estatísticas começam como skeleton e os
   // produtos em destaque como spinner; ambos são preenchidos a seguir sem
   // bloquear a primeira impressão (que é o que mais importa).
+  // Dentro da PWA instalada o visitante vê um ecrã de boas-vindas
+  // como o do Facebook — sem secções de site, sem rodapé, sem scroll. No browser
+  // normal mantém-se a landing completa (SEO). ?app=1 força o ecrã da app (pré-visualização).
+  const APP_WELCOME = !!((window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone || /[?&]app=1\b/.test(location.search));
   document.getElementById('view').innerHTML = `
-  <!-- HERO -->
-  <section class="hero fade-in">
-    <div class="hero-flag"></div>
+  <!-- HERO (app) — fundo branco-escuro, tipografia clara, sem bolhas nos ícones; o próprio app (histórias + publicação com produto) fala por si, como no Facebook -->
+  <section class="hero hero--app hero--light fade-in">
     <div class="hero-bg"></div>
-    <div class="hero-glow-green"></div>
-    <div class="hero-glow-gold"></div>
-    <div class="hero-glow-terra"></div>
-    <div class="hero-dots"></div>
-    <div class="hero-loading"><div class="hero-loading-spinner"></div><span>Loading</span></div>
-    <div class="hero-content">
-      <div class="hero-greet">
-        <span class="hero-greet-word" id="hero-greet-word">Hoyo Hoyo!</span>
-        <span class="hero-greet-sub" id="hero-greet-sub"></span>
+    <div class="hero-loading"><div class="hero-loading-spinner"></div><span>A carregar</span></div>
+    <div class="hero-content hx-wrap">
+      <div class="hv-copy">
+        <span class="hx-eyebrow"><svg class="hx-flag" width="18" height="12" aria-hidden="true" viewBox="0 0 30 20"><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg><b id="hero-greet-word">Hoyo Hoyo!</b><span id="hero-greet-sub" hidden></span></span>
+        <h1 class="hx-title">O seu bazar,<br>agora <em>online.</em></h1>
+        <p class="hx-pillars"><span>${icon('store',18,1.9)}Lojas</span><span>${icon('play',18,1.9)}Reels</span><span>${icon('chat',18,1.9)}Chat</span></p>
+        <div class="hx-cta">
+          <button type="button" class="hx-btn hx-btn--main" onclick="go('register.html')">Criar conta grátis</button>
+          <button type="button" class="hx-btn hx-btn--ghost" onclick="go('products.html')">Explorar</button>
+        </div>
       </div>
-      <div class="hero-badge"><svg class="ico-inline ico-flag" viewBox="0 0 30 20"><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg> Marketplace social de Moçambique</div>
-      <h1>O teu bazar,<br>agora <em>online.</em></h1>
-      <p class="hero-desc">Descobre produtos, segue lojas de confiança e negoceia diretamente com vendedores — tudo numa só plataforma, feita para Moçambique.</p>
-      <div class="hero-btns">
-        <button class="btn btn-primary hero-btn-main" onclick="go('products.html')"><svg class="ico-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>&nbsp;Explorar produtos</button>
-        <button class="hero-btn-sec" onclick="go('register.html')"><svg class="ico-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>&nbsp;Começar a vender</button>
-      </div>
-      <div class="hero-stats-bar">
-        <div class="hero-stat2">
-          <span class="hero-stat2-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <div><div class="n" id="stat-bazares"><span class="skel-num">···</span></div><div class="l">Bazares</div></div>
-        </div>
-        <div class="hero-stat2-div"></div>
-        <div class="hero-stat2">
-          <span class="hero-stat2-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></span>
-          <div><div class="n" id="stat-produtos"><span class="skel-num">···</span></div><div class="l">Produtos</div></div>
-        </div>
-        <div class="hero-stat2-div"></div>
-        <div class="hero-stat2">
-          <span class="hero-stat2-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <div><div class="n">100%</div><div class="l">Gratuito</div></div>
-        </div>
+      <div class="hv-app" aria-hidden="true">
+        ${[['s-beleza','Kit de beleza','Maputo · há 2 min','850 MT'],['s-tech','Auriculares sem fios','Matola · há 8 min','1 250 MT']].map(([f,t,m,p])=>`<article class="hv-row"><img src="/images/hero/${f}.jpg" alt="" width="64" height="64" decoding="async"><span class="hv-info"><b>${t}</b><small>${m}</small><i>${p}</i></span><em>Comprar</em></article>`).join('')}
       </div>
     </div>
   </section>
@@ -151,18 +138,62 @@ initPage({ active:'index.html', onReady: async(user) => {
   <!-- DIVISOR CAPULANA -->
   <div class="capulana-divider">${Array.from({length:24}).map(()=>'<span></span>').join('')}</div>
 
+
+  <!-- DOIS LADOS: mercado + rede social, com o mesmo peso -->
+  <div class="sx-duo reveal">
+    <button type="button" class="sx-duo-card sx-market" onclick="go('products.html')"><span class="sx-duo-ico">${icon('store',22,1.8)}</span><span><b>Mercado</b><span class="t">Lojas, produtos, encomendas e pagamentos locais.</span></span><span class="go">${icon('arrowRight',18,2.2)}</span></button>
+    <button type="button" class="sx-duo-card sx-social" onclick="go('register.html')"><span class="sx-duo-ico">${icon('users',22,1.8)}</span><span><b>Rede social</b><span class="t">Histórias, reels, comunidades e chat com quem segue.</span></span><span class="go">${icon('arrowRight',18,2.2)}</span></button>
+  </div>
+
   <!-- CATEGORIAS -->
-  <div class="sh-row reveal" style="margin-top:4px">
-    <div><div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Categorias</div><h2 style="margin:0">Explore por categoria</h2></div>
+  <div class="sh-row reveal u-mt-4">
+    <div><div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Categorias</div><h2 class="u-m0">Explore por categoria</h2></div>
     <a href="products.html" style="font-size:13px;font-weight:600;color:var(--b-500);text-decoration:none">Ver todos <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
   </div>
   <div class="cat-strip reveal" id="cat-home" style="margin-bottom:44px"></div>
 
+  <!-- REDE SOCIAL -->
+  <div class="reveal" style="margin-bottom:44px">
+    <div class="section-pill social">${icon('users',14,2)} Rede social</div>
+    <div class="sh-row u-mb-22">
+      <h2 class="u-m0">Mais do que uma loja: uma comunidade</h2>
+      <a href="register.html" style="font-size:13px;font-weight:600;color:var(--b-500);text-decoration:none">Entrar ${icon('arrowRight',14,2.4)}</a>
+    </div>
+    <div class="sx-grid">
+      <div class="sx-phone" aria-hidden="true">
+        <div class="sx-stories">${[0,1,2,3,4].map(i=>`<span class="sx-ring${i===0?' you':''}"><i>${icon(i===0?'camera':'user',16,1.8)}</i></span>`).join('')}</div>
+        <div class="sx-post-h"><span class="sx-av">${icon('store',14,1.8)}</span><span class="sx-l1"></span><span class="sx-follow">Seguir</span></div>
+        <div class="sx-media"><span class="sx-tag">${icon('tag',12,2)} Produto na publicação</span></div>
+        <div class="sx-acts">${icon('heart',20,1.8)} ${icon('chat',20,1.8)} ${icon('share',20,1.8)}<span class="sx-buy">Comprar</span>${icon('bookmark',20,1.8)}</div>
+        <div class="sx-l2"></div><div class="sx-l3"></div>
+      </div>
+      <div class="sx-list">
+        ${[['clock','Histórias de 24 horas','Mostre os bastidores da loja e veja quem acompanha.'],
+           ['play','Reels','Vídeos curtos que vendem: o produto em acção.'],
+           ['users','Comunidades','Grupos por interesse ou cidade para trocar dicas e negociar.'],
+           ['chat','Chat e amigos','Siga lojas, converse em directo e partilhe publicações.']
+        ].map(([ic,t,d])=>`<button type="button" class="sx-item" onclick="go('register.html')"><i>${icon(ic,20,1.8)}</i><div><b>${t}</b><span>${d}</span></div></button>`).join('')}
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUTOS EM DESTAQUE -->
+  <div class="reveal" style="margin-bottom:44px">
+    <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 17a2.5 2.5 0 0 0 2.5-2.5c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7.5 7.5 0 1 1-15 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> Em destaque</div>
+    <div class="sh-row u-mb-22">
+      <h2 class="u-m0">Produtos recentes</h2>
+      <a href="products.html" style="font-size:13px;font-weight:600;color:var(--b-500);text-decoration:none">Ver todos <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+    <div class="p-grid" id="feat-products">
+      <div style="grid-column:1/-1;text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div>
+    </div>
+  </div>
+
   <!-- VANTAGENS -->
   <div class="reveal" style="margin-bottom:44px">
     <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Por que escolher?</div>
-    <div class="sh-row" style="margin-bottom:22px">
-      <h2 style="margin:0">Feito para o mercado moçambicano</h2>
+    <div class="sh-row u-mb-22">
+      <h2 class="u-m0">Feito para o mercado moçambicano</h2>
       <a href="register.html" style="font-size:13px;font-weight:600;color:var(--b-500);text-decoration:none">Criar conta <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
     </div>
     <div class="adv-grid">
@@ -176,24 +207,12 @@ initPage({ active:'index.html', onReady: async(user) => {
     </div>
   </div>
 
-  <!-- PRODUTOS EM DESTAQUE -->
-  <div class="reveal" style="margin-bottom:44px">
-    <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 17a2.5 2.5 0 0 0 2.5-2.5c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7.5 7.5 0 1 1-15 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> Em destaque</div>
-    <div class="sh-row" style="margin-bottom:22px">
-      <h2 style="margin:0">Produtos recentes</h2>
-      <a href="products.html" style="font-size:13px;font-weight:600;color:var(--b-500);text-decoration:none">Ver todos <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    </div>
-    <div class="p-grid" id="feat-products">
-      <div style="grid-column:1/-1;text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div>
-    </div>
-  </div>
-
   <!-- COMO FUNCIONA -->
   <div class="reveal" style="margin-bottom:44px">
     <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg> Processo simples</div>
-    <div class="sh-row" style="margin-bottom:22px"><h2 style="margin:0">Comece em quatro passos</h2></div>
+    <div class="sh-row u-mb-22"><h2 class="u-m0">Comece em quatro passos</h2></div>
     <div class="how-grid">
-      ${[['1','Registe-se','Crie a sua conta gratuitamente em menos de 2 minutos, como comprador ou vendedor.'],
+      ${[['1','Registe-se','Crie a sua conta gratuitamente em menos de 2 minutos — com ela compra e vende.'],
          ['2','Abra o seu Bazar','Crie o seu espaço de loja com nome, categoria e descrição personalizados.'],
          ['3','Publique & negoceie','Liste produtos, receba mensagens directas e feche negócios via chat.'],
          ['4','Entregue & cresça','Gira encomendas, confirme entregas e construa a sua reputação.']
@@ -207,7 +226,7 @@ initPage({ active:'index.html', onReady: async(user) => {
     <div class="cta-content">
       <div class="hero-badge" style="margin:0 auto 18px"><svg class="ico-inline ico-flag" viewBox="0 0 30 20"><polygon points="0,0 18,10 0,20" fill="#D21034"/><polygon points="0,0 30,0 30,6.66 0,13.3" fill="#00A651"/><polygon points="0,13.3 30,6.66 30,13.33 0,20" fill="#000"/><polygon points="0,6.66 30,0 30,6.66 0,13.3" fill="#FCD116" fill-opacity="0"/><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg> &nbsp; Junte-se à comunidade</div>
       <h2>Pronto para começar?</h2>
-      <p>Milhares de moçambicanos já compram e vendem no Bazares. Crie a sua conta e faça parte disto.</p>
+      <p>Milhares de moçambicanos já compram e vendem no Sokofy. Crie a sua conta e faça parte disto.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
         <button class="btn btn-terra" style="font-size:15px;padding:14px 34px" onclick="go('register.html')">Criar conta gratuita</button>
         <button class="hero-btn-sec" onclick="go('login.html')">Já tenho conta <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
@@ -223,17 +242,13 @@ initPage({ active:'index.html', onReady: async(user) => {
         <div class="footer-brand-row">
           <div class="footer-logo-mark">${brandMark(42)}</div>
           <div>
-            <div class="footer-logo-txt">BAZ<span>ARES</span></div>
-            <div style="font-size:9px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.12em;margin-top:1px">Marketplace Moçambicano</div>
+            <div class="footer-logo-txt"><span class="bz-wm bz-wm--on-dark "><img class="bz-wm-l" src="/icons/brand/sokofy-wordmark.png" alt="Sokofy" width="112" height="45" decoding="async"></span></div>
+            <div style="font-size:11px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.12em;margin-top:1px">Marketplace Moçambicano</div>
           </div>
         </div>
-        <p>A plataforma digital que conecta compradores e vendedores em todo Moçambique — com segurança, simplicidade e orgulho nacional.</p>
+        <p>A plataforma digital que conecta quem compra e quem vende em todo Moçambique — com segurança, simplicidade e orgulho nacional.</p>
         <div class="footer-social">
-          <button class="footer-soc" title="Facebook" aria-label="Facebook"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></button>
-          <button class="footer-soc" title="Instagram" aria-label="Instagram"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></button>
-          <button class="footer-soc" title="Twitter" aria-label="Twitter"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></button>
-          <button class="footer-soc" title="YouTube" aria-label="YouTube"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>
-          <button class="footer-soc" title="WhatsApp" aria-label="WhatsApp"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></button>
+          <a class="footer-soc" href="https://wa.me/258846761897" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
         </div>
       </div>
       <div class="footer-col">
@@ -246,7 +261,7 @@ initPage({ active:'index.html', onReady: async(user) => {
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Vendedores</h5>
+        <h5>Vender</h5>
         <ul>
           <li><a href="register.html"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> Abrir Bazar</a></li>
           <li><a href="my-products.html"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg> Gerir produtos</a></li>
@@ -271,7 +286,7 @@ initPage({ active:'index.html', onReady: async(user) => {
       <div class="footer-contact-item"><div class="footer-ci-icon"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="footer-ci-lbl">Suporte</div><div class="footer-ci-val">08h – 20h (dias úteis)</div></div></div>
     </div>
     <div class="footer-bottom">
-      <p>© ${new Date().getFullYear()} Bazares · Todos os direitos reservados · <svg class="ico-inline ico-flag" viewBox="0 0 30 20"><polygon points="0,0 18,10 0,20" fill="#D21034"/><polygon points="0,0 30,0 30,6.66 0,13.3" fill="#00A651"/><polygon points="0,13.3 30,6.66 30,13.33 0,20" fill="#000"/><polygon points="0,6.66 30,0 30,6.66 0,13.3" fill="#FCD116" fill-opacity="0"/><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg></p>
+      <p>© ${new Date().getFullYear()} Sokofy · Todos os direitos reservados · <svg class="ico-inline ico-flag" viewBox="0 0 30 20"><polygon points="0,0 18,10 0,20" fill="#D21034"/><polygon points="0,0 30,0 30,6.66 0,13.3" fill="#00A651"/><polygon points="0,13.3 30,6.66 30,13.33 0,20" fill="#000"/><polygon points="0,6.66 30,0 30,6.66 0,13.3" fill="#FCD116" fill-opacity="0"/><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg></p>
       <div class="footer-links">
         <a href="support.html">Privacidade</a>
         <a href="support.html">Termos</a>
@@ -281,8 +296,34 @@ initPage({ active:'index.html', onReady: async(user) => {
     </div>
   </footer>`;
 
+  // Logo "marketplace + rede social": toldo de loja + balão de conversa com coração.
+  const wlMark = (n) => `<svg width="${n}" height="${n}" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg" style="display:block;flex-shrink:0" aria-hidden="true"><defs><linearGradient id="wlMarkGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--b-400)"/><stop offset="1" style="stop-color:var(--b-600)"/></linearGradient><clipPath id="wlMarkClip"><rect width="76" height="76" rx="19"/></clipPath></defs><rect width="76" height="76" rx="19" fill="url(#wlMarkGrad)"/><g clip-path="url(#wlMarkClip)"><path d="M14 28 17 15a4 4 0 0 1 4-3h34a4 4 0 0 1 4 3l3 13z" fill="#fff"/><path d="M17.6 28 21 15h6l-2 13z" fill="#F59E0B"/><path d="M31 28l2-13h6l-1 13z" fill="#00922F"/><path d="M38 28l1-13h6l1 13z" fill="#F59E0B"/><path d="M46 28l-1-13h6l3 13z" fill="#00922F"/><path d="M14 28h48v3.4a2.6 2.6 0 0 1-2.6 2.6H16.6A2.6 2.6 0 0 1 14 31.4z" fill="#fff"/></g><path d="M22 37h32a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H38.5L29 65.5V57h-7a3 3 0 0 1-3-3V40a3 3 0 0 1 3-3z" fill="#fff"/><path class="wl-lheart" d="M38 53.2s-8.2-4.9-8.2-10.5c0-2.8 2.1-4.7 4.4-4.7 1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.3 0 4.4 1.9 4.4 4.7 0 5.6-8.2 10.5-8.2 10.5z" fill="#FF3B5C"/></svg>`;
+  if (APP_WELCOME) {
+    document.body.classList.add('pg-welcome');
+    document.getElementById('view').innerHTML = `
+    <section class="hero hero--app hero--light hero--welcome">
+      <div class="wl-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="wl-top"><span class="hx-eyebrow"><svg class="hx-flag" width="18" height="12" aria-hidden="true" viewBox="0 0 30 20"><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg><b id="hero-greet-word">Hoyo Hoyo!</b></span></div>
+      <div class="wl-stage">
+        <div class="wl-mid">
+          <span class="wl-logo">${wlMark(76)}</span>
+          <div class="wl-name"><span class="bz-wm bz-wm--hero"><img class="bz-wm-d" src="/icons/brand/sokofy-wordmark-dark.png" alt="Sokofy" width="120" height="49" decoding="async"><img class="bz-wm-l" src="/icons/brand/sokofy-wordmark.png" alt="" aria-hidden="true" width="120" height="49" decoding="async"></span></div>
+          <h1 class="wl-title">O seu bazar, agora online.</h1>
+        </div>
+        ${[['store','Lojas',8,5,15,0],['play','Reels',56,9,14,.4],['heart','Gosto',24,19,14,.8],['tag','Ofertas',64,22,13,1.2],['clock','Histórias',7,73,14,.6],['wallet','M-Pesa',60,75,13,1],['users','Comunidades',20,87,14,.2],['share','Partilhar',64,91,13,1.4]].map(([ic,t,x,y,fs,d],i)=>`<span class="wl-w${ic==='heart'?' is-like':''}" style="left:${x}%;top:${y}%;font-size:${fs}px;--i:${i};--d:${d}s"><span class="wl-wi">${icon(ic,fs+3,1.9)}${t}</span></span>`).join('')}
+        <div class="wl-hearts" aria-hidden="true">${[[84,16,0,5.2,-26],[74,12,1.1,6.1,14],[90,20,2.3,5.6,-12],[80,14,3.4,6.6,24],[70,11,4.4,5.8,-18],[88,13,5.2,6.3,8]].map(([x,sz,dl,du,dx])=>`<svg class="wl-heart" viewBox="0 0 24 24" style="left:${x}%;width:${sz}px;height:${sz}px;--dl:${dl}s;--du:${du}s;--dx:${dx}px"><path d="M12 21s-8.5-5.1-8.5-11A4.6 4.6 0 0 1 8.1 5.4c1.6 0 3 .8 3.9 2.2.9-1.4 2.3-2.2 3.9-2.2a4.6 4.6 0 0 1 4.6 4.6c0 5.9-8.5 11-8.5 11z"/></svg>`).join('')}</div>
+      </div>
+      <div class="wl-actions">
+        <button type="button" class="hx-btn hx-btn--main" onclick="go('login.html')">Entrar</button>
+        <button type="button" class="hx-btn hx-btn--ghost" onclick="go('register.html')">Criar conta</button>
+        <button type="button" class="wl-link" onclick="go('products.html')">Explorar sem conta</button>
+      </div>
+    </section>`;
+  }
+
   // Cat strip
-  document.getElementById('cat-home').innerHTML = CATS.map(c=>
+  const _catEl = document.getElementById('cat-home');
+  if (_catEl) _catEl.innerHTML = CATS.map(c=>
     `<div class="cat-chip" onclick="go('products.html',{category:'${encodeURIComponent(c.l)}'})"><div class="ci">${c.ico}</div><div class="cl">${c.l.slice(0,10)}</div></div>`).join('');
 
   // ─── Saudação moçambicana por região ────────────────────────────
@@ -321,20 +362,27 @@ initPage({ active:'index.html', onReady: async(user) => {
     }
     return best;
   }
-  if (navigator.geolocation) {
-    navigator.geolocation.getCurrentPosition(pos => {
-      const r = mzNearestRegion(pos.coords.latitude, pos.coords.longitude);
+  if (window.BazaresWeb) {
+    // silent:true — isto é só um toque decorativo na saudação; nunca
+    // deve ser o motivo de aparecer o diálogo de permissão a
+    // quem ainda nem entrou no site. Só usa a localização se já tiver
+    // sido concedida antes, por um pedido explícito noutro sítio.
+    BazaresWeb.getCurrentPosition({ timeout: 6000, maximumAge: 600000, silent: true }).then(pos => {
+      const r = mzNearestRegion(pos.lat, pos.lng);
       if (!r) return;
+      // Deixou de mostrar a legenda "Saudação em {língua} · perto de
+      // {região}": ficava pequena, disputando espaço com a própria
+      // saudação e tornando-a menos legível. Agora só a palavra da
+      // saudação aparece, em destaque (estilo "selo") — ver CSS
+      // .hero-greet/.hero-greet-word.
       const wordEl = document.getElementById('hero-greet-word');
-      const subEl = document.getElementById('hero-greet-sub');
       if (wordEl) wordEl.textContent = r.word + '!';
-      if (subEl) { subEl.textContent = `Saudação em ${r.lang} · perto de ${r.name}`; subEl.classList.add('on'); }
-    }, () => { /* sem permissão ou indisponível — mantém "Hoyo Hoyo!" por omissão, sem incomodar o visitante */ }, { timeout: 6000, maximumAge: 600000 });
+    }, () => { /* sem permissão ou indisponível — mantém "Hoyo Hoyo!" por omissão, sem incomodar o visitante */ });
   }
 
   // A partir daqui tudo corre em paralelo e em segundo plano — a página
   // já está visível e interactiva, isto só preenche números e cartões.
-  (async () => {
+  if (!APP_WELCOME) (async () => {
     try {
       const [b,p] = await Promise.allSettled([api.get('/bazars',{limit:1}),api.get('/products',{limit:1})]);
       const bOk = b.status==='fulfilled', pOk = p.status==='fulfilled';
@@ -347,7 +395,7 @@ initPage({ active:'index.html', onReady: async(user) => {
     } catch {}
   })();
 
-  (async () => {
+  if (!APP_WELCOME) (async () => {
     try {
       // Usa produtos em destaque (admin-curados) com fallback para os mais recentes
       let prods = [];
@@ -358,11 +406,11 @@ initPage({ active:'index.html', onReady: async(user) => {
       if(!grid) return;
       grid.innerHTML = prods.length
         ? prods.map(productCard).join('')
-        : '<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Sem produtos ainda</h3></div>';
+        : '<div class="empty u-col-span"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Sem produtos ainda</h3></div>';
       animateItems(grid);
     } catch {
       const grid=document.getElementById('feat-products');
-      if(grid) grid.innerHTML='<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Não foi possível carregar</h3></div>';
+      if(grid) grid.innerHTML='<div class="empty u-col-span"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Não foi possível carregar</h3></div>';
     }
   })();
 }});

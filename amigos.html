@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Amigos — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Amigos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<link rel="canonical" href="https://bazares.pages.dev/amigos.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amigos — Sokofy">
+<meta property="og:description" content="Amigos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/amigos.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amigos — Sokofy">
+<meta name="twitter:description" content="Amigos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+.fr-search{margin:0 0 14px}
+.fr-search input{width:100%;height:var(--input-h,48px);border:1.5px solid var(--brd);border-radius:var(--r);background:var(--surf);color:var(--text);padding:0 14px;font-size:var(--fs-body,15px)}
+.fr-tabs{display:flex;gap:20px;overflow-x:auto;border-bottom:1px solid var(--brd);margin:0 0 14px}
+.fr-tab{background:none;border:0;padding:10px 0;font:inherit;font-weight:600;color:var(--t3);white-space:nowrap;border-bottom:2px solid transparent;cursor:pointer}
+.fr-tab.on{color:var(--text);border-bottom-color:var(--b-600,var(--grn))}
+.fr-tab small{margin-left:6px;font-size:12px;color:var(--t3);font-weight:600}
+.fr-tab small.hot{background:var(--b-600,var(--grn));color:#fff;border-radius:999px;padding:1px 7px}
+.fr-sub{display:flex;gap:8px;margin:0 0 12px}
+.fr-chip{border:1.5px solid var(--brd);background:var(--surf);color:var(--t2);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.fr-chip.on{background:var(--b-50);border-color:var(--b-600,var(--grn));color:var(--b-700,var(--text))}
+.fr-list{display:flex;flex-direction:column;gap:10px}
+.fr-row{display:flex;align-items:center;gap:12px;background:var(--surf);border:1px solid var(--brd);border-radius:var(--r);padding:12px}
+.fr-who{display:flex;align-items:center;gap:12px;min-width:0;flex:1;cursor:pointer}
+.fr-txt{min-width:0}
+.fr-name{font-weight:700;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;line-height:1.25}
+.fr-sub2{font-size:13px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.fr-badge{display:inline-block;vertical-align:1px;margin-left:5px;font-size:11px;font-weight:700;line-height:1;padding:2px 6px;border-radius:999px;background:var(--b-50);color:var(--b-700,var(--text))}
+.fr-badge.pr{background:#FFF4D6;color:#8A5A00}
+.fr-shop{display:inline-block;max-width:100%;margin-top:4px;font-size:12px;font-weight:600;color:var(--b-700,var(--text));background:var(--b-50);border-radius:999px;padding:2px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr-row{transition:background-color .15s,transform .12s}.fr-row:has(.fr-who[onclick]):active{background:var(--b-50);transform:scale(.995)}
+.fr-who:focus-visible{outline:2px solid var(--b-600,var(--grn));outline-offset:3px;border-radius:10px}
+.fr-act{display:flex;gap:6px;flex-shrink:0}
+.fr-note{font-size:13px;color:var(--t3);margin:0 0 10px}
+@media (max-width:420px){.fr-row{flex-wrap:wrap}.fr-act{width:100%}.fr-act .btn{flex:1}}
+
+/* Estilo Facebook: cartões grandes em Pedidos e Sugestões */
+.fr-row.big{align-items:flex-start;flex-wrap:wrap;padding:14px;gap:12px 14px;border-radius:16px}
+.fr-row.big .fr-who{align-items:flex-start}
+.fr-row.big .fr-name{font-size:16px}
+.fr-row.big .fr-act{width:100%}
+.fr-row.big .fr-act .btn{flex:1;justify-content:center;min-height:42px;border-radius:10px;font-weight:700}
+.fr-when{font-size:12px;color:var(--t4);margin-top:3px}
+.fr-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 2px 12px}
+.fr-hd h2{font:800 18px var(--f-display);margin:0;color:var(--text)}
+.fr-hd small{font:600 13px var(--f-body);color:var(--t3)}
+.fr-more{width:42px;min-width:42px;padding:0!important;justify-content:center}
+.fr-menu{display:flex;flex-direction:column;gap:6px}
+.fr-menu .cs-item{padding:13px;display:flex;align-items:center;gap:12px;font-weight:600}
+</style>
+</head>
+<body data-require-auth="1" data-roles="BUYER,SELLER">
+<header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
+<main id="main"><div class="pg-body hm">
+  <header class="hm-head"><h1>Amigos</h1><p>As pessoas que conhece no Sokofy</p></header>
+  <div class="fr-search"><input id="fr-q" type="search" placeholder="Procurar pessoas por nome ou @utilizador" autocomplete="off" aria-label="Procurar pessoas"></div>
+  <div class="fr-tabs" id="fr-tabs" role="tablist"></div>
+  <div id="fr-body"><div class="fr-list"><div class="skel" style="height:66px;border-radius:var(--r)"></div><div class="skel" style="height:66px;border-radius:var(--r)"></div><div class="skel" style="height:66px;border-radius:var(--r)"></div></div></div></div>
+</main>
+<div id="modal-root"></div><div id="toast-root"></div>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script src="/js/wallet.js?v=1800200061"></script>
+<script>
+let _frSort='', _frTab='amigos', _frBox='received', _frSum={friends:0,received:0,sent:0}, _frItems=[], _frQuery='', _frTimer=null, _frSeq=0;
+
+initPage({ active:'amigos.html', requireAuth:true, roles:['BUYER','SELLER'], onReady: async(user)=>{
+  if(window.Wallet){ Wallet.user=user; }
+  const t=getParam('tab');
+  _frTab=['amigos','pedidos','descobrir'].includes(t)?t:'amigos';
+  paintTabs();
+  const q=document.getElementById('fr-q');
+  q.addEventListener('input',()=>{
+    clearTimeout(_frTimer);
+    _frTimer=setTimeout(()=>{ _frQuery=q.value.trim(); loadView(); },350);
+  });
+  document.addEventListener('bz:spa-leave',()=>clearTimeout(_frTimer),{once:true});
+  await Promise.all([refreshSummary(), loadView()]);
+}});
+
+async function refreshSummary(){
+  try{ const r=await api.get('/friends/summary'); _frSum=r?.data||_frSum; }catch(e){}
+  paintTabs();
+}
+function paintTabs(){
+  const el=document.getElementById('fr-tabs'); if(!el) return;
+  const tab=(k,label,n,hot)=>`<button class="fr-tab ${_frTab===k&&_frQuery.length<2?'on':''}" role="tab" onclick="setFrTab('${k}')">${label}${n>0?`<small class="${hot?'hot':''}">${n}</small>`:''}</button>`;
+  el.innerHTML=tab('amigos','Amigos',_frSum.friends,false)+tab('pedidos','Pedidos',_frSum.received,true)+tab('descobrir','Descobrir',0,false);
+}
+function setFrTab(k){
+  _frTab=k; _frQuery=''; const q=document.getElementById('fr-q'); if(q) q.value='';
+  paintTabs(); loadView();
+}
+function setFrBox(b){ _frBox=b; loadView(); }
+
+async function loadView(){
+  const body=document.getElementById('fr-body'); if(!body) return;
+  const seq=++_frSeq;
+  paintTabs();
+  try{
+    let items=[];
+    if(_frQuery.length>=2){
+      const r=await api.get('/friends/search',{q:_frQuery});
+      items=(r?.data?.items||[]).map(p=>({...p,rel:p.relation||{status:'NONE'}}));
+    }else if(_frTab==='amigos'){
+      const r=await api.get('/friends',{limit:50});
+      items=(r?.data?.items||[]).map(p=>({...p,rel:{status:'FRIENDS',friendshipId:p.friendshipId}}));
+    }else if(_frTab==='pedidos'){
+      const r=await api.get('/friends/requests',{box:_frBox,limit:50});
+      const st=_frBox==='sent'?'REQUEST_SENT':'REQUEST_RECEIVED';
+      items=(r?.data?.items||[]).map(p=>({...p,rel:{status:st,friendshipId:p.friendshipId}}));
+    }else{
+      const r=await api.get('/friends/suggestions',{limit:20});
+      const hid=_frHidden();
+      items=(r?.data?.items||[]).filter(p=>!hid.includes(p.id)).map(p=>({...p,rel:{status:'NONE'}}));
+    }
+    if(seq!==_frSeq) return; // resposta de uma vista antiga
+    _frItems=items; renderList();
+  }catch(e){
+    if(seq!==_frSeq) return;
+    body.innerHTML=`<div class="empty"><h3>Não foi possível carregar</h3><p>${esc(apiErrorMessage(e))}</p><button class="btn btn-primary btn-sm u-mt-16" onclick="loadView()">Tentar novamente</button></div>`;
+  }
+}
+
+function emptyHtml(){
+  if(_frQuery.length>=2) return `<div class="empty"><h3>Sem resultados</h3><p>Ninguém encontrado para “${esc(_frQuery)}”.</p></div>`;
+  if(_frTab==='amigos') return `<div class="empty"><div class="empty-ico">${icon('users',28,1.6)}</div><h3>Ainda sem amigos</h3><p>Adicione pessoas para ver as publicações delas no separador Amigos da Home.</p><button class="btn btn-primary btn-sm u-mt-16" onclick="setFrTab('descobrir')">Descobrir pessoas</button></div>`;
+  if(_frTab==='pedidos') return `<div class="empty"><div class="empty-ico">${icon('users',28,1.6)}</div><h3>${_frBox==='sent'?'Nenhum pedido enviado':'Sem pedidos pendentes'}</h3><p>${_frBox==='sent'?'Os pedidos que enviar aparecem aqui até serem aceites.':'Quando alguém lhe pedir amizade, aparece aqui.'}</p></div>`;
+  return `<div class="empty"><div class="empty-ico">${icon('users',28,1.6)}</div><h3>Sem sugestões por agora</h3><p>Use a pesquisa para encontrar pessoas pelo nome.</p></div>`;
+}
+
+function actionsHtml(p){
+  const id=esc(p.id), fid=esc(p.rel.friendshipId||'');
+  switch(p.rel.status){
+    case 'FRIENDS': return `<button class="btn btn-soft btn-sm" onclick="frMessage('${id}')">Mensagem</button><button class="btn btn-ghost btn-sm fr-more" aria-label="Mais opções" onclick="frMenu('${id}')">${icon('more',18,2)}</button>`;
+    case 'REQUEST_RECEIVED': return `<button class="btn btn-primary btn-sm" onclick="frAccept('${fid}','${id}')">Confirmar</button><button class="btn btn-ghost btn-sm" onclick="frDecline('${fid}','${id}')">Apagar</button>`;
+    case 'REQUEST_SENT': return `<button class="btn btn-ghost btn-sm" onclick="frCancel('${id}')">Cancelar pedido</button>`;
+    default: return `<button class="btn btn-primary btn-sm" onclick="frAdd('${id}')">Adicionar amigo</button>${_frTab==='descobrir'&&_frQuery.length<2?`<button class="btn btn-ghost btn-sm" onclick="frHide('${id}')">Remover</button>`:''}`;
+  }
+}
+function rowHtml(p){
+  const big=_frQuery.length<2&&(_frTab==='pedidos'||_frTab==='descobrir');
+  const when=(_frTab==='pedidos'&&_frQuery.length<2&&(p.requestedAt||p.createdAt))?`<div class="fr-when">${timeAgo(p.requestedAt||p.createdAt)}</div>`:'';
+  const sub=p.mutual>0?`<a href="#" class="fr-mutual" style="color:inherit;text-decoration:underline;text-underline-offset:2px" onclick="event.preventDefault();event.stopPropagation();frMutual('${escJsAttr(p.id)}','${escJsAttr(p.name||'')}')">${p.mutual} ${p.mutual===1?'amigo':'amigos'} em comum</a>`:(p.bazar?esc(p.bazar.name):(p.username?'@'+esc(p.username):''));
+  const open=`onclick="go('pessoa.html',{id:'${escJsAttr(p.id)}'})"`;
+  return `<div class="fr-row${big?' big':''}" id="fr-${esc(p.id)}">
+    <div class="fr-who" ${open} role="link" tabindex="0">${avatar(p.name,big?64:46,p.avatarUrl)}<div class="fr-txt"><div class="fr-name">${esc(p.name)}${p.verified?'<span class="fr-badge">Verificado</span>':''}${p.isPremium?'<span class="fr-badge pr">Premium</span>':''}</div><div class="fr-sub2">${sub}</div>${p.bazar&&p.mutual>0?`<span class="fr-shop">${esc(p.bazar.name)}</span>`:''}${when}</div></div>
+    <div class="fr-act">${actionsHtml(p)}</div>
+  </div>`;
+}
+function renderList(){
+  const body=document.getElementById('fr-body'); if(!body) return;
+  const sub=(_frTab==='pedidos'&&_frQuery.length<2)?`<div class="fr-sub"><button class="fr-chip ${_frBox==='received'?'on':''}" onclick="setFrBox('received')">Recebidos${_frSum.received?` (${_frSum.received})`:''}</button><button class="fr-chip ${_frBox==='sent'?'on':''}" onclick="setFrBox('sent')">Enviados${_frSum.sent?` (${_frSum.sent})`:''}</button></div>`:'';
+  let items=_frItems;
+  let hd='';
+  if(_frQuery.length<2){
+    if(_frTab==='amigos'&&items.length){
+      if(_frSort==='az') items=items.slice().sort((a,b)=>String(a.name||'').localeCompare(String(b.name||''),'pt'));
+      hd=`<div class="fr-hd"><h2>${items.length} ${items.length===1?'amigo':'amigos'}</h2></div><div class="fr-sub"><button class="fr-chip ${_frSort===''?'on':''}" onclick="_frSort='';renderList()">Recentes</button><button class="fr-chip ${_frSort==='az'?'on':''}" onclick="_frSort='az';renderList()">A–Z</button></div>`;
+    }else if(_frTab==='descobrir'&&items.length) hd=`<div class="fr-hd"><h2>Pessoas que talvez conheça</h2></div>`;
+    else if(_frTab==='pedidos'&&items.length) hd=`<div class="fr-hd"><h2>${_frBox==='sent'?'Pedidos enviados':'Pedidos de amizade'}</h2><small>${items.length}</small></div>`;
+  }
+  body.innerHTML=sub+hd+(items.length?`<div class="fr-list">${items.map(rowHtml).join('')}</div>`:emptyHtml());
+}
+
+// ── Ações ────────────────────────────────────────────────────────
+const _frFind=id=>_frItems.find(x=>x.id===id);
+function _frSet(id,rel,{drop=false}={}){
+  const p=_frFind(id); if(!p) return;
+  if(drop) _frItems=_frItems.filter(x=>x.id!==id); else p.rel=rel;
+  renderList(); refreshSummary();
+}
+// Vista de pedidos/amigos: o item sai da lista quando muda de estado; em pesquisa/descobrir só muda o botão.
+const _frDropsFrom=()=>_frQuery.length<2 && (_frTab==='pedidos'||_frTab==='amigos');
+
+async function frMutual(uid,name){
+  openModal(`<div class="modal-hd"><h3>Amigos em comum</h3><button class="modal-x" onclick="closeModal()">${icon('close',18,2)}</button></div>
+    <div id="fr-mutual-body" style="padding:6px 0 4px"><div class="loading-state-lg"><span class="spinner spinner-dark"></span></div></div>`);
+  try{
+    const r=await api.get(`/friends/mutual/${encodeURIComponent(uid)}`);
+    const items=r?.data?.items||[];
+    const b=document.getElementById('fr-mutual-body'); if(!b) return;
+    b.innerHTML=items.length
+      ? `<div style="font-size:13px;color:var(--t4);margin-bottom:8px">Tu e ${esc(name||'esta pessoa')} têm ${r?.data?.count||items.length} ${(r?.data?.count||items.length)===1?'amigo':'amigos'} em comum.</div>`
+        + items.map(u=>`<div style="display:flex;align-items:center;gap:10px;padding:8px 0">${avatar(u.name,40,u.avatarUrl)}<div class="u-flex1-min0"><div style="font-weight:600;font-size:14px">${esc(u.name)}</div>${u.username?`<div style="font-size:12px;color:var(--t4)">@${esc(u.username)}</div>`:''}</div></div>`).join('')
+      : `<div class="empty"><h3>Sem amigos em comum</h3></div>`;
+  }catch(e){ const b=document.getElementById('fr-mutual-body'); if(b) b.innerHTML=errorStateHtml(apiErrorMessage(e),`frMutual('${escJsAttr(uid)}','${escJsAttr(name)}')`); }
+}
+async function frAdd(uid){
+  try{
+    const r=await api.post(`/friends/request/${uid}`,{});
+    const rel=r?.data||{status:'REQUEST_SENT'};
+    toast(rel.status==='FRIENDS'?'Agora são amigos.':'Pedido enviado.','ok');
+    _frSet(uid,rel);
+  }catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+async function frAccept(fid,uid){
+  try{ await api.post(`/friends/${fid}/accept`,{}); toast('Pedido aceite.','ok'); _frSet(uid,{status:'FRIENDS',friendshipId:fid},{drop:_frDropsFrom()}); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+async function frDecline(fid,uid){
+  try{ await api.post(`/friends/${fid}/decline`,{}); _frSet(uid,{status:'NONE'},{drop:_frDropsFrom()}); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+async function frCancel(uid){
+  try{ await api.delete(`/friends/with/${uid}`); _frSet(uid,{status:'NONE'},{drop:_frDropsFrom()}); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+async function frRemove(uid,name){
+  if(!await confirmDialog(`Remover ${name} dos seus amigos?`,{title:'Remover amigo',confirmLabel:'Remover'})) return;
+  try{ await api.delete(`/friends/with/${uid}`); _frSet(uid,{status:'NONE'},{drop:_frDropsFrom()}); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+const _frHidden=()=>{ try{ return JSON.parse(localStorage.getItem('bz_fr_hide')||'[]'); }catch(e){ return []; } };
+function frHide(uid){
+  try{ const h=_frHidden(); if(!h.includes(uid)){ h.push(uid); localStorage.setItem('bz_fr_hide',JSON.stringify(h.slice(-300))); } }catch(e){}
+  _frItems=_frItems.filter(x=>x.id!==uid); renderList();
+}
+function frMenu(uid){
+  const p=_frFind(uid); if(!p) return;
+  openModal(`<div class="modal-hd"><h3>${esc(p.name)}</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <div class="fr-menu">
+      <button class="cs-item" onclick="closeModal();go('pessoa.html',{id:'${escJsAttr(p.id)}'})">${icon('user',18,2)} Ver perfil</button>
+      <button class="cs-item" onclick="closeModal();frSend('${escJsAttr(p.id)}')">${icon('send',18,2)} Enviar dinheiro</button>
+      <button class="cs-item" style="color:var(--red)" onclick="closeModal();frRemove('${escJsAttr(p.id)}','${escJsAttr(p.name)}')">${icon('userMinus',18,2)} Remover amigo</button>
+    </div>`);
+}
+function frSend(uid){
+  const p=_frFind(uid); if(!p||!window.Wallet) return;
+  Wallet.openTransfer({id:p.id,name:p.name,username:p.username,avatarUrl:p.avatarUrl});
+}
+async function frMessage(uid){
+  try{ const r=await api.get(`/chat/with/${uid}`); go('chat.html',{with:uid,chatId:r?.data?.chat?.id||''}); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+</script></body></html>

@@ -2,62 +2,64 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Página não encontrada — Bazares</title>
+<title>Página não encontrada — Sokofy</title>
 <meta name="robots" content="noindex, follow">
 <meta name="description" content="A página que procuras não existe ou foi movida.">
 <link rel="canonical" href="https://bazares.pages.dev/404.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Página não encontrada — Bazares">
+<meta property="og:title" content="Página não encontrada — Sokofy">
 <meta property="og:description" content="A página que procuras não existe ou foi movida.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/404.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Página não encontrada — Bazares">
+<meta name="twitter:title" content="Página não encontrada — Sokofy">
 <meta name="twitter:description" content="A página que procuras não existe ou foi movida.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <style>
 body{background:var(--bg)}
 .nf-wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
-.nf-glyph{font-family:'Sora',sans-serif;font-weight:900;font-size:104px;line-height:1;letter-spacing:-.02em;background:linear-gradient(135deg,var(--b-500),var(--a-500));-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
+.nf-glyph{font-family:var(--f-strong);font-weight:900;font-size:104px;line-height:1;letter-spacing:-.02em;background:linear-gradient(135deg,var(--b-500),var(--a-500));-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
 .nf-basket{width:64px;height:64px;margin:6px auto 4px;color:var(--b-500)}
-.nf-title{font-size:19px;font-weight:800;margin:10px 0 6px}
-.nf-sub{font-size:13.5px;color:var(--t3);max-width:360px;margin:0 auto 22px;line-height:1.6}
+.nf-title{font-size:20px;font-weight:800;margin:10px 0 6px}
+.nf-sub{font-size:14px;color:var(--t3);max-width:360px;margin:0 auto 22px;line-height:1.6}
 .nf-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .nf-search{position:relative;max-width:340px;width:100%;margin:0 auto 22px}
-.nf-search input{width:100%;padding:12px 14px 12px 38px;border-radius:var(--pill);border:1px solid var(--brd);background:var(--surf);font-size:13.5px;font-family:inherit}
+.nf-search input{width:100%;padding:12px 14px 12px 38px;border-radius:var(--pill);border:1px solid var(--brd);background:var(--surf);font-size:14px;font-family:inherit}
 .nf-search input:focus{outline:none;border-color:var(--b-400)}
 .nf-search .si{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--t4)}
 .nf-links{margin-top:26px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
-.nf-links a{font-size:12.5px;color:var(--t4);font-weight:600}
-.nf-links a:hover{color:var(--b-600)}
+.nf-links a{font-size:13px;color:var(--t4);font-weight:600}
+@media (hover:hover){.nf-links a:hover{color:var(--b-600)}}
 </style>
 </head>
 <body>
 <div class="nf-wrap">
-  <svg class="nf-basket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 17H3v-5l2-5h14l2 5v5h-2.5"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/><path d="M5 17h9.5"/><line x1="9" y1="7" x2="9" y2="4"/><line x1="15" y1="7" x2="15" y2="4"/></svg>
+  <svg class="nf-basket" viewBox="0 0 76 76" aria-hidden="true"><defs><linearGradient id="nfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--b-400)"/><stop offset="1" style="stop-color:var(--b-600)"/></linearGradient></defs><rect width="76" height="76" rx="19" fill="url(#nfg)"/><path d="M12 30 15 18Q15.8 14.5 19.5 14.5H56.5Q60.2 14.5 61 18L64 30Z" fill="#fff"/><path d="M19 17h7.6l-1.6 13h-9.5z" fill="#F59E0B"/><path d="M34.2 17h7.6l1.5 13h-9z" fill="#00922F"/><path d="M49.4 17H57l3.5 13h-9z" fill="#F59E0B"/><path d="M12 30h52v3.4a2.6 2.6 0 0 1-2.6 2.6H14.6A2.6 2.6 0 0 1 12 33.4z" fill="#fff"/><path d="M19 36v20a3 3 0 0 0 3 3h32a3 3 0 0 0 3-3V36M32 59V47a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
   <div class="nf-glyph">404</div>
-  <div class="nf-title">Esta página saiu do cesto</div>
-  <p class="nf-sub">O link que seguiu pode estar errado, desactualizado, ou a página pode ter sido removida. Vamos ajudá-lo a encontrar o que procura.</p>
+  <div class="nf-title" role="heading" aria-level="1">Página não encontrada</div>
+  <p class="nf-sub">A ligação pode estar incorreta ou desatualizada, ou a página pode ter sido removida. Ajudamos a encontrar o que procura.</p>
 
   <div class="nf-search">
     <span class="si"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
-    <input id="nf-q" placeholder="Pesquisar produtos, bazares e pessoas..." autocomplete="off">
+    <input id="nf-q" aria-label="Pesquisar" placeholder="Pesquisar produtos, bazares e pessoas..." autocomplete="off">
   </div>
 
   <div class="nf-actions">

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Lista de compras — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A sua lista de compras com total estimado.">
+<link rel="canonical" href="https://bazares.pages.dev/lista.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lista de compras — Sokofy">
+<meta property="og:description" content="A sua lista de compras com total estimado.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/lista.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lista de compras — Sokofy">
+<meta name="twitter:description" content="A sua lista de compras com total estimado.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+.sl-sum{position:relative;overflow:hidden;border-radius:20px;padding:14px 16px;color:#fff;margin-bottom:12px;background:radial-gradient(120% 100% at 100% 0%,rgba(255,255,255,.2),rgba(255,255,255,0) 55%),linear-gradient(140deg,var(--b-600),var(--b-800));box-shadow:0 14px 26px -16px rgba(var(--ac-0-120-40-rgb),0.7)}
+.sl-sum::before{content:'';position:absolute;inset:0;background:var(--capulana-pattern);opacity:.1;pointer-events:none}
+.sl-sum>*{position:relative}
+.sl-sum small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.sl-sum b{display:block;font:800 24px/1.15 var(--f-display);margin-top:2px;font-variant-numeric:tabular-nums}
+.sl-bar{height:6px;border-radius:3px;background:rgba(255,255,255,.25);margin-top:10px;overflow:hidden}
+.sl-bar i{display:block;height:100%;background:#fff;border-radius:3px;transition:width .3s ease}
+.sl-sub{margin-top:6px;font-size:12px;color:rgba(255,255,255,.9)}
+.sl-add{display:flex;gap:8px;margin-bottom:12px}
+.sl-add .input{flex:1;min-width:0}
+.sl-add .btn{flex:none;min-width:46px}
+.sl-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.sl-chip{padding:7px 13px;border-radius:999px;border:1.5px solid var(--brd);background:var(--surf);font:600 13px var(--f-body);color:var(--t2);cursor:pointer}
+.sl-h{font:800 11px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--t3);margin:16px 2px 8px;display:flex;justify-content:space-between;align-items:center}
+.sl-h button{background:none;border:0;font:700 12px var(--f-body);color:var(--b-700);text-transform:none;letter-spacing:0;cursor:pointer;padding:4px}
+.sl-it{display:flex;align-items:center;gap:12px;padding:11px 12px;margin-bottom:8px;border:1px solid var(--brd);border-radius:18px;background:var(--surf);box-shadow:0 4px 12px -8px rgba(17,24,39,.25)}
+.sl-ck{width:26px;height:26px;border-radius:50%;border:2px solid var(--brd2);background:none;display:grid;place-items:center;flex:none;cursor:pointer;color:#fff;padding:0;transition:background .15s,border-color .15s}
+.sl-it.done .sl-ck{background:var(--b-600);border-color:var(--b-600)}
+.sl-ck svg{opacity:0;transition:opacity .15s}
+.sl-it.done .sl-ck svg{opacity:1}
+.sl-main{flex:1;min-width:0;cursor:pointer}
+.sl-main b{display:block;font:700 14px var(--f-display);color:var(--text);overflow-wrap:anywhere}
+.sl-main small{display:block;font-size:12px;color:var(--t3);margin-top:2px;overflow-wrap:anywhere}
+.sl-it.done .sl-main b{text-decoration:line-through;color:var(--t4)}
+.sl-q{font:800 11px var(--f-display);color:var(--b-700);background:var(--grn-bg);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:1px}
+.sl-pr{font:700 13px var(--f-display);color:var(--text);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sl-go{background:none;border:0;color:var(--t3);padding:8px;margin:-8px -6px -8px 0;cursor:pointer}
+.sl-foot{display:flex;gap:8px;margin-top:14px}
+.sl-foot .btn{flex:1}
+.sl-step{display:flex;align-items:center;gap:10px}
+.sl-step button{width:42px;height:42px;border-radius:14px;border:1.5px solid var(--brd);background:var(--surf);font:700 20px var(--f-display);color:var(--text);cursor:pointer}
+.sl-step b{min-width:32px;text-align:center;font:800 18px var(--f-display)}
+</style>
+</head>
+<body>
+<header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
+<div id="modal-root"></div><div id="toast-root"></div>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","lista.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/image-editor.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script>
+const SL_MAX = 80;
+let _sl = [];
+const _slKey = () => 'bz_shoplist:' + (Session.user?.id || 'anon');
+const _slNum = (v) => { const n = parseFloat(String(v || '').replace(/\s/g, '').replace(',', '.')); return Number.isFinite(n) && n >= 0 ? n : 0; };
+function slLoad() { try { const a = JSON.parse(localStorage.getItem(_slKey()) || '[]'); _sl = Array.isArray(a) ? a : []; } catch (e) { _sl = []; } }
+function slSave() { try { localStorage.setItem(_slKey(), JSON.stringify(_sl)); } catch (e) {} }
+const _slTick = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+function slRender() {
+  const view = document.getElementById('sl-body');
+  const todo = _sl.filter(i => !i.done), done = _sl.filter(i => i.done);
+  const total = todo.reduce((t, i) => t + (i.price || 0) * (i.qty || 1), 0);
+  const pct = _sl.length ? Math.round(done.length / _sl.length * 100) : 0;
+  const row = (i) => `<div class="sl-it ${i.done ? 'done' : ''}">
+      <button type="button" class="sl-ck" aria-label="${i.done ? 'Marcar como por comprar' : 'Marcar como comprado'}" onclick="slToggle('${i.id}')">${_slTick}</button>
+      <div class="sl-main" onclick="slEdit('${i.id}')"><b>${esc(i.name)}${i.qty > 1 ? `<span class="sl-q">×${i.qty}</span>` : ''}</b>${i.note ? `<small>${esc(i.note)}</small>` : ''}</div>
+      ${i.price ? `<span class="sl-pr">${fmtMT(i.price * (i.qty || 1))}</span>` : ''}
+      ${i.done ? '' : `<button type="button" class="sl-go" aria-label="Procurar no Sokofy" onclick="go('search.html',{q:'${escJsAttr(i.name)}'})"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg></button>`}
+    </div>`;
+  const sums = _sl.length
+    ? `<div class="sl-sum"><small>Total estimado por comprar</small><b>${fmtMT(total)}</b><div class="sl-bar"><i style="width:${pct}%"></i></div><div class="sl-sub">${done.length} de ${_sl.length} comprados</div></div>`
+    : '';
+  const sugg = ['Arroz', 'Óleo', 'Sabão', 'Açúcar', 'Carvão', 'Carregador'];
+  view.innerHTML = sums
+    + `<div class="sl-add"><input class="input" id="sl-new" maxlength="60" autocomplete="off" placeholder="Adicionar item (ex.: Camisa M)" onkeydown="if(event.key==='Enter'){event.preventDefault();slQuickAdd()}"><button type="button" class="btn btn-primary" onclick="slQuickAdd()" aria-label="Adicionar">${icon('plus', 20, 2.6)}</button></div>`
+    + (!_sl.length ? `<div class="empty" style="padding-top:12px"><div class="empty-ico">${icon('box', 28, 1.6)}</div><h3>A sua lista está vazia.</h3><p>Escreva o que precisa de comprar. Depois, toque na lupa para procurar no Sokofy.</p></div><div class="sl-chips">${sugg.map(x => `<button type="button" class="sl-chip" onclick="slAdd('${x}')">+ ${x}</button>`).join('')}</div>` : '')
+    + (todo.length ? `<div class="sl-h"><span>Por comprar · ${todo.length}</span></div>${todo.map(row).join('')}` : '')
+    + (done.length ? `<div class="sl-h"><span>Comprados · ${done.length}</span><button type="button" onclick="slClearDone()">Limpar comprados</button></div>${done.map(row).join('')}` : '')
+    + (_sl.length ? `<div class="sl-foot"><button type="button" class="btn btn-ghost" onclick="slShare()">${icon('share', 16)} Partilhar lista</button></div>` : '');
+}
+function slAdd(name, extra) {
+  name = String(name || '').trim(); if (!name) return;
+  if (_sl.length >= SL_MAX) { toast('A lista chegou ao limite de ' + SL_MAX + ' itens.', 'warn'); return; }
+  _sl.unshift(Object.assign({ id: 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), name, qty: 1, price: 0, note: '', done: false }, extra || {}));
+  slSave(); slRender();
+}
+function slQuickAdd() { const el = document.getElementById('sl-new'); const v = el.value; if (!v.trim()) { el.focus(); return; } slAdd(v); document.getElementById('sl-new')?.focus(); }
+function slToggle(id) { const it = _sl.find(x => x.id === id); if (!it) return; it.done = !it.done; slSave(); slRender(); }
+async function slClearDone() { if (!await confirmDialog('Remover da lista os itens já comprados?', { title: 'Limpar comprados', confirmLabel: 'Remover', cancelLabel: 'Cancelar' })) return; _sl = _sl.filter(i => !i.done); slSave(); slRender(); }
+function slEdit(id) {
+  const it = _sl.find(x => x.id === id); if (!it) return;
+  window._slQty = it.qty || 1;
+  const x = '<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+  openModal(`<div class="modal-hd"><h3>Editar item</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${x}</button></div>
+    <div class="fm-body">
+      <div class="fg"><label for="sl-n">Item *</label><input class="input" id="sl-n" maxlength="60" value="${esc(it.name)}" autocomplete="off"></div>
+      <div class="fg"><label>Quantidade</label><div class="sl-step"><button type="button" onclick="slStep(-1)" aria-label="Menos">−</button><b id="sl-qv">${window._slQty}</b><button type="button" onclick="slStep(1)" aria-label="Mais">+</button></div></div>
+      <div class="fg"><label for="sl-p">Preço estimado por unidade <span class="fm-opt">(opcional)</span></label><div class="fm-prefix"><input class="input" id="sl-p" inputmode="decimal" autocomplete="off" placeholder="0" value="${it.price || ''}"><span style="border-right:0;border-left:1px solid var(--brd)">MT</span></div></div>
+      <div class="fg"><label for="sl-o">Nota <span class="fm-opt">(opcional)</span></label><input class="input" id="sl-o" maxlength="80" value="${esc(it.note || '')}" placeholder="Ex.: tamanho, cor, marca" autocomplete="off"></div>
+    </div>
+    <div class="fm-foot"><button type="button" class="btn btn-ghost" style="color:var(--red)" onclick="slDelete('${id}')">Apagar</button><button type="button" class="btn btn-primary u-flex1" onclick="slSaveEdit('${id}')">Guardar</button></div>`);
+}
+function slStep(d) { window._slQty = Math.max(1, Math.min(99, (window._slQty || 1) + d)); document.getElementById('sl-qv').textContent = window._slQty; }
+function slSaveEdit(id) {
+  const it = _sl.find(x => x.id === id); if (!it) return;
+  const n = document.getElementById('sl-n').value.trim(); if (!n) { toast('Escreva o nome do item.', 'warn'); return; }
+  it.name = n; it.qty = window._slQty || 1; it.price = _slNum(document.getElementById('sl-p').value); it.note = document.getElementById('sl-o').value.trim();
+  slSave(); closeModal(); slRender();
+}
+async function slDelete(id) { closeModal(); if (!await confirmDialog('Apagar este item da lista?', { title: 'Apagar item', confirmLabel: 'Apagar', cancelLabel: 'Cancelar', danger: true })) return; _sl = _sl.filter(i => i.id !== id); slSave(); slRender(); }
+function slShare() {
+  const todo = _sl.filter(i => !i.done); const total = todo.reduce((t, i) => t + (i.price || 0) * (i.qty || 1), 0);
+  const text = 'Lista de compras (Sokofy)\n' + todo.map(i => '- ' + (i.qty > 1 ? i.qty + '× ' : '') + i.name + (i.note ? ' (' + i.note + ')' : '') + (i.price ? ' — ' + fmtMT(i.price * i.qty) : '')).join('\n') + (total ? '\nTotal estimado: ' + fmtMT(total) : '');
+  openShareSheet('TEXT', null, { title: 'Lista de compras', text, url: window.BZ_PUBLIC_ORIGIN, allowRepost: false });
+}
+initPage({ active: 'lista.html', requireAuth: false, onReady: () => {
+  document.getElementById('view').innerHTML = '<header class="hm-head"><h1>Lista de compras</h1><p>Anote o que precisa e procure no Sokofy num toque.</p></header><div id="sl-body"></div>';
+  slLoad(); slRender();
+} });
+</script></body></html>

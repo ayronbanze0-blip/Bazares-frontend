@@ -2,154 +2,415 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Definições — Bazares</title>
+<title>Definições — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Definições no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Definições no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/settings.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Definições — Bazares">
-<meta property="og:description" content="Definições no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Definições — Sokofy">
+<meta property="og:description" content="Definições no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/settings.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Definições — Bazares">
-<meta name="twitter:description" content="Definições no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Definições — Sokofy">
+<meta name="twitter:description" content="Definições no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript><link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 </head>
 <body data-require-auth="1">
 <header id="topbar"></header>
 <div class="overlay" id="overlay"></div>
 <aside id="sidebar" class="closed"></aside>
 <main id="main">
-  <div class="pg-body">
-    <div style="max-width:480px">
-      <div class="sh"><h2>Definições</h2><p>Personaliza a tua experiência no Bazares</p></div>
+  <div class="pg-body hm">
+    <div class="st" id="st-root">
 
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Aparência</h4>
-        <div style="display:flex;justify-content:space-between;align-items:center;padding:11px;background:var(--surf2);border-radius:var(--r)">
-          <div><div style="font-weight:600;font-size:13px">Modo escuro</div><div style="font-size:11px;color:var(--t4)">Altera o tema da interface</div></div>
-          <label class="switch">
-            <input type="checkbox" id="dark-switch" onchange="toggleDark()" ${localStorage.getItem('bz_theme')==='dark'?'checked':''}>
-            <span class="switch__track"></span><span class="switch__thumb"></span>
-          </label>
+      <section class="st-acct" id="st-acct" aria-label="A sua conta" data-v="hub">
+        <span class="st-acct-av" id="st-acct-av"></span>
+        <span class="st-acct-t"><b id="st-acct-name">A sua conta</b><span id="st-acct-sub"></span></span>
+        <span class="st-acct-role" id="st-acct-role">Membro</span>
+      </section>
+
+      <label class="st-search" data-v="hub"><span data-ico="search"></span><input id="st-q" type="search" placeholder="Pesquisar nas definições" autocomplete="off" aria-label="Pesquisar nas definições" oninput="stFilter(this.value)"></label>
+
+      <div data-v="hub" id="st-hub">
+        <h2 class="bz-sect-h">Conta e privacidade</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'perfil'})"><span class="st-ic" data-ico="user"></span><span class="st-main"><b>Perfil e contactos</b><small>Nome, fotografia e biografia</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'acesso'})"><span class="st-ic" data-ico="lock"></span><span class="st-main"><b>Palavra-passe e sessões</b><small>Segurança e sessões iniciadas</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'privacidade'})"><span class="st-ic" data-ico="eye"></span><span class="st-main"><b>Privacidade</b><small>Quem vê as suas publicações</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
-      </div>
-
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Notificações</h4>
-        <div id="notif-toggles" style="display:flex;flex-direction:column;gap:7px"></div>
-      </div>
-
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:4px">Notificações push</h4>
-        <p style="font-size:11.5px;color:var(--t3);margin-bottom:12px">Recebe avisos mesmo com a app fechada — novas encomendas, mensagens e alertas importantes.</p>
-        <div id="push-status"></div>
-      </div>
-
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Idioma & Região</h4>
-        <div style="display:flex;flex-direction:column;gap:7px">
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:11px;background:var(--surf2);border-radius:var(--r)">
-            <div><div style="font-weight:600;font-size:13px">Idioma</div><div style="font-size:11px;color:var(--t4)">Português (Moçambique)</div></div>
-            <span class="badge b-gray">Predefinido</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:11px;background:var(--surf2);border-radius:var(--r)">
-            <div><div style="font-weight:600;font-size:13px">Moeda</div><div style="font-size:11px;color:var(--t4)">Metical (MT)</div></div>
-            <span class="badge b-gray">Predefinido</span>
-          </div>
+        <h2 class="bz-sect-h">Preferências</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'aparencia'})"><span class="st-ic" data-ico="sparkle"></span><span class="st-main"><b>Aparência</b><small>Tema, cor, idioma e moeda</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'sons'})"><span class="st-ic" data-ico="volumeOn"></span><span class="st-main"><b>Sons e desempenho</b><small>Sons, poupança de dados e animações</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'avisos'})"><span class="st-ic" data-ico="bell"></span><span class="st-main"><b>Notificações</b><small>Encomendas, mensagens e novidades</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'mensagens'})"><span class="st-ic" data-ico="chat"></span><span class="st-main"><b>Mensagens</b><small>Chat e contas bloqueadas</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'comunidades'})"><span class="st-ic" data-ico="users"></span><span class="st-main"><b>Comunidades</b><small>Os seus grupos e novas comunidades</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
-      </div>
-
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Segurança</h4>
-        <div style="display:flex;flex-direction:column;gap:7px">
-          <button class="btn btn-ghost btn-sm btn-block" onclick="go('forgot-password.html')"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg> Alterar palavra-passe via email</button>
-          <button class="btn btn-ghost btn-sm btn-block" onclick="doLogout()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M9 21h12"/><path d="M9 21H3"/><circle cx="14" cy="12" r="1"/></svg> Encerrar esta sessão</button>
-          <button class="btn btn-ghost btn-sm btn-block" onclick="doLogoutAll()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M9 21h12"/><path d="M9 21H3"/><circle cx="14" cy="12" r="1"/></svg> Encerrar todas as sessões (todos os dispositivos)</button>
+        <h2 class="bz-sect-h">Compras</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'compras'})"><span class="st-ic" data-ico="box"></span><span class="st-main"><b>Pedidos e moradas</b><small>Encomendas e moradas de entrega</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
-      </div>
-
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Contas bloqueadas</h4>
-        <div id="blocked-list" style="display:flex;flex-direction:column;gap:8px">
-          <div style="text-align:center;padding:12px"><span class="spinner spinner-dark"></span></div>
+        <h2 class="bz-sect-h">Dados da aplicação</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'dados'})"><span class="st-ic" data-ico="folder"></span><span class="st-main"><b>Dados e armazenamento</b><small>Exportar dados e limpar cache</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
+        <h2 class="bz-sect-h">Suporte</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'ajuda'})"><span class="st-ic" data-ico="support"></span><span class="st-main"><b>Ajuda e informação legal</b><small>Suporte, termos e política de privacidade</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+        <p class="st-empty" id="st-empty" hidden>Nenhuma definição encontrada.</p>
+      </div>
       </div>
 
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:14px">Ajuda & Legal</h4>
-        <div style="display:flex;flex-direction:column;gap:7px">
-          <button class="btn btn-ghost btn-sm btn-block" onclick="go('support.html')"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/><circle cx="12" cy="12" r="4"/></svg> Centro de suporte</button>
-          <button class="btn btn-ghost btn-sm btn-block" onclick="go('support.html')"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Termos, privacidade & cookies</button>
+      <section class="st-sec st-sec--solo" id="st-perfil" data-v="perfil">
+        <h2 class="bz-sect-h">Perfil e contactos</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('pessoa.html',{edit:'1'})"><span class="st-ic" data-ico="user"></span><span class="st-main"><b>Editar perfil</b><small>Alterar o nome, a fotografia e a biografia</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('pessoa.html',{edit:'info'})"><span class="st-ic" data-ico="envelope"></span><span class="st-main"><b>Informações da conta</b><small>Email, telefone e outros dados de contacto</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('pessoa.html',{edit:'addr'})"><span class="st-ic" data-ico="pin"></span><span class="st-main"><b>Endereço de levantamento</b><small>Local onde recebe os levantamentos da sua loja</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="setMaisGoto('addr')"><span class="st-ic" data-ico="pin"></span><span class="st-main"><b>Moradas de entrega</b><small>Onde recebe as suas encomendas</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
-      </div>
+      </section>
 
-      <div class="card reveal" style="margin-bottom:14px">
-        <h4 style="margin-bottom:8px">Sobre a Bazares</h4>
-        <p style="font-size:12.5px;color:var(--t3);margin-bottom:10px">O marketplace feito por moçambicanos, para moçambicanos. <svg class="ico-inline ico-flag" viewBox="0 0 30 20"><polygon points="0,0 18,10 0,20" fill="#D21034"/><polygon points="0,0 30,0 30,6.66 0,13.3" fill="#00A651"/><polygon points="0,13.3 30,6.66 30,13.33 0,20" fill="#000"/><polygon points="0,6.66 30,0 30,6.66 0,13.3" fill="#FCD116" fill-opacity="0"/><rect y="0" width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3.2" fill="#FCD116"/><circle cx="6" cy="10" r="2.6" fill="#D21034"/></svg></p>
-        <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--t4)">
-          <span>Versão da app</span><span>v4.0</span>
+      <section class="st-sec st-sec--solo" id="st-acesso" data-v="acesso">
+        <h2 class="bz-sect-h">Palavra-passe e sessões</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="openChangePassword()"><span class="st-ic" data-ico="lock"></span><span class="st-main"><b>Alterar palavra-passe</b><small>Introduza a palavra-passe atual e defina uma nova</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="setMaisGoto('sess')"><span class="st-ic" data-ico="user"></span><span class="st-main"><b>Sessões iniciadas</b><small>Consulte os dispositivos em que a conta está aberta</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="doLogoutAll()"><span class="st-ic st-ic--danger" data-ico="logout"></span><span class="st-main"><b>Terminar sessão em todos os dispositivos</b><small>Fecha a conta em todos os telemóveis e navegadores</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
         </div>
-      </div>
+      </section>
 
-      <div class="card reveal" style="border-color:var(--red)">
-        <h4 style="color:var(--red);margin-bottom:8px">Eliminar conta</h4>
-        <p style="font-size:13px;margin-bottom:12px">Esta acção é permanente. Todos os seus dados — produtos, pedidos, mensagens e avaliações — serão eliminados e não poderão ser recuperados.</p>
-        <button class="btn btn-ghost btn-sm" style="color:var(--red);border-color:var(--red)" onclick="confirmDeleteAccount()">Eliminar a minha conta</button>
-      </div>
+      <section class="st-sec" id="st-app" data-v="aparencia">
+        <h2 class="bz-sect-h">Tema e cor</h2>
+        <div class="st-card">
+          <label class="st-row"><span class="st-ic" data-ico="moon"></span><span class="st-main"><b>Modo escuro</b><small>Reduz o brilho do ecrã; ideal para utilizar à noite</small></span><span class="switch"><input type="checkbox" id="dark-switch" onchange="toggleDark()"><span class="switch__track"></span><span class="switch__thumb"></span></span></label>
+          <div class="st-row" style="align-items:flex-start"><span class="st-ic st-ic--vio" data-ico="sparkle"></span><span class="st-main"><b>Cor de destaque</b><small>Aplicada a botões, preços e ligações</small><div class="st-acc accent-pick" id="st-acc" role="group" aria-label="Cor de destaque"></div></span></div>
+        </div>
+      </section>
+
+      <section class="st-sec" id="st-regiao" data-v="aparencia">
+        <h2 class="bz-sect-h">Idioma e região</h2>
+        <div class="st-card">
+          <div class="st-row"><span class="st-ic st-ic--cyan" data-ico="flag"></span><span class="st-main"><b>Idioma</b><small>Português (Moçambique)</small></span><span class="st-pill">Predefinido</span></div>
+          <div class="st-row"><span class="st-ic st-ic--cyan" data-ico="tag"></span><span class="st-main"><b>Moeda</b><small>Metical (MT)</small></span><span class="st-pill">Predefinido</span></div>
+        </div>
+      </section>
+
+      <section class="st-sec" id="st-sons" data-v="sons">
+        <h2 class="bz-sect-h">Sons e desempenho</h2>
+        <div class="st-card">
+          <label class="st-row"><span class="st-ic" data-ico="volumeOn"></span><span class="st-main"><b>Sons da aplicação</b><small>Sinais sonoros em toques, gostos, carrinho e mensagens</small></span><span class="switch"><input type="checkbox" id="sfx-switch" onchange="BzSfx.set(this.checked)"><span class="switch__track"></span><span class="switch__thumb"></span></span></label>
+          <div class="st-row"><span class="st-ic st-ic--amb" data-ico="sliders"></span><span class="st-main"><b>Volume dos sons</b><small>Escolha o nível; toque para ouvir uma amostra</small></span>
+            <div class="st-seg" id="sfx-vol" role="group" aria-label="Volume dos sons"><button type="button" data-v="low" onclick="setSfxVol('low')">Baixo</button><button type="button" data-v="mid" onclick="setSfxVol('mid')">Médio</button><button type="button" data-v="high" onclick="setSfxVol('high')">Alto</button></div></div>
+          <label class="st-row"><span class="st-ic" data-ico="image"></span><span class="st-main"><b>Poupança de dados</b><small>Carrega fotografias mais leves; útil com ligação lenta ou pouco saldo</small></span><span class="switch"><input type="checkbox" id="datasaver-switch" onchange="setDataSaver(this.checked)"><span class="switch__track"></span><span class="switch__thumb"></span></span></label>
+          <label class="st-row"><span class="st-ic" data-ico="pause"></span><span class="st-main"><b>Reduzir animações</b><small>Transições mais simples e melhor desempenho</small></span><span class="switch"><input type="checkbox" id="motion-switch" onchange="setReducedMotion(this.checked)"><span class="switch__track"></span><span class="switch__thumb"></span></span></label>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-avisos" data-v="avisos">
+        <h2 class="bz-sect-h">Notificações</h2>
+        <div class="st-card">
+          <div id="push-status"></div>
+          <div id="notif-toggles"></div>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-mensagens" data-v="mensagens">
+        <h2 class="bz-sect-h">Mensagens</h2>
+        <div class="st-card">
+          <div id="notif-toggles-msg"></div>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'avisos'})"><span class="st-ic" data-ico="bell"></span><span class="st-main"><b>Alertas neste dispositivo</b><small>Receba alertas mesmo com a aplicação fechada</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'sons'})"><span class="st-ic" data-ico="volumeOn"></span><span class="st-main"><b>Sons da aplicação</b><small>Volume e sons de mensagens</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('settings.html',{s:'privacidade'})"><span class="st-ic" data-ico="user"></span><span class="st-main"><b>Contas bloqueadas</b><small>Utilizadores que não lhe podem enviar mensagens</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('chat.html')"><span class="st-ic" data-ico="chat"></span><span class="st-main"><b>Abrir conversas</b><small>Aceder às suas mensagens</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-comunidades" data-v="comunidades">
+        <h2 class="bz-sect-h">Comunidades</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('comunidades.html')"><span class="st-ic" data-ico="users"></span><span class="st-main"><b>As minhas comunidades</b><small>Consultar as comunidades de que faz parte</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('nova-comunidade.html')"><span class="st-ic" data-ico="plus"></span><span class="st-main"><b>Criar uma comunidade</b><small>Crie um novo grupo e convide membros</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <div class="st-note">As regras, os pedidos de entrada e a moderação de cada comunidade são geridos por quem a administra, dentro da própria comunidade.</div>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-priv" data-v="privacidade">
+        <h2 class="bz-sect-h">Privacidade</h2>
+        <div class="st-card">
+          <div id="privacy-visibility"></div>
+          <div class="st-sub">Contas bloqueadas</div>
+          <div id="blocked-list"><div class="st-note"><span class="spinner spinner-dark"></span></div></div>
+          <div class="st-sub">Lojas silenciadas</div>
+          <div id="muted-list"></div>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-compras" data-v="compras">
+        <h2 class="bz-sect-h">Pedidos e moradas</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('my-orders.html')"><span class="st-ic" data-ico="box"></span><span class="st-main"><b>Os meus pedidos</b><small>Acompanhe o estado das suas compras</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="setMaisGoto('addr')"><span class="st-ic" data-ico="pin"></span><span class="st-main"><b>Moradas de entrega</b><small>Adicione ou edite onde recebe as encomendas</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="setMaisGoto('recent')"><span class="st-ic" data-ico="clock"></span><span class="st-main"><b>Vistos recentemente</b><small>Produtos que consultou há pouco</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-dados" data-v="dados">
+        <h2 class="bz-sect-h">Dados e armazenamento</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="setMaisGoto('export')"><span class="st-ic" data-ico="clipboard"></span><span class="st-main"><b>Exportar os meus dados</b><small>Peça uma cópia das informações da sua conta</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="clearAppCache()"><span class="st-ic" data-ico="refresh"></span><span class="st-main"><b>Limpar a cache da aplicação</b><small>Liberta espaço no dispositivo sem apagar a conta</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="resetAppSettings()"><span class="st-ic" data-ico="rotateLeft"></span><span class="st-main"><b>Repor as definições da aplicação</b><small>Tema, cor, sons e alertas voltam ao estado original; a conta não é alterada</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+        </div>
+      </section>
+
+      <section class="st-sec st-sec--solo" id="st-ajuda" data-v="ajuda">
+        <h2 class="bz-sect-h">Ajuda e legal</h2>
+        <div class="st-card">
+          <button type="button" class="st-row" onclick="go('support.html')"><span class="st-ic" data-ico="support"></span><span class="st-main"><b>Centro de suporte</b><small>Perguntas frequentes e contacto com a equipa</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('terms.html')"><span class="st-ic" data-ico="clipboard"></span><span class="st-main"><b>Termos de utilização</b><small>Condições de utilização do Sokofy</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('privacy.html')"><span class="st-ic" data-ico="lock"></span><span class="st-main"><b>Política de privacidade</b><small>Como tratamos e protegemos os seus dados</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+          <button type="button" class="st-row" onclick="go('seller-guidelines.html')"><span class="st-ic" data-ico="store"></span><span class="st-main"><b>Regras para vendedores</b><small>Normas e boas práticas da plataforma</small></span><span class="st-chev" data-ico="chevronRight"></span></button>
+        </div>
+      </section>
+
+      <section class="st-about" aria-label="Sobre o Sokofy" data-v="ajuda">
+        <div class="bz-brandmark"><span class="bz-wm "><img class="bz-wm-d" src="/icons/brand/sokofy-wordmark-dark.png" alt="Sokofy" width="104" height="42" decoding="async"><img class="bz-wm-l" src="/icons/brand/sokofy-wordmark.png" alt="" aria-hidden="true" width="104" height="42" decoding="async"></span></div>
+        <p>O marketplace feito por moçambicanos, para moçambicanos.</p>
+        <span class="bz-seal"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.66" fill="#00A651"/><rect y="6.66" width="30" height="6.66" fill="#000"/><rect y="13.33" width="30" height="6.67" fill="#FCD116"/><polygon points="0,0 16,10 0,20" fill="#D21034"/><circle cx="6" cy="10" r="3" fill="#FCD116"/></svg>Feito em Moçambique</span>
+        <small>Versão v4.0</small>
+      </section>
+
+      <button type="button" class="st-out" data-v="hub" onclick="doLogout()"><span data-ico="logout"></span>Terminar sessão</button>
+
+      <section class="st-danger" aria-label="Zona de perigo" data-v="dados">
+        <h3>Eliminar conta</h3>
+        <p>Esta ação é permanente. Todos os seus dados — produtos, pedidos, mensagens e avaliações — serão eliminados e não poderão ser recuperados.</p>
+        <button type="button" onclick="confirmDeleteAccount()">Eliminar a minha conta</button>
+      </section>
     </div>
   </div>
 </main>
 <div id="modal-root"></div>
 <div id="toast-root"></div>
 
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script>
-<script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script>
+<script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
-<script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
+<script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
-initPage({ active: 'settings.html', requireAuth: true, onReady: ()=>{
-  renderNotifToggles();
-  renderPushStatus();
-  renderBlockedList();
-}});
+// Estado real dos interruptores (vem do localStorage; sons ligados por defeito).
+// Corre ao abrir, ao voltar a esta página (cache SPA) e quando a app volta ao primeiro plano.
+function paintSfxVol(){
+  const cur=(window.BzSfx&&BzSfx.volume)?BzSfx.volume():'mid';
+  document.querySelectorAll('#sfx-vol button').forEach(b=>{ const on=b.dataset.v===cur; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false'); });
+}
+function setSfxVol(l){ if(window.BzSfx) BzSfx.setVolume(l); paintSfxVol(); }
+function syncPrefSwitches(){
+  const set=(id,v)=>{ const el=document.getElementById(id); if(el) el.checked=!!v; };
+  set('sfx-switch', _hmGet('bz_sfx')!=='0');
+  paintSfxVol();
+  set('datasaver-switch', _hmGet('bz_datasaver')==='1');
+  set('motion-switch', _hmGet('bz_motion')==='reduced');
+  set('dark-switch', _hmGet('bz_theme')==='dark' || (_hmGet('bz_theme')===null && document.documentElement.getAttribute('data-theme')==='dark'));
+}
+['bazares:sparestore','pageshow','visibilitychange','focus'].forEach(ev=>(ev==='pageshow'||ev==='focus'?window:document).addEventListener(ev,()=>{ if(document.getElementById('sfx-switch')) syncPrefSwitches(); }));
+function stFilter(q){
+  const n=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const term=n(q).trim(); const hub=document.getElementById('st-hub'); if(!hub) return;
+  let any=false;
+  hub.querySelectorAll('.st-card').forEach(card=>{
+    let vis=0;
+    card.querySelectorAll('.st-row').forEach(r=>{ const ok=!term||n(r.textContent).includes(term); r.hidden=!ok; if(ok) vis++; });
+    card.hidden=!vis; const h=card.previousElementSibling; if(h&&h.classList.contains('bz-sect-h')) h.hidden=!vis;
+    if(vis) any=true;
+  });
+  const e=document.getElementById('st-empty'); if(e) e.hidden=any||!term;
+}
+function setMaisGoto(id){ try{ sessionStorage.setItem('bz_mais_goto', id); }catch(e){} go('mais.html'); }
+function setReducedMotion(on){
+  try{ on ? localStorage.setItem('bz_motion','reduced') : localStorage.removeItem('bz_motion'); }catch(e){}
+  document.documentElement.toggleAttribute('data-motion-reduced', !!on);
+  toast(on ? 'Animações reduzidas.' : 'Animações normais.', 'success');
+}
+async function clearAppCache(){
+  let ok = true;
+  try{ if (window.caches) { const ks = await caches.keys(); await Promise.all(ks.map(k => caches.delete(k))); } }catch(e){ ok = false; }
+  try{ sessionStorage.clear(); }catch(e){ ok = false; }
+  toast(ok ? 'Cache limpa. A aplicação vai recarregar ao navegar.' : 'Não foi possível limpar tudo. Tente de novo.', ok ? 'success' : 'warn');
+}
+// localStorage pode falhar (modo privado / quota): nunca deixa a página partir
+function _hmGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function _hmSet(k,v){ try{ v===null ? localStorage.removeItem(k) : localStorage.setItem(k,v); return true; }catch(e){ return false; } }
+function setDataSaver(on){
+  const ok = _hmSet('bz_datasaver', on ? '1' : null);
+  if (!ok) { const el = document.getElementById('datasaver-switch'); if (el) el.checked = !on; toast('Não foi possível guardar esta opção neste dispositivo.', 'warn'); return; }
+  toast(on ? 'Poupar dados ligado: fotos mais leves.' : 'Poupar dados desligado.', 'success');
+}
+async function resetAppSettings(){
+  if (!await confirmDialog('Repõe o tema, a cor, os sons, a poupança de dados, as animações e as preferências de alertas. A sua conta e os seus dados não são alterados.', { title: 'Repor definições', confirmLabel: 'Repor', danger: true })) return;
+  ['bz_theme','bz_accent','bz_sfx','bz_sfx_vol','bz_datasaver','bz_motion','notif_orders','notif_chat','notif_promo','bz_post_visibility','bz_post_visibility_pending','bz_hm_groups','bz_pf_groups','bz_sb_groups'].forEach(k=>_hmSet(k,null));
+  toast('Definições repostas.', 'success');
+  Bazares.pageTimeout.set(()=>location.reload(), 700);
+}
 
+// ─── Definições em páginas (Ronda 157): hub + uma página por tema (?s=…) ───
+// Títulos curtos para caberem na barra superior (os títulos completos estão em cada página)
+const ST_VIEWS = { perfil:'Perfil', acesso:'Palavra-passe', privacidade:'Privacidade', aparencia:'Aparência', sons:'Sons', avisos:'Notificações', mensagens:'Mensagens', comunidades:'Comunidades', compras:'Pedidos e moradas', dados:'Dados', ajuda:'Ajuda e legal' };
+// Ligações antigas (?s=conta / ?s=seguranca) continuam a abrir a página certa
+const ST_ALIAS = { conta:'perfil', seguranca:'dados' };
+function stView(){
+  let v = ''; try{ v = String(getParam('s') || ''); }catch(e){}
+  if (ST_ALIAS[v]) v = ST_ALIAS[v];
+  if (!ST_VIEWS[v]) v = 'hub';
+  document.querySelectorAll('#st-root > [data-v]').forEach(el=>{ el.hidden = !el.dataset.v.split(' ').includes(v); });
+  const title = ST_VIEWS[v] || 'Definições';
+  const paintTitle = ()=>{ const t = document.getElementById('tb-title'); if (t) t.textContent = title; };
+  paintTitle(); Bazares.pageTimeout.set(paintTitle, 80);
+  try{ document.title = title + ' — Sokofy'; }catch(e){}
+}
+
+initPage({ active: 'settings.html', requireAuth: true, onReady: (user)=>{
+  try{ // rodapé de marca (só no menu principal das Definições)
+    const root=document.getElementById('st-root');
+    if(root && !document.getElementById('st-foot')){
+      const f=document.createElement('div'); f.id='st-foot'; f.className='st-foot'; f.dataset.v='hub';
+      f.innerHTML=brandMark(34)+'<b>'+'<span class="bz-wm "><img class="bz-wm-d" src="/icons/brand/sokofy-wordmark-dark.png" alt="Sokofy" width="92" height="37" decoding="async"><img class="bz-wm-l" src="/icons/brand/sokofy-wordmark.png" alt="" aria-hidden="true" width="92" height="37" decoding="async"></span>'+'</b><small>Marketplace moçambicano</small>'; root.appendChild(f);
+    }
+  }catch(e){}
+  try{ stView(); }catch(e){ console.warn('[settings] view', e); }
+  syncPrefSwitches();
+  // Cada bloco é independente: se um falhar, os outros continuam a funcionar.
+  [renderNotifToggles, renderPushStatus, renderBlockedList, renderMutedList, renderPrivacyVisibility, syncPrivacyVisibility, loadServerNotifPrefs].forEach(fn=>{
+    try{ const r = fn(); if (r && r.catch) r.catch(()=>{}); }catch(e){ console.warn('[settings]', fn.name, e); }
+  });
+  try{ stHydrate(); stAccount(user); stNav(); }catch(e){ console.warn('[settings] st', e); }
+  hmA11y();
+  hmDataSaverNote();
+}});
+window.addEventListener('online', ()=>{ syncPrivacyVisibility(); });
+// Alterações feitas noutro separador refletem-se aqui
+window.addEventListener('storage', (e)=>{
+  if (!e.key) return;
+  if (e.key.startsWith('notif_')) renderNotifToggles();
+  if (e.key==='bz_post_visibility') renderPrivacyVisibility();
+  if (e.key==='bz_datasaver'){ const el=document.getElementById('datasaver-switch'); if(el) el.checked = e.newValue==='1'; }
+  if (e.key==='bz_theme'){ const el=document.getElementById('dark-switch'); if(el) el.checked = e.newValue==='dark'; }
+});
+// Acessibilidade: interruptores com papel/estado e grupo de opções com papel
+function hmA11y(){
+  const page = document.querySelector('.st'); if(!page) return;
+  const sync = (i)=>i.setAttribute('aria-checked', i.checked ? 'true' : 'false');
+  const apply = ()=>{ page.querySelectorAll('.switch input[type=checkbox]').forEach(i=>{ i.setAttribute('role','switch'); sync(i); }); const pv=document.getElementById('privacy-visibility'); if(pv) pv.setAttribute('role','radiogroup'); };
+  apply();
+  page.addEventListener('change', (e)=>{ if (e.target.matches && e.target.matches('.switch input')) sync(e.target); });
+  new MutationObserver(apply).observe(page,{childList:true,subtree:true});
+}
+// Se o sistema já pede poupança de dados, avisa (o interruptor continua a valer por cima)
+function hmDataSaverNote(){
+  try{
+    if (navigator.connection && navigator.connection.saveData){
+      const m = document.querySelector('#datasaver-switch')?.closest('.st-row')?.querySelector('small');
+      if (m) m.textContent = 'Ativada pelo sistema. As fotografias são carregadas com qualidade reduzida.';
+    }
+  }catch(e){}
+}
+
+
+// ─── Definições (Ronda 134): organização nova ─────────────────────────
+// Ícones, cor de destaque, cartão da conta e navegação por secções.
+const ST_ACCENTS = [['green','#00E043','Verde Capulana'],['ocean','#00A3F5','Azul oceano'],['violet','#8A44FF','Violeta'],['ruby','#F5224F','Rubi'],['amber','#FFCE00','Amarelo sol']];
+function stHydrate(){
+  document.querySelectorAll('#st-root [data-ico]').forEach(el=>{ if(el.dataset.done) return; el.dataset.done='1'; el.innerHTML = icon(el.dataset.ico, el.classList.contains('st-chev')?16:18, el.classList.contains('st-chev')?2:1.9); });
+  const acc = document.getElementById('st-acc');
+  if (acc && !acc.children.length){
+    const cur = _hmGet('bz_accent') || 'ocean';
+    acc.innerHTML = ST_ACCENTS.map(([id,hex,name])=>`<button type="button" class="accent-sw" data-accent="${id}" style="--sw:${hex}" aria-label="${name}" aria-pressed="${cur===id}" onclick="setAccent('${id}')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>`).join('');
+  }
+}
+function stAccount(user){
+  const u = user || (window.Session && Session.user) || {};
+  const av = document.getElementById('st-acct-av'); if (av) av.innerHTML = avatar(u.name || '?', 54, u.avatarUrl || u.avatar || u.photo || null);
+  const nm = document.getElementById('st-acct-name'); if (nm) nm.textContent = u.name || 'A sua conta';
+  const sb = document.getElementById('st-acct-sub'); if (sb) sb.textContent = u.username ? '@' + u.username : (u.email || '');
+  const rl = document.getElementById('st-acct-role'); if (rl) rl.textContent = u.role === 'ADMIN' ? 'Admin' : (u.isPremium || document.documentElement.getAttribute('data-premium') === 'true' ? 'Premium' : 'Membro');
+}
+let _stIO = null;
+function stNav(){
+  const nav = document.getElementById('st-nav'); if (!nav) return;
+  nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    const t = document.getElementById(b.dataset.to); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+  const ids = [...nav.querySelectorAll('button')].map(b=>b.dataset.to);
+  const paint = (id)=>nav.querySelectorAll('button').forEach(b=>{ const on=b.dataset.to===id; b.classList.toggle('on',on); if(on) b.scrollIntoView({ inline:'center', block:'nearest' }); });
+  if (!('IntersectionObserver' in window)) return;
+  if (_stIO) _stIO.disconnect();
+  _stIO = new IntersectionObserver((es)=>{ const v = es.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0]; if (v) paint(v.target.id); }, { rootMargin: '-120px 0px -65% 0px' });
+  ids.forEach(id=>{ const el = document.getElementById(id); if (el) _stIO.observe(el); });
+  document.addEventListener('bz:spa-leave', ()=>{ if(_stIO){ _stIO.disconnect(); _stIO=null; } }, { once:true });
+}
+// ─── Privacidade: quem pode ver as publicações (Ronda 72) ──────────
+// NOTA para o backend: ainda não existe nenhum campo no utilizador
+// nem filtro no feed para isto — `postVisibility` (PUBLIC/FOLLOWERS/
+// ONLY_ME) precisa de ser guardado em User e o feed/perfil/pesquisa
+// precisam de respeitar essa escolha ao decidir quem vê cada post,
+// história e reel de alguém. Por agora isto guarda a preferência
+// localmente e tenta gravá-la no servidor (silenciosamente, sem
+// travar a pessoa) assim que o endpoint existir.
+const PRIVACY_VISIBILITY_OPTS = [
+  ['PUBLIC', 'Público', 'Qualquer pessoa no Sokofy pode ver.'],
+  ['FOLLOWERS', 'Só seguidores', 'Só os seus seguidores vêem as suas publicações.'],
+  ['ONLY_ME', 'Só eu', 'As suas publicações ficam privadas, visíveis só para si.'],
+];
+function getPrivacyVisibility(){
+  const v = _hmGet('bz_post_visibility');
+  return ['PUBLIC','FOLLOWERS','ONLY_ME'].includes(v) ? v : 'PUBLIC';
+}
+function renderPrivacyVisibility(){
+  // Ronda 117 — o servidor ainda NÃO guarda nem aplica esta escolha (PUT /users/me ignora `postVisibility`
+  // e o feed não filtra por ela). Mostrar rádios e "preferência guardada" dava a falsa sensação de que as
+  // publicações estavam privadas quando continuavam públicas. Até o backend a suportar, diz-se a verdade.
+  const el = document.getElementById('privacy-visibility');
+  if(!el) return;
+  el.innerHTML = `<div class="st-row"><span class="st-ic st-ic--cyan">${icon('eye',18,1.9)}</span><span class="st-main"><b>Publicações públicas</b><small>Neste momento as suas publicações, reels e histórias são visíveis para todos. Controlar quem as vê (só seguidores / só eu) ainda não está disponível.</small></span></div>`;
+}
+async function setPrivacyVisibility(val){ /* desactivado até o backend suportar — ver renderPrivacyVisibility */ }
+async function syncPrivacyVisibility(){ _hmSet('bz_post_visibility_pending', null); }
+
+function renderMutedList(){
+  const el = document.getElementById('muted-list'); if(!el) return;
+  const l = (typeof bzMutedList === 'function' ? bzMutedList() : []);
+  if(!l.length){ el.innerHTML = `<div class="st-note">Não silenciou nenhuma loja. Pode silenciar no menu ⋯ de uma publicação: deixa de a ver sem bloquear.</div>`; return; }
+  el.innerHTML = l.map(m => `
+    <div class="st-row" id="mut-row-${esc(m.id)}">
+      <div class="st-main"><b style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(m.name||'Loja')}</b><small>Não aparece no feed nem nas listas</small></div>
+      <button class="btn btn-ghost btn-sm" onclick="unmuteFromSettings('${esc(m.id)}')">Repor</button>
+    </div>`).join('');
+}
+function unmuteFromSettings(id){
+  bzUnmute(id); toast('Loja reposta.','ok'); renderMutedList();
+}
 async function renderBlockedList(){
   const el = document.getElementById('blocked-list');
   if(!el) return;
@@ -157,16 +418,16 @@ async function renderBlockedList(){
     const r = await api.get('/users/blocked');
     const blocked = r?.data?.blocked || [];
     if(!blocked.length){
-      el.innerHTML = `<p style="font-size:12.5px;color:var(--t4);margin:0">Não bloqueaste ninguém.</p>`;
+      el.innerHTML = `<div class="st-note">Não bloqueou ninguém.</div>`;
       return;
     }
     el.innerHTML = blocked.map(u => `
-      <div style="display:flex;align-items:center;gap:10px;padding:9px;background:var(--surf2);border-radius:var(--r)" id="blk-row-${u.id}">
-        ${storeAvatar(u.name, 34, u.avatarUrl)}
-        <div style="flex:1;min-width:0"><div style="font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(u.name)}</div>${u.bazar?`<div style="font-size:11px;color:var(--t4)">${esc(u.bazar.name)}</div>`:''}</div>
+      <div class="st-row" id="blk-row-${u.id}">
+        ${avatar(u.name, 34, u.avatarUrl)}
+        <div class="st-main"><b style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(u.name)}</b>${u.bazar?`<small>${esc(u.bazar.name)}</small>`:''}</div>
         <button class="btn btn-ghost btn-sm" onclick="unblockFromSettings('${u.id}')">Desbloquear</button>
       </div>`).join('');
-  }catch(e){ el.innerHTML = `<p style="font-size:12.5px;color:var(--t4);margin:0">Não foi possível carregar.</p>`; }
+  }catch(e){ el.innerHTML = `<div class="st-note">Não foi possível carregar a lista. <button type="button" class="btn btn-ghost btn-sm" style="margin-left:8px" onclick="renderBlockedList()">Tentar de novo</button></div>`; }
 }
 async function unblockFromSettings(userId){
   try{
@@ -174,102 +435,185 @@ async function unblockFromSettings(userId){
     document.getElementById(`blk-row-${userId}`)?.remove();
     toast('Utilizador desbloqueado.','ok');
     const el = document.getElementById('blocked-list');
-    if(el && !el.children.length) el.innerHTML = `<p style="font-size:12.5px;color:var(--t4);margin:0">Não bloqueaste ninguém.</p>`;
+    if(el && !el.children.length) el.innerHTML = `<div class="st-note">Não bloqueou ninguém.</div>`;
   }catch(e){ toast(apiErrorMessage(e),'err'); }
 }
 
-function renderPushStatus() {
+async function renderPushStatus() {
   const el = document.getElementById('push-status');
   if (!el) return;
 
-  if (typeof Notification === 'undefined') {
-    el.innerHTML = `<div style="padding:11px;background:var(--surf2);border-radius:var(--r);font-size:12.5px;color:var(--t4)">Este navegador não suporta notificações push.</div>`;
+  const info = await getPushStatusInfo();
+
+  if (!info.supported) {
+    el.innerHTML = `<div class="st-note">Este navegador não suporta notificações push.</div>`;
     return;
   }
 
-  if (Notification.permission === 'denied') {
-    el.innerHTML = `<div style="padding:11px;background:var(--surf2);border-radius:var(--r);font-size:12.5px;color:var(--t4)">Bloqueaste as notificações para este site. Activa-as nas definições do navegador para as receberes.</div>`;
+  if (info.denied) {
+    el.innerHTML = `<div class="st-note">As notificações estão bloqueadas neste dispositivo. Para as receber, ative-as nas definições do navegador ou da aplicação.</div>`;
     return;
   }
 
   const on = isPushEnabled();
-  el.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;padding:11px;background:var(--surf2);border-radius:var(--r)">
-    <div><div style="font-weight:600;font-size:13px">${on ? 'Activas neste dispositivo' : 'Desactivadas'}</div><div style="font-size:11px;color:var(--t4)">${on ? 'Vais receber notificações push aqui.' : 'Toca para activar'}</div></div>
-    <label class="switch"><input type="checkbox" id="push-toggle-btn" onchange="togglePush()" ${on?'checked':''}><span class="switch__track"></span><span class="switch__thumb"></span></label>
-  </div>`;
+  el.innerHTML = `<label class="st-row"><span class="st-ic">${icon('bell',18,1.9)}</span><span class="st-main"><b>Alertas neste dispositivo</b><small>${on ? 'Receba encomendas, mensagens e alertas mesmo com a aplicação fechada.' : 'Ative para receber alertas com a aplicação fechada.'}</small></span>
+    <span class="switch"><input type="checkbox" id="push-toggle-btn" onchange="togglePush()" ${on?'checked':''}><span class="switch__track"></span><span class="switch__thumb"></span></span>
+  </label>`;
 }
 
 async function togglePush() {
-  const sw = document.getElementById('push-toggle-btn');
+  const sw = document.getElementById('push-toggle-btn'); if (!sw || sw.disabled) return;
   sw.disabled = true;
-  if (isPushEnabled()) {
-    await disablePushNotifications();
-  } else {
-    await requestPushPermission();
-  }
-  renderPushStatus();
+  const hint = sw.closest('.st-row')?.querySelector('small');
+  if (hint && sw.checked) hint.textContent = 'A ativar os alertas… pode demorar alguns segundos.';
+  try {
+    if (isPushEnabled()) { await disablePushNotifications(); } else { await requestPushPermission(); }
+  } catch (e) { toast('Não foi possível alterar os alertas. Tente novamente.', 'warn'); }
+  finally { renderPushStatus(); }
 }
 
 const NOTIF_PREFS = [
   ['notif_orders','<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> Novas encomendas e alterações de estado', true],
   ['notif_chat','<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> Novas mensagens no chat', true],
-  ['notif_promo','<svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg> Novidades e promoções do Bazares', false],
+  ['notif_promo','<svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg> Novidades e promoções do Sokofy', false],
 ];
 
+// Ronda 119 — estas preferências eram só locais (localStorage): desligar "Novas encomendas" não parava
+// nada no servidor. Agora o servidor é a fonte de verdade (GET/PUT /notifications/preferences, que o
+// backend aplica em notificationPolicy); o localStorage fica só como cópia para quando está offline.
+const NOTIF_SRV = { notif_orders: 'orderNotifications', notif_chat: 'messageNotifications', notif_promo: 'marketingNotifications' };
+let _srvNotifPrefs = null;
+async function loadServerNotifPrefs(){
+  try{
+    const r = await api.get('/notifications/preferences');
+    _srvNotifPrefs = r?.data?.preferences || null;
+    if(_srvNotifPrefs) for(const [k,f] of Object.entries(NOTIF_SRV)) { try{ localStorage.setItem(k, _srvNotifPrefs[f] ? '1' : '0'); }catch(e){} }
+  }catch(e){ /* sem sessão/offline: usa a cópia local */ }
+  renderNotifToggles();
+}
+async function saveServerNotifPref(key, val){
+  const f = NOTIF_SRV[key]; if(!f) return true;
+  try{
+    const r = await api.put('/notifications/preferences', { [f]: val });
+    if(r?.data?.preferences) _srvNotifPrefs = r.data.preferences;
+    return true;
+  }catch(e){ toast(apiErrorMessage(e), 'err'); return false; }
+}
 function getNotifPref(key, def){
-  const v = localStorage.getItem(key);
+  const f = NOTIF_SRV[key];
+  if(_srvNotifPrefs && f && typeof _srvNotifPrefs[f] === 'boolean') return _srvNotifPrefs[f];
+  const v = _hmGet(key);
   return v===null ? def : v==='1';
 }
+const NOTIF_UI = { notif_orders:['box','Encomendas','Novas encomendas e alterações de estado','amb'], notif_chat:['chat','Mensagens','Novas mensagens de compradores e vendedores',''], notif_promo:['megaphone','Novidades e promoções','Dicas, ofertas e novidades do Sokofy','vio'] };
 function renderNotifToggles(){
+  const msg=document.getElementById('notif-toggles-msg');
+  if(msg){
+    const on=getNotifPref('notif_chat',(NOTIF_PREFS.find(p=>p[0]==='notif_chat')||[])[2] ?? true);
+    const [ico,txt,meta,tint]=NOTIF_UI.notif_chat;
+    msg.innerHTML=`<label class="st-row"><span class="st-ic${tint?' st-ic--'+tint:''}">${icon(ico,18,1.9)}</span><span class="st-main"><b>${txt}</b><small>${meta}</small></span>
+      <span class="switch"><input type="checkbox" id="ntg-m-notif_chat" onchange="toggleNotifPref('notif_chat')" ${on?'checked':''}><span class="switch__track"></span><span class="switch__thumb"></span></span>
+    </label>`;
+  }
   const el=document.getElementById('notif-toggles');
   if(!el) return;
   el.innerHTML = NOTIF_PREFS.map(([key,label,def])=>{
     const on = getNotifPref(key,def);
-    return `<div style="display:flex;justify-content:space-between;align-items:center;padding:11px;background:var(--surf2);border-radius:var(--r)">
-      <div style="font-weight:600;font-size:13px">${label}</div>
-      <label class="switch"><input type="checkbox" id="ntg-${key}" onchange="toggleNotifPref('${key}')" ${on?'checked':''}><span class="switch__track"></span><span class="switch__thumb"></span></label>
-    </div>`;
+    const [ico,txt,meta,tint] = NOTIF_UI[key] || ['bell', label.replace(/<[^>]*>/g,'').trim(), '', ''];
+    return `<label class="st-row"><span class="st-ic${tint?' st-ic--'+tint:''}">${icon(ico,18,1.9)}</span><span class="st-main"><b>${txt}</b><small>${meta}</small></span>
+      <span class="switch"><input type="checkbox" id="ntg-${key}" onchange="toggleNotifPref('${key}')" ${on?'checked':''}><span class="switch__track"></span><span class="switch__thumb"></span></span>
+    </label>`;
   }).join('');
 }
-function toggleNotifPref(key){
-  const cur = getNotifPref(key, true);
-  localStorage.setItem(key, cur ? '0' : '1');
+async function toggleNotifPref(key){
+  const def = (NOTIF_PREFS.find(p=>p[0]===key)||[])[2] ?? true;
+  const cur = getNotifPref(key, def), next = !cur;
+  if (!_hmSet(key, next ? '1' : '0')) toast('Não foi possível guardar esta opção neste dispositivo.', 'warn');
+  if(_srvNotifPrefs && NOTIF_SRV[key]) _srvNotifPrefs[NOTIF_SRV[key]] = next;
   renderNotifToggles();
+  if(!await saveServerNotifPref(key, next)){        // falhou: repõe o estado anterior
+    _hmSet(key, cur ? '1' : '0');
+    if(_srvNotifPrefs && NOTIF_SRV[key]) _srvNotifPrefs[NOTIF_SRV[key]] = cur;
+    renderNotifToggles();
+  }
 }
 
-async function doLogoutAll() {
-  if (!await confirmDialog('Isto termina a sessão em todos os dispositivos, incluindo este. Continuar?', { title:'Terminar todas as sessões', confirmLabel:'Terminar sessões', danger:true })) return;
+function openChangePassword() {
+  openModal(`
+    <div class="modal-hd"><h3>Alterar palavra-passe</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <label for="cp-old" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px">Palavra-passe atual</label>
+    <input class="input" id="cp-old" type="password" autocomplete="current-password" style="margin-bottom:12px">
+    <label for="cp-new" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px">Nova palavra-passe</label>
+    <input class="input" id="cp-new" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" style="margin-bottom:12px">
+    <label for="cp-new2" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px">Repita a nova palavra-passe</label>
+    <input class="input" id="cp-new2" type="password" autocomplete="new-password" style="margin-bottom:8px">
+    <button type="button" class="btn btn-ghost btn-xs" style="margin-bottom:14px" onclick="closeModal();go('forgot-password.html')">Esqueci-me da palavra-passe</button>
+    <div class="u-flex-g9">
+      <button class="btn btn-primary u-flex1" id="cp-btn" onclick="doChangePassword()">Guardar</button>
+      <button class="btn btn-ghost u-flex1" onclick="closeModal()">Cancelar</button>
+    </div>`);
+}
+async function doChangePassword() {
+  const o = document.getElementById('cp-old').value, n = document.getElementById('cp-new').value, n2 = document.getElementById('cp-new2').value;
+  const btn = document.getElementById('cp-btn');
+  if (!o) return toast('Introduza a palavra-passe atual.', 'err');
+  if (n.length < 8) return toast('A nova palavra-passe precisa de pelo menos 8 caracteres.', 'err');
+  if (n !== n2) return toast('As palavras-passe novas não coincidem.', 'err');
+  if (btn.dataset.busy) return;
+  btn.dataset.busy = '1'; setLoading(btn, true);
   try {
-    await api.post('/auth/logout-all');
-    setAccessToken(null);
-    Session._user = null;
-    toast('Todas as sessões foram terminadas.', 'info');
-    setTimeout(() => go('login.html'), 800);
-  } catch (e) { toast(apiErrorMessage(e), 'err'); }
+    await api.put('/users/me/password', { currentPassword: o, newPassword: n });
+    closeModal(); toast('Palavra-passe alterada.', 'ok');
+  } catch (e) {
+    delete btn.dataset.busy; setLoading(btn, false);
+    toast(apiErrorMessage(e), 'err');
+  }
+}
+
+function delAccCheck() {
+  const t = (document.getElementById('del-acc-confirm')?.value || '').trim().toUpperCase() === 'ELIMINAR';
+  const w = document.getElementById('del-acc-pw-wrap');
+  const pw = (document.getElementById('del-acc-pw')?.value || '').length > 0;
+  const b = document.getElementById('del-acc-btn');
+  if (b) b.disabled = !(t && (w?.hidden || pw));
 }
 
 function confirmDeleteAccount() {
+  // Contas criadas com Google/Facebook não têm senha: o campo só aparece quando há senha a pedir.
+  const needPw = (Session._user && Session._user.hasPassword === false) ? false : true;
   openModal(`
-    <div class="modal-hd"><h3 style="color:var(--red)">Eliminar conta</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
-    <p style="margin-bottom:10px"><strong>Tens a certeza do que vais fazer?</strong></p>
-    <p style="font-size:13px;color:var(--t3);margin-bottom:20px">Esta acção é irreversível. A tua conta, produtos, pedidos, mensagens e avaliações serão eliminados para sempre. Se mudares de ideias, terás de criar uma conta nova do zero.</p>
-    <div style="display:flex;gap:9px">
-      <button class="btn btn-danger" style="flex:1" id="del-acc-btn" onclick="doDeleteAccount()">Sim, eliminar tudo</button>
-      <button class="btn btn-ghost" style="flex:1" onclick="closeModal()">Voltar</button>
+    <div class="modal-hd"><h3 style="color:var(--red)">Eliminar conta</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <p class="u-mb-10"><strong>Tem a certeza do que vai fazer?</strong></p>
+    <p style="font-size:13px;color:var(--t3);margin-bottom:14px">Esta acção é irreversível. A sua conta, produtos, pedidos, mensagens e avaliações serão eliminados para sempre. Se mudar de ideias, terá de criar uma conta nova do zero.</p>
+    <label for="del-acc-confirm" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px">Para confirmar, escreva <b>ELIMINAR</b></label>
+    <input class="input" id="del-acc-confirm" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ELIMINAR" oninput="delAccCheck()" style="margin-bottom:14px">
+    <div id="del-acc-pw-wrap" ${needPw ? '' : 'hidden'}>
+      <label for="del-acc-pw" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px">Senha da conta</label>
+      <input class="input" id="del-acc-pw" type="password" autocomplete="current-password" placeholder="Introduza a sua senha" oninput="delAccCheck()" style="margin-bottom:16px">
+    </div>
+    <div class="u-flex-g9">
+      <button class="btn btn-danger u-flex1" id="del-acc-btn" onclick="doDeleteAccount()" disabled>Sim, eliminar tudo</button>
+      <button class="btn btn-ghost u-flex1" onclick="closeModal()">Voltar</button>
     </div>`);
 }
 
 async function doDeleteAccount() {
   const btn = document.getElementById('del-acc-btn');
-  setLoading(btn, true);
+  const typed = (document.getElementById('del-acc-confirm')?.value || '').trim().toUpperCase();
+  if (typed !== 'ELIMINAR' || !btn || btn.dataset.busy) return;
+  btn.dataset.busy = '1'; setLoading(btn, true);
   try {
-    await api.delete('/users/me');
+    const pw = document.getElementById('del-acc-pw')?.value || '';
+    await api.delete('/users/me', pw ? { password: pw } : undefined);
+    try { window.FormMemory?.clearAll(); } catch (e) {}
+    try { if (typeof disablePushNotifications === 'function') await disablePushNotifications(true); } catch (e) {}
     setAccessToken(null);
     Session._user = null;
     closeModal();
-    toast('Conta eliminada. Até breve! <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M6 13.5V11a2 2 0 0 0-4 0c0 4 2 9 8 9h1c4.5 0 7-2.5 7-7v-3"/></svg>', 'info');
-    setTimeout(() => go('index.html'), 900);
+    toast('Conta eliminada. Até breve.', 'info');
+    Bazares.pageTimeout.set(() => go('index.html'), 900);
   } catch (e) {
+    delete btn.dataset.busy;
     setLoading(btn, false);
     toast(apiErrorMessage(e), 'err');
   }

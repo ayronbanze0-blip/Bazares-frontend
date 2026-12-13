@@ -2,84 +2,111 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Os meus produtos — Bazares</title>
+<title>Os meus produtos — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Os meus produtos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Os meus produtos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/my-products.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Os meus produtos — Bazares">
-<meta property="og:description" content="Os meus produtos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Os meus produtos — Sokofy">
+<meta property="og:description" content="Os meus produtos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/my-products.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Os meus produtos — Bazares">
-<meta name="twitter:description" content="Os meus produtos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Os meus produtos — Sokofy">
+<meta name="twitter:description" content="Os meus produtos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+/* Os meus produtos — cabeçalho compacto, filtros em chips, cartões com acções discretas.
+   Um só tom (o acento da app); segue o modo escuro. Os cartões (.p-card) e a foto 5:4 não mudam. */
+.mp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 12px}
+.mp-head-txt{min-width:0}
+.mp-head h1{font:800 20px/1.2 var(--f-display);letter-spacing:-.02em;margin:0;color:var(--text);overflow-wrap:anywhere}
+.mp-head p{margin:2px 0 0;font-size:13px;color:var(--t3);overflow-wrap:anywhere}
+.mp-head-acts{display:flex;gap:8px;flex:none}
+.mp-head-acts .btn{min-height:38px;border-radius:12px;font-weight:700}
+.mp-ico{padding:0 11px}
+.mp-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.mp-search{position:relative;flex:1 1 160px;min-width:0}
+.mp-search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--t4);pointer-events:none}
+.mp-search input{width:100%;padding-left:38px;border-radius:12px;min-height:40px}
+.mp-tools select{border-radius:12px;min-height:40px}
+.mp-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px 14px;padding:2px}
+.mp-chips::-webkit-scrollbar{display:none}
+.mp-chip{flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:var(--pill);border:1px solid var(--brd);background:var(--surf);color:var(--t2);font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .15s ease;-webkit-tap-highlight-color:transparent}
+.mp-chip b{font-weight:800;font-variant-numeric:tabular-nums;color:var(--t3)}
+.mp-chip:active{transform:scale(.97)}
+.mp-chip.on{background:color-mix(in srgb,var(--b-500) 12%,var(--surf));border-color:color-mix(in srgb,var(--b-500) 35%,var(--brd));color:var(--b-700)}
+.mp-chip.on b{color:var(--b-700)}
+:root[data-theme="dark"] .mp-chip.on,:root[data-theme="dark"] .mp-chip.on b{color:var(--b-400)}
+.mp-chip:focus-visible{outline:2px solid var(--b-600);outline-offset:2px}
+.mp-note{font-size:12px;color:var(--t3);margin:-6px 0 12px}
+/* cartão: promoção a verde-suave (sem vermelho/roxo/terracota), acções numa só fila */
+#prod-grid .badge.b-red{background:color-mix(in srgb,var(--b-500) 14%,var(--surf));color:var(--b-700)}
+:root[data-theme="dark"] #prod-grid .badge.b-red{color:var(--b-400)}
+#prod-grid .p-card.p-card--featured{border-top:3px solid var(--b-500);background-image:none}
+.mp-acts{display:flex;gap:6px;margin-top:10px}
+.mp-acts .btn{flex:1 1 0;min-width:0;justify-content:center;gap:5px;min-height:32px;padding-inline:6px;border-radius:10px;font-weight:700}
+.mp-acts .mp-promo-btn{margin-top:0;width:auto}
+.mp-pin{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:6px;padding:6px 8px;background:none;border:0;border-radius:10px;color:var(--b-700);font:inherit;font-size:12px;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:root[data-theme="dark"] .mp-pin{color:var(--b-400)}
+.mp-pin:active{background:var(--surf2)}
+.mp-pin.is-on{color:var(--t3)}
+@media (prefers-reduced-motion:reduce){.mp-chip{transition:none}.mp-chip:active{transform:none}}
+</style>
 </head>
 <body data-require-auth="1" data-roles="SELLER">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
 <main id="main"><div id="view" class="pg-body"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1788700000"></script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/image-editor.js?v=1788710001"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/image-editor.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _products=[], _page=1;
 let _selMode=null;        // null | 'edit' | 'stock' | 'del'
 let _selectedIds=new Set();
 
 initPage({ active:'my-products.html', requireAuth:true, roles:['SELLER'], onReady: async()=>{
+  if(window.Bazares&&Bazares.Realtime){ // dentro do onReady: já há sessão/token para autenticar o socket
+    Bazares.Realtime.on('stock:updated',_rtReloadProducts);
+    Bazares.Realtime.on('product:updated',_rtReloadProducts);
+  }
   document.getElementById('view').innerHTML=`
-    <div class="pg-hero pg-hero--compact">
-      <div class="pg-hero-content">
-        <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> Catálogo</div>
-        <h1>Os meus Produtos</h1>
-        <p>Gerencie o seu catálogo de produtos</p>
+    <div class="mp-head">
+      <div class="mp-head-txt">
+        <h1>Os meus produtos</h1>
+        <p id="mp-sub">A carregar o catálogo…</p>
+      </div>
+      <div class="mp-head-acts">
+        <button class="btn btn-ghost btn-sm mp-ico" onclick="exportProductsCSV()" title="Exportar catálogo para CSV" aria-label="Exportar catálogo para CSV"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></button>
+        <button class="btn btn-primary btn-sm" onclick="go('novoproduto.html')">${icon('plus',15,2.4)} Adicionar produto</button>
       </div>
     </div>
-    <div style="display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap" class="reveal">
-      <div style="position:relative;flex:1;min-width:160px">
-        <span style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--t4)"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-        <input id="psrch" placeholder="Pesquisar produtos..." style="padding-left:40px;border-radius:var(--pill)">
-      </div>
-      <select id="pcat" style="width:180px;border-radius:var(--pill)"><option value="">Todas as categorias</option></select>
-      <button class="btn btn-primary btn-sm" onclick="go('novoproduto.html')">${icon('plus',15,2.4)} Adicionar produto</button>
-      <button class="btn btn-ghost btn-sm" onclick="exportProductsCSV()" title="Exportar catálogo para CSV"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Exportar CSV</button>
+    <div class="mp-tools reveal">
+      <div class="mp-search"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="psrch" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos"></div>
+      <select id="pcat" style="width:180px"><option value="">Todas as categorias</option></select>
     </div>
+    <div class="mp-chips" id="mp-chips" role="tablist" aria-label="Filtrar produtos"></div>
+    <div class="mp-note" id="mp-note" hidden>Os filtros aplicam-se aos produtos desta página.</div>
     <div id="prod-sel-banner"></div>
     <div id="prod-grid" class="p-grid"></div>
     <div id="prod-tip" style="margin:18px 0"></div>
@@ -90,6 +117,7 @@ initPage({ active:'my-products.html', requireAuth:true, roles:['SELLER'], onRead
   CATS.forEach(c=>sel.insertAdjacentHTML('beforeend',`<option value="${esc(c.l)}">${esc(c.l)}</option>`));
   document.getElementById('psrch').addEventListener('input', Bazares.Utils.debounce(() => loadMyProducts(1), 350));
   document.getElementById('pcat').addEventListener('change',()=>loadMyProducts(1));
+  Bazares.enhanceSelect(document.getElementById('pcat'), 'Categoria');
   renderFab();
   renderProductTip();
   await loadMyProducts(1);
@@ -97,6 +125,59 @@ initPage({ active:'my-products.html', requireAuth:true, roles:['SELLER'], onRead
   if (getParam('edit')) openEditModal(getParam('edit'));
 }});
 
+
+// ─── Filtros em chips (só aparência/arrumação: filtram os produtos já carregados nesta página) ───
+let _mpFilter='all', _mpMeta={};
+const MP_FILTERS=[['all','Todos'],['live','Disponíveis'],['out','Esgotados'],['promo','Em promoção'],['paused','Pausados']];
+function _mpMatch(p,f){
+  if(f==='paused') return p.active===false;
+  if(f==='out') return p.active!==false && Number(p.stock)<=0;
+  if(f==='live') return p.active!==false && Number(p.stock)>0;
+  if(f==='promo') return !!(p.onSale||p.promotion);
+  return true;
+}
+function _mpVisible(){ return _products.filter(p=>_mpMatch(p,_mpFilter)); }
+function _mpEmptyFilter(){
+  return `<div class="empty u-col-span"><h3>Nenhum produto neste filtro</h3><p>Experimente outro filtro ou veja todos.</p><button class="btn btn-ghost btn-sm u-mt-14" onclick="setMpFilter('all')">Ver todos</button></div>`;
+}
+function renderMpChips(){
+  const host=document.getElementById('mp-chips'); if(!host) return;
+  host.innerHTML=MP_FILTERS.map(([k,l])=>{
+    const n=_products.filter(p=>_mpMatch(p,k)).length;
+    const on=_mpFilter===k;
+    return `<button type="button" role="tab" aria-selected="${on}" class="mp-chip${on?' on':''}" onclick="setMpFilter('${k}')">${l} <b>${n}</b></button>`;
+  }).join('');
+  const note=document.getElementById('mp-note');
+  if(note) note.hidden=!((_mpMeta&&_mpMeta.pages||1)>1);
+}
+function setMpFilter(f){
+  _mpFilter=f;
+  const grid=document.getElementById('prod-grid'); if(!grid) return;
+  grid.innerHTML=_mpVisible().map(myProductCard).join('')||_mpEmptyFilter();
+  animateItems(grid);
+  renderMpChips();
+}
+function renderMpSub(meta){
+  const el=document.getElementById('mp-sub'); if(!el) return;
+  const tot=(meta&&meta.total!=null)?Number(meta.total):_products.length;
+  if(!tot){ el.textContent='Ainda sem produtos no catálogo'; return; }
+  const parts=[tot+(tot===1?' produto':' produtos')];
+  if(((meta&&meta.pages)||1)<=1){
+    const out=_products.filter(p=>_mpMatch(p,'out')).length;
+    const promo=_products.filter(p=>_mpMatch(p,'promo')).length;
+    if(out) parts.push(out+(out===1?' esgotado':' esgotados'));
+    if(promo) parts.push(promo+' em promoção');
+  }
+  el.textContent=parts.join(' · ');
+}
+
+// Tempo real: o backend avisa quando o stock/produto muda (ex.: venda concluída).
+// Recarrega a página actual em segundo plano; não interrompe a selecção em massa.
+let _rtProd=null;
+function _rtReloadProducts(){
+  clearTimeout(_rtProd);
+  _rtProd=setTimeout(()=>{ if(_selMode) return; loadMyProducts(_page); },600);
+}
 async function loadMyProducts(page=1){
   _page=page;
   const grid=document.getElementById('prod-grid');
@@ -107,25 +188,27 @@ async function loadMyProducts(page=1){
     const res=await api.get('/products/mine',{q:q||undefined,category:cat||undefined,page,limit:24});
     _products=res?.data?.products||[];
     const meta=res?.data?.meta||{};
-    grid.innerHTML=_products.length?_products.map(myProductCard).join(''):`<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Sem produtos ainda</h3><p>Adicione o seu primeiro produto</p><button class="btn btn-primary btn-sm" style="margin-top:14px" onclick="go('novoproduto.html')">+ Adicionar produto</button></div>`;
+    _mpMeta=meta;
+    grid.innerHTML=_products.length?(_mpVisible().map(myProductCard).join('')||_mpEmptyFilter()):`<div class="empty u-col-span"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><h3>Sem produtos ainda</h3><p>Adicione o seu primeiro produto</p><button class="btn btn-primary btn-sm u-mt-14" onclick="go('novoproduto.html')">+ Adicionar produto</button></div>`;
     animateItems(grid);
+    renderMpChips(); renderMpSub(meta);
     renderPagination('prod-pagination',meta,loadMyProducts);
     renderSelBanner();
-  } catch(e){ grid.innerHTML=`<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>${esc(apiErrorMessage(e))}</h3></div>`; }
+  } catch(e){ grid.innerHTML=`<div class="u-col-span">${errorStateHtml(apiErrorMessage(e), 'loadMyProducts()')}</div>`; }
 }
 
-// ─── Dica Bazares — banner dispensável com uma sugestão útil.
+// ─── Dica Sokofy — banner dispensável com uma sugestão útil.
 // Fica escondido depois de dispensado (guardado no localStorage),
 // para não repetir a mesma dica em todas as visitas.
 function renderProductTip(){
   const host = document.getElementById('prod-tip');
   if(!host || localStorage.getItem('bz_tip_photos_dismissed')==='1') return;
-  host.innerHTML = `<div class="card" style="display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--b-50);border-color:var(--b-100);position:relative">
+  host.innerHTML = `<div class="card" style="display:flex;align-items:center;gap:14px;padding:12px 14px;background:var(--b-50);border-color:var(--b-100);position:relative">
     <button onclick="document.getElementById('prod-tip').innerHTML='';localStorage.setItem('bz_tip_photos_dismissed','1')" style="position:absolute;top:8px;right:8px;background:none;border:none;color:var(--t4);cursor:pointer;padding:4px" aria-label="Dispensar">${icon('close',13,2.2)}</button>
     <div style="width:38px;height:38px;border-radius:12px;background:var(--surf);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--b-600);box-shadow:var(--sh0)">${icon('sparkle',18,2)}</div>
     <div style="flex:1;min-width:0;padding-right:14px">
-      <div style="font-weight:800;font-size:13px;color:var(--b-700,var(--b-600))">Dica Bazares</div>
-      <div style="font-size:12.5px;color:var(--t3)">Produtos com fotos de qualidade recebem até 3x mais visitas.</div>
+      <div style="font-weight:800;font-size:13px;color:var(--b-700,var(--b-600))">Dica Sokofy</div>
+      <div style="font-size:13px;color:var(--t3)">Produtos com fotos de qualidade recebem até 3x mais visitas.</div>
     </div>
     <button class="btn btn-soft btn-xs" style="flex-shrink:0" onclick="showPhotoTipModal()">Saber mais</button>
   </div>`;
@@ -138,7 +221,7 @@ function showPhotoTipModal(){
       <div style="display:flex;gap:10px"><span style="color:var(--b-600);flex-shrink:0">${icon('check',16,2.4)}</span><span>Use um fundo neutro e limpo — evite distrações à volta do produto.</span></div>
       <div style="display:flex;gap:10px"><span style="color:var(--b-600);flex-shrink:0">${icon('check',16,2.4)}</span><span>A primeira foto é a que aparece na grelha — escolha a mais nítida e atractiva.</span></div>
     </div>
-    <button class="btn btn-primary btn-block" style="margin-top:16px" onclick="closeModal()">Entendi</button>`);
+    <button class="btn btn-primary btn-block u-mt-16" onclick="closeModal()">Entendi</button>`);
 }
 
 function openProductKebab(id){
@@ -150,6 +233,7 @@ function openProductKebab(id){
     <div style="display:flex;flex-direction:column;gap:9px">
       <button class="btn btn-ghost btn-block" onclick="closeModal();openEditModal('${id}')">${icon('settings',17,1.8)} Editar</button>
       <button class="btn btn-ghost btn-block" onclick="closeModal();toggleProductStock('${id}')">${icon(p.stock>0?'box':'check',17,1.8)} Marcar como ${p.stock>0?'esgotado':'disponível'}</button>
+      <button class="btn btn-ghost btn-block" onclick="closeModal();openPromoModal('${id}')">${icon('percent',17,1.8)} ${(p.onSale||p.promotion)?'Gerir promoção':'Pôr em promoção'}</button>
       ${isPremiumSeller?`<button class="btn btn-ghost btn-block" onclick="closeModal();${isPinned?`unpinProduct('${id}')`:`pinProduct('${id}')`}">${icon('sparkle',17,1.8)} ${isPinned?'Remover destaque':'Destacar por 24h'}</button>`:''}
       <button class="btn btn-danger btn-block" onclick="closeModal();deleteProductWithUndo('${id}')">${icon('close',17,2)} Eliminar</button>
     </div>`);
@@ -167,24 +251,80 @@ function myProductCard(p){
       ${checkbox}
       ${!inSelMode?`<button class="p-kebab" onclick="event.stopPropagation();openProductKebab('${p.id}')" aria-label="Mais opções">${icon('more',16,2.4)}</button>`:''}
       ${isPinned?`<div class="p-badges"><span class="p-badge p-badge-feat"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Destaque do dia</span></div>`:''}
-      ${p.images?.[0]?.url?`<img src="${esc(p.images[0].url)}" alt="${esc(p.name)}" loading="lazy" onload="this.classList.add('loaded');this.closest('.p-img').classList.add('loaded')" onerror="imgFallback(this,false)">`:`<span style="color:var(--t4);font-size:12px">Sem foto</span>`}
+      ${p.images?.[0]?.url?`<img decoding="async" src="${esc(p.images[0].url)}" alt="${esc(p.name)}" loading="lazy" onload="this.classList.add('loaded');this.closest('.p-img').classList.add('loaded')" onerror="imgFallback(this,false)">`:`<span style="color:var(--t4);font-size:12px">Sem foto</span>`}
     </div>
     <div class="p-body">
       <div class="p-name">${esc(p.name)}</div>
-      ${p.createdAt?`<div style="font-size:10.5px;color:var(--t4);margin-top:1px">Publicado ${timeAgo(p.createdAt)}</div>`:''}
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px">
-        <div class="p-price">${fmtMT(p.price)}</div>
-        <span style="font-size:10px;font-weight:600;color:${p.stock>0?'var(--grn)':'var(--red)'}">${p.stock>0?p.stock+' un.':'Esgotado'}</span>
+      ${p.createdAt?`<div class="p-loc p-loc--ago"><span class="p-ago">Publicado ${timeAgo(p.createdAt)}</span></div>`:''}
+      <div class="p-price-row">
+        <div class="p-price-col p-price">${(p.onSale&&p.originalPrice)?`<span class="p-price-old" style="margin-right:6px">${fmtMT(p.originalPrice)}</span>`:''}${fmtMT(p.price)}${(p.onSale&&p.discountPercent)?` <span class="badge b-red" style="vertical-align:middle">-${p.discountPercent}%</span>`:''}</div>
+        ${stockLabelHtml(p.stock)}
       </div>
+      ${(()=>{ const a=(window.Mente&&Mente.analisar)?Mente.analisar.maisGrave(Mente.analisar.produto(p)):null; return a?`<div role="note" title="${esc(a.porque||'')}" style="margin-top:6px;font-size:11px;line-height:1.35;font-weight:600;color:${a.nivel==='aviso'||a.nivel==='urgente'?'var(--amb)':'var(--t3)'}">${esc(a.texto)}</div>`:''; })()}
       ${p.active===false?`<span class="badge b-gray" style="margin-top:6px">Pausado — invisível na loja</span>`:''}
       ${(p.views||p.likeCount||p.commentCount)?`<div class="p-engage" style="margin-top:6px">
         ${p.views?`<span class="p-engage-item"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>${p.views}</span>`:''}
         ${p.likeCount?`<span class="p-engage-item"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>${p.likeCount}</span>`:''}
         ${p.commentCount?`<span class="p-engage-item"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>${p.commentCount}</span>`:''}
       </div>`:''}
-      ${isPremiumSeller&&!inSelMode?`<button class="btn btn-xs ${isPinned?'btn-ghost':'btn-terra'}" style="margin-top:8px;width:100%;justify-content:center" onclick="event.stopPropagation();${isPinned?`unpinProduct('${p.id}')`:`pinProduct('${p.id}')`}">${icon('sparkle',12,2.2)} ${isPinned?'Remover destaque':'Destacar por 24h'}</button>`:''}
+      ${!inSelMode?`<div class="mp-acts">
+        <button type="button" class="btn btn-xs btn-ghost" onclick="event.stopPropagation();openEditModal('${p.id}')">${icon('settings',13,2)} Editar</button>
+        <button type="button" class="btn btn-xs btn-ghost mp-promo-btn${(p.onSale||p.promotion)?' is-on':''}" title="${(p.onSale||p.promotion)?'Gerir promoção':'Pôr em promoção'}" onclick="event.stopPropagation();openPromoModal('${p.id}')">${icon('percent',13,2.2)} Promoção</button>
+      </div>`:''}
+      ${isPremiumSeller&&!inSelMode?`<button type="button" class="mp-pin${isPinned?' is-on':''}" onclick="event.stopPropagation();${isPinned?`unpinProduct('${p.id}')`:`pinProduct('${p.id}')`}">${icon('sparkle',12,2.2)} ${isPinned?'Remover destaque':'Destacar por 24h'}</button>`:''}
     </div>
   </div>`;
+}
+
+
+// ─── Promoção por produto (preço riscado) — antes só existia em "Mais funções" com ID escrito à mão ───
+function _promoBase(p){ return (p.onSale&&p.originalPrice)?Number(p.originalPrice):Number(p.price); }
+function openPromoModal(id){
+  const p=_products.find(x=>x.id===id); if(!p) return;
+  const active=!!(p.onSale||p.promotion);
+  const base=_promoBase(p);
+  const d=new Date(); d.setDate(d.getDate()+7);
+  const endDef=(p.promotion&&p.promotion.endsAt)?String(p.promotion.endsAt).slice(0,10):d.toISOString().slice(0,10);
+  const today=new Date().toISOString().slice(0,10);
+  openModal(`<div class="modal-hd"><h3>${icon('percent',18,2)} Promoção</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <p class="u-caption u-mb-10">${esc(p.name)} · preço normal <b>${fmtMT(base)}</b></p>
+    <div class="fg"><label>Preço promocional (MT) *</label><input type="number" inputmode="decimal" id="pr-sale" min="0" step="0.01" value="${active?Number(p.price):''}" oninput="promoPreview(${base})" placeholder="Ex: ${Math.max(1,Math.round(base*0.8))}"></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">${(window.Mente?Mente.promocao.sugestoes(base):[]).map(x=>`<button type="button" class="chip" style="cursor:pointer" onclick="document.getElementById('pr-sale').value=${x.valor};promoPreview(${base})">-${x.pct}%</button>`).join('')}</div>
+    <div id="pr-prev" class="u-caption u-mb-10" style="min-height:18px"></div>
+    <div class="fg"><label>Termina em *</label><input type="date" id="pr-end" min="${today}" value="${endDef}" onchange="promoPreview(${base})"></div>
+    <div class="fg"><label>Etiqueta <span style="font-weight:400;color:var(--t4)">(opcional)</span></label><input id="pr-label" maxlength="30" placeholder="Ex: Black Friday" value="${esc((p.promotion&&p.promotion.label)||'')}"></div>
+    <div style="display:flex;flex-direction:column;gap:9px;margin-top:6px">
+      <button class="btn btn-primary btn-block" id="pr-save" onclick="savePromo('${id}',${base})">${active?'Actualizar promoção':'Activar promoção'}</button>
+      ${active?`<button class="btn btn-danger btn-block" onclick="endPromo('${id}')">Terminar promoção</button>`:''}
+    </div>`);
+  promoPreview(base);
+}
+function promoPreview(base){
+  const v=parseFloat(document.getElementById('pr-sale')?.value), el=document.getElementById('pr-prev'); if(!el) return;
+  if(!(v>0)){ el.textContent=''; return; }
+  const r=window.Mente?Mente.promocao.validar({base,venda:v,fim:document.getElementById('pr-end')?.value||new Date(Date.now()+864e5).toISOString().slice(0,10)}):null;
+  if(r && !r.ok && r.pct===undefined){ el.style.color='var(--red)'; el.textContent=r.razao; return; }
+  if(v>=base){ el.style.color='var(--red)'; el.textContent='O preço promocional tem de ser menor que '+fmtMT(base)+'.'; return; }
+  el.style.color=(r&&r.aviso)?'var(--red)':'var(--grn)';
+  el.textContent=(r&&r.aviso)?r.aviso:('Os clientes vão ver '+fmtMT(base)+' riscado e -'+Math.round((1-v/base)*100)+'%.');
+}
+async function savePromo(id,base){
+  const sale=parseFloat(document.getElementById('pr-sale')?.value), end=document.getElementById('pr-end')?.value, label=(document.getElementById('pr-label')?.value||'').trim();
+  const chk=window.Mente?Mente.promocao.validar({base,venda:sale,fim:end}):{ok:sale>0&&sale<base&&!!end,razao:'Verifique o preço e a data.'};
+  if(!chk.ok){ toast(chk.razao,'warn'); return; }
+  if(chk.aviso && !(await confirmDialog(chk.aviso+' Continuar?'))) return;
+  const endsAt=new Date(end+'T23:59:59');
+  const btn=document.getElementById('pr-save'); if(btn) btn.disabled=true;
+  try{
+    const body={ salePrice:sale, endsAt:endsAt.toISOString() }; if(label) body.label=label;
+    await api.put('/seller/promotions/'+id, body);
+    closeModal(); toast('Promoção activa.','success'); await loadMyProducts(_page);
+  }catch(e){ if(btn) btn.disabled=false; toast(apiErrorMessage(e),'err'); }
+}
+async function endPromo(id){
+  if(!(await confirmDialog('Terminar a promoção? O preço volta ao normal.'))) return;
+  try{ await api.delete('/seller/promotions/'+id); closeModal(); toast('Promoção terminada.','success'); await loadMyProducts(_page); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
 }
 
 // ─── "Destaque do dia" (Premium) — fixa/remove o produto no topo do
@@ -193,7 +333,7 @@ function myProductCard(p){
 async function pinProduct(id){
   try{
     await api.post(`/products/${id}/pin`,{});
-    toast('Produto destacado por 24h!','success');
+    toast('Produto destacado por 24h.','success');
     await loadMyProducts(_page);
   }catch(e){
     if(isPremiumRequiredError(e)){ showPremiumUpsell(e.message); return; }
@@ -266,8 +406,7 @@ function exitSelMode(){
 function pickProduct(id){
   if(_selMode==='edit'){ openEditModal(id); exitSelMode(); return; }
   if(_selectedIds.has(id)) _selectedIds.delete(id); else _selectedIds.add(id);
-  const idx=_products.findIndex(p=>p.id===id);
-  const card=document.querySelectorAll('#prod-grid .p-card')[idx];
+  const card=document.getElementById(`mp-card-${id}`);
   if(card) card.classList.toggle('sel-picked',_selectedIds.has(id));
   renderSelBanner();
 }
@@ -333,7 +472,8 @@ function runBulkDeleteWithUndo(){
       placeholders.forEach(ph=>ph.remove());
       let ok=0;
       for(const id of ids){ try{ await api.delete(`/products/${id}`); ok++; }catch(e){} }
-      if(ok<ids.length) toast(`${ok}/${ids.length} produtos eliminados.`,'warn');
+      if(!document.getElementById('prod-grid')) return;      // a pessoa já saiu desta página: não mexer noutra
+      if(ok<ids.length){ toast(`${ok}/${ids.length} produtos eliminados.`,'warn'); loadMyProducts(_page); return; } // os que falharam voltam a aparecer
       if(!document.querySelector('#prod-grid .p-card')) loadMyProducts(_page);
     }
   });
@@ -341,7 +481,7 @@ function runBulkDeleteWithUndo(){
 
 async function runBulkStock(){
   const ids=[..._selectedIds];
-  toast(`A actualizar ${ids.length} produto(s)…`,'info');
+  toast(`A actualizar ${plural(ids.length,'produto')}…`,'info');
   let ok=0;
   for(const id of ids){ try{ await api.patch(`/products/${id}/stock`,{}); ok++; }catch(e){} }
   toast(ok===ids.length?'Disponibilidade actualizada.':`${ok}/${ids.length} produtos actualizados.`, ok===ids.length?'ok':'warn');
@@ -350,7 +490,7 @@ async function runBulkStock(){
 
 async function runBulkActive(){
   const ids=[..._selectedIds];
-  toast(`A actualizar ${ids.length} produto(s)…`,'info');
+  toast(`A actualizar ${plural(ids.length,'produto')}…`,'info');
   let ok=0;
   for(const id of ids){ try{ await api.patch(`/products/${id}/toggle`,{}); ok++; }catch(e){} }
   toast(ok===ids.length?'Visibilidade actualizada.':`${ok}/${ids.length} produtos actualizados.`, ok===ids.length?'ok':'warn');
@@ -361,7 +501,7 @@ async function runBulkActive(){
 async function generateWithAI(){
   const nameEl=document.getElementById('pm-name');
   const name=nameEl?.value?.trim();
-  if(!name){ toast('Escreve o nome do produto primeiro.','warn'); nameEl?.focus(); return; }
+  if(!name){ toast('Escreva o nome do produto primeiro.','warn'); nameEl?.focus(); return; }
 
   const catEl=document.getElementById('pm-cat');
   const condEl=document.getElementById('pm-cond');
@@ -393,7 +533,7 @@ async function suggestPrice(){
   const catEl=document.getElementById('pm-cat');
   const nameEl=document.getElementById('pm-name');
   const category=catEl?.value;
-  if(!category){ toast('Escolhe a categoria primeiro.','warn'); return; }
+  if(!category){ toast('Escolha a categoria primeiro.','warn'); return; }
   try{
     toast('A analisar preços de produtos semelhantes...','info');
     const res=await api.get('/premium/price-suggestion',{ category, name: nameEl?.value?.trim()||'' });
@@ -401,10 +541,10 @@ async function suggestPrice(){
     if(!d || d.sampleSize < 3){ toast(d?.message||'Sem dados suficientes para sugerir um preço.','warn'); return; }
     openModal(`
       <div class="modal-hd"><h3>Preço sugerido</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
-      <p style="font-size:12.5px;color:var(--t3);margin-bottom:14px">Baseado em ${d.sampleSize} produtos semelhantes já publicados.</p>
+      <p style="font-size:13px;color:var(--t3);margin-bottom:14px">Baseado em ${d.sampleSize} produtos semelhantes já publicados.</p>
       <div style="text-align:center;padding:14px 0;margin-bottom:14px;background:var(--b-50);border-radius:12px">
         <div style="font-size:11px;color:var(--t3)">Preço sugerido</div>
-        <div style="font-family:'Sora',sans-serif;font-weight:800;font-size:28px;color:var(--grn)">${fmtMT(d.suggested)}</div>
+        <div style="font-family:var(--f-strong);font-weight:800;font-size:22px;color:var(--grn)">${fmtMT(d.suggested)}</div>
       </div>
       <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--t3);margin-bottom:16px">
         <span>Mín: ${fmtMT(d.min)}</span><span>Média: ${fmtMT(d.average)}</span><span>Máx: ${fmtMT(d.max)}</span>
@@ -441,7 +581,7 @@ function buildProductModal(p){
     </div>
     <div class="fg" id="pm-cat-grp"><label>Categoria *</label>
       <button type="button" class="cat-picker-btn" id="pm-cat-btn" onclick="Bazares.CategoryPicker.open(document.getElementById('pm-cat').value, document.getElementById('pm-subcat').value, _onPmCatPicked)">
-        <span id="pm-cat-display" style="${p?.category ? 'color:var(--text)' : ''}">${esc(p?.category || 'Escolhe uma categoria')}${p?.subcategory ? ` · ${esc(p.subcategory)}` : ''}</span>
+        <span id="pm-cat-display" style="${p?.category ? 'color:var(--text)' : ''}">${esc(p?.category || 'Escolha uma categoria')}${p?.subcategory ? ` · ${esc(p.subcategory)}` : ''}</span>
         ${icon('chevronRight', 16, 2)}
       </button>
       <input type="hidden" id="pm-cat" value="${esc(p?.category||'')}">
@@ -460,6 +600,17 @@ function buildProductModal(p){
     <div class="fg"><label>Método de entrega</label>
       <select id="pm-del">${['Entrega ao domicílio','Recolha no local','Envio por correio','Combinado'].map(v=>`<option${p?.deliveryMethod===v?' selected':''}>${v}</option>`).join('')}</select>
     </div>
+    <div class="row2">
+      <div class="fg"><label>Marca</label><input id="pm-brand" maxlength="60" value="${esc(p?.brand||'')}" placeholder="Ex: Samsung"></div>
+      <div class="fg"><label>Prazo de entrega</label><select id="pm-dtime">${['','No mesmo dia','1 a 2 dias','3 a 5 dias','Mais de 5 dias'].map(v=>`<option value="${v}"${p?.deliveryTime===v?' selected':''}>${v||'Não indicar'}</option>`).join('')}</select></div>
+    </div>
+    <div class="fg"><label>Formas de pagamento aceites</label>
+      <div class="fk-opts" id="pm-pay">${['M-Pesa','e-Mola','Dinheiro na entrega','Transferência bancária'].map(v=>`<label class="fk-opt"><input type="checkbox" value="${v}"${String(p?.paymentMethods||'').split(',').includes(v)?' checked':''}><span>${v}</span></label>`).join('')}</div>
+    </div>
+    <div class="row2">
+      <div class="fg"><label>Garantia</label><select id="pm-warranty">${['','7 dias','30 dias','3 meses','6 meses','1 ano'].map(v=>`<option value="${v}"${p?.warranty===v?' selected':''}>${v||'Sem garantia'}</option>`).join('')}</select></div>
+      <div class="fg"><label>Devoluções</label><select id="pm-return">${['','Aceita em 7 dias','Aceita em 15 dias','Aceita em 30 dias'].map(v=>`<option value="${v}"${p?.returnPolicy===v?' selected':''}>${v||'Não aceita'}</option>`).join('')}</select></div>
+    </div>
     <div class="fg"><label>Imagens do produto *</label>
       <div class="imgup-drop" id="imgup-drop" onclick="document.getElementById('imgup-input').click()">
         <div class="ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
@@ -469,12 +620,14 @@ function buildProductModal(p){
       <input type="file" id="imgup-input" accept="image/jpeg,image/jpg,image/png,image/webp" multiple hidden>
       <div class="imgup-count"><span>Imagens seleccionadas</span><b id="imgup-counter">0/20</b></div>
       <div class="imgup-grid" id="imgup-grid"></div>
-      ${isEdit?'<small style="display:block;color:var(--t4);margin-top:6px;font-size:11.5px">Pode arrastar para reordenar. Se adicionar novas fotos nesta gravação, elas ficam sempre depois das já existentes.</small>':''}
+      ${isEdit?'<small style="display:block;color:var(--t4);margin-top:6px;font-size:12px">Pode arrastar para reordenar. Se adicionar novas fotos nesta gravação, elas ficam sempre depois das já existentes.</small>':''}
     </div>
     <div style="display:flex;gap:9px;padding-top:4px">
-      <button class="btn btn-primary" style="flex:1" onclick="saveProduct(${isEdit?`'${p.id}'`:'null'})">${isEdit?'Guardar alterações':'Publicar produto'}</button>
+      <button class="btn btn-primary u-flex1" onclick="saveProduct(${isEdit?`'${p.id}'`:'null'})">${isEdit?'Guardar alterações':'Publicar produto'}</button>
       <button class="btn btn-ghost" onclick="closeModal()">Cancelar</button>
     </div>`,true);
+  Bazares.enhanceSelect(document.getElementById('pm-cond'), 'Condição');
+  Bazares.enhanceSelect(document.getElementById('pm-del'), 'Método de entrega');
   initImageUploader(p);
 }
 
@@ -493,7 +646,7 @@ async function enhanceProductPhoto(idx){
     toast('A melhorar a fotografia...','info');
     const res=await api.post('/premium/enhance-photo',{ imageUrl: item.url, imageId: item.id });
     const enhancedUrl=res?.data?.enhancedUrl;
-    if(enhancedUrl){ item.url=enhancedUrl; renderImgGrid(); toast('Fotografia melhorada!','ok'); }
+    if(enhancedUrl){ item.url=enhancedUrl; renderImgGrid(); toast('Fotografia melhorada.','ok'); }
   }catch(e){
     if (isPremiumRequiredError(e)) { showPremiumUpsell(e.message); return; }
     toast(apiErrorMessage(e),'err');
@@ -641,6 +794,8 @@ async function saveProduct(id){
 
   const btn=document.querySelector('#modal-root .btn-primary');
   setLoading(btn,true);
+  const pp = PublishProgress.start({ title: id ? 'A guardar o produto' : 'A publicar o produto' });
+  pp.to(3,'A preparar…');
   try{
     const fd=new FormData();
     fd.append('name',name); fd.append('description',description); fd.append('price',price);
@@ -648,6 +803,12 @@ async function saveProduct(id){
     if(subcategory) fd.append('subcategory',subcategory);
     fd.append('condition',condition); fd.append('color',color); fd.append('size',size);
     fd.append('deliveryMethod',deliveryMethod);
+    // Campos comerciais (Ronda 79): enviados sempre na edição, para o vendedor poder também limpá-los
+    fd.append('brand',(document.getElementById('pm-brand')?.value||'').trim());
+    fd.append('deliveryTime',document.getElementById('pm-dtime')?.value||'');
+    fd.append('warranty',document.getElementById('pm-warranty')?.value||'');
+    fd.append('returnPolicy',document.getElementById('pm-return')?.value||'');
+    fd.append('paymentMethods',Array.from(document.querySelectorAll('#pm-pay input:checked')).map(i=>i.value).join(','));
 
     // Apenas os ficheiros novos vão como multipart — as imagens já existentes
     // (kind:'existing') já estão no servidor e só precisam de reordenação.
@@ -655,20 +816,22 @@ async function saveProduct(id){
     // tornar o envio mais rápido e fiável em redes móveis mais lentas —
     // isto não afecta o que já viu no preview, só o ficheiro que é enviado.
     const newFiles=_imgState.filter(it=>it.kind==='new');
-    if(newFiles.length){
-      toast(`A preparar ${newFiles.length} imagem${newFiles.length>1?'ns':''} para envio…`,'info');
-    }
+    if(newFiles.length) pp.label(`A preparar ${newFiles.length} imagem${newFiles.length>1?'ns':''}…`);
+    let _cd=0;
     for(const it of newFiles){
       const compressed = await compressImage(it.file);
       fd.append('images', compressed);
+      _cd++; pp.to(3 + (_cd/newFiles.length)*27);
     }
+    pp.to(30,'A enviar…');
+    const _onUp = (f) => { pp.upload(f); if(f>=1) pp.waitServer('A guardar o produto…'); };
 
     let savedId=id, imagesFailed=0, serverMsg=null;
     if(id){
-      const res=await api.putForm(`/products/${id}`,fd);
+      const res=await api.putFormProgress(`/products/${id}`,fd,_onUp);
       imagesFailed=res?.data?.imageUploadErrors?.length||0; serverMsg=res?.message;
     } else {
-      const res=await api.postForm('/products',fd);
+      const res=await api.postFormProgress('/products',fd,_onUp);
       savedId=res?.data?.product?.id;
       imagesFailed=res?.data?.imageUploadErrors?.length||0; serverMsg=res?.message;
       Bazares.Analytics?.trackProductPublished(res?.data?.product||{name,category,price,stock});
@@ -683,6 +846,7 @@ async function saveProduct(id){
       await api.patch(`/products/${id}/images/reorder`,{imageIds:existingIds}).catch(()=>{});
     }
 
+    await pp.done(imagesFailed>0 ? 'Produto guardado' : (id ? 'Produto actualizado' : 'Produto publicado'));
     closeModal();
     if(imagesFailed>0){
       // O servidor não conseguiu guardar uma ou mais fotos (normalmente falha
@@ -690,10 +854,10 @@ async function saveProduct(id){
       // vendedor a pensar que está tudo bem quando o produto ficou sem fotos.
       toast(serverMsg||'Produto guardado, mas algumas fotos falharam — tente adicioná-las novamente em Editar.','warn');
     } else {
-      toast(id?'Produto actualizado!':'Produto publicado! <svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg>');
+      toast(id?'Produto actualizado.':'Produto publicado. <svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg>','ok',3800,{silent:true});
     }
     await loadMyProducts(_page);
-  }catch(e){setLoading(btn,false);toast(apiErrorMessage(e),'err');}
+  }catch(e){pp.fail();setLoading(btn,false);toast(apiErrorMessage(e),'err');}
 }
 
 async function toggleProductStock(id){
@@ -731,7 +895,7 @@ function deleteProductWithUndo(id){
       placeholder.remove();
       await api.delete(`/products/${id}`);
       _products = _products.filter(p => p.id !== id);
-      if (!document.querySelector('#prod-grid .p-card')) loadMyProducts(_page);
+      if (document.getElementById('prod-grid') && !document.querySelector('#prod-grid .p-card')) loadMyProducts(_page);
     }
   });
 }

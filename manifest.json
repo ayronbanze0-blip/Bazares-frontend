@@ -1,6 +1,6 @@
 {
-  "name": "Bazares — Marketplace Moçambicano",
-  "short_name": "Bazares",
+  "name": "Sokofy — Marketplace Moçambicano",
+  "short_name": "Sokofy",
   "description": "Marketplace moçambicano para comprar e vender com confiança.",
   "start_url": "/index.html",
   "id": "/index.html",
@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#F8FAFC",
-  "theme_color": "#00E043",
+  "theme_color": "#00A3F5",
   "lang": "pt",
   "icons": [
     {
@@ -24,10 +24,66 @@
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512-maskable.png",
+      "src": "/icons/icon-512-maskable.png?v=3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "categories": [
+    "shopping",
+    "business",
+    "social"
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "shortcuts": [
+    {
+      "name": "Publicar",
+      "short_name": "Publicar",
+      "url": "/anuncio.html",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Carrinho",
+      "short_name": "Carrinho",
+      "url": "/cart.html",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Encomendas",
+      "short_name": "Encomendas",
+      "url": "/my-orders.html",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Carteira",
+      "short_name": "Carteira",
+      "url": "/wallet.html",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

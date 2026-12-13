@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Perfil pessoal — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Perfil pessoal no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<link rel="canonical" href="https://bazares.pages.dev/pessoa.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Perfil pessoal — Sokofy">
+<meta property="og:description" content="Perfil pessoal no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/pessoa.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Perfil pessoal — Sokofy">
+<meta name="twitter:description" content="Perfil pessoal no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+.ps{max-width:720px;margin:0 auto}
+/* Página edge-to-edge (capa e secções sem o recuo do .pg-body) */
+.pg-body.ps{padding-left:0!important;padding-right:0!important;padding-top:0!important}
+/* Capa: proporção fixa (2.6:1), imagem real com object-fit:cover — nunca é cortada/tapada */
+.ps-cover{position:relative;z-index:0;width:100%;aspect-ratio:16/9;min-height:170px;max-height:340px;overflow:hidden;background:linear-gradient(135deg,var(--b-700,#0a7d36),var(--b-500,#00a032))}
+/* A capa continua visível por trás do cartão do perfil (cartão sobreposto, cantos de cima arredondados); o botão da capa fica no topo para não ficar tapado */
+.ps-cover .cover-edit-btn{top:10px;bottom:auto}
+.ps-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.ps-cover.has-img{cursor:zoom-in}
+.ps-cover::after{content:'';position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(to top,rgba(0,0,0,.18),transparent);pointer-events:none}
+/* flow-root: impede a margem negativa do avatar de "colapsar" e puxar o cabeçalho (fundo branco) por cima da capa */
+.ps-head{display:flow-root;position:relative;z-index:1;background:var(--surf);padding:0 16px 14px;border-bottom:0;margin-top:-28px;border-radius:0}
+.ps-av{width:118px;height:118px;border-radius:50%;padding:4px;background:var(--surf);margin-top:-62px;position:relative;z-index:2;display:grid;place-items:center;box-shadow:var(--shadow-sm)}
+.ps-av{cursor:pointer}
+.ps-av>*{width:110px!important;height:110px!important;border-radius:50%;object-fit:cover}
+.ps-name{font:800 24px/1.2 var(--f-display);letter-spacing:-.02em;color:var(--text);overflow-wrap:anywhere;margin-top:10px}
+.ps-name .ps-vf{display:inline-flex;vertical-align:-3px;margin-left:6px;color:var(--b-600)}
+.ps-handle{font-size:14px;color:var(--t3);margin-top:2px}
+.ps-statline{font-size:14px;color:var(--t3);margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 8px}
+.ps-statline button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.ps-statline b{color:var(--text);font-weight:800}
+.ps-bio{font-size:15px;line-height:1.5;color:var(--text);margin-top:10px;overflow-wrap:anywhere}
+.ps-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ps-acts .btn{flex:1 1 40%;white-space:nowrap;justify-content:center;min-height:40px;border-radius:10px;font-weight:700}
+.ps-sub{font-size:15px;color:var(--t2);margin-top:4px;line-height:1.4}
+.ps-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ps-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:var(--pill);font-size:12px;font-weight:700;background:var(--surf2);color:var(--t2)}
+.ps-chip svg{width:13px;height:13px}.ps-chip.ok{background:var(--grn-bg,#E8F8EE);color:var(--b-700)}.ps-chip.prem{background:var(--amb-bg,#FFF4C6);color:var(--a-700,#BD5200)}
+.ps-stats{display:flex;margin-top:14px;border-top:1px solid var(--brd);border-bottom:1px solid var(--brd)}
+.ps-stat{flex:1;background:none;border:0;padding:12px 4px;text-align:center;font:inherit;color:var(--t3);font-size:13px;cursor:pointer}
+.ps-stat+.ps-stat{border-left:1px solid var(--brd)}
+.ps-stat b{display:block;font:800 18px var(--f-display);color:var(--text);margin-bottom:1px}
+.ps-det .ps-add{color:var(--b-700);font-weight:700;background:none;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer}
+.ps-sec{font:700 12px var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--t3);margin:14px 0 2px}
+.ps-sec:first-of-type{margin-top:0}
+.ps-tabs{display:flex;background:var(--surf);border-bottom:1px solid var(--brd);overflow-x:auto;scrollbar-width:none;margin-bottom:10px}
+.ps-tabs::-webkit-scrollbar{display:none}
+.ps-tab{flex:1 0 auto;background:none;border:0;padding:13px 14px;font:inherit;font-size:14px;font-weight:700;color:var(--t3);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.ps-tab.on{color:var(--b-700);border-bottom-color:var(--b-600)}
+:root[data-theme="dark"] .ps-tab.on{color:var(--b-400)}
+.ps-tab:focus-visible,.ps-statline button:focus-visible{outline:2px solid var(--b-600);outline-offset:2px}
+.ps-box{background:var(--surf);border-top:1px solid var(--brd);border-bottom:1px solid var(--brd);padding:14px 16px;margin-bottom:10px}
+.ps-box h3{font:800 18px var(--f-display);margin:0 0 10px;color:var(--text);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ps-box h3 a,.ps-box h3 button{font:600 13px var(--f-body);color:var(--b-700);background:none;border:0;cursor:pointer;padding:0}
+.ps-det{display:flex;align-items:center;gap:12px;padding:7px 0;font-size:15px;color:var(--text);overflow-wrap:anywhere}
+.ps-det svg{flex:none;color:var(--t3)}
+.ps-det a{color:var(--b-700);font-weight:700}
+.ps-comp{display:flex;align-items:center;gap:10px}
+.ps-comp-pill{flex:1;text-align:left;border:1px solid var(--brd);background:var(--surf2);color:var(--t3);border-radius:999px;padding:11px 16px;font:inherit;font-size:15px;cursor:pointer}
+.ps-comp-acts{display:flex;border-top:1px solid var(--brd);margin-top:12px;padding-top:6px}
+.ps-comp-acts button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;background:none;border:0;padding:9px 4px;font:inherit;font-size:13px;font-weight:700;color:var(--t2);cursor:pointer;border-radius:10px}
+.ps-comp-acts button:active{background:var(--surf2)}
+.ps-fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ps-fgrid button{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;min-width:0}
+.ps-fgrid .ps-fav>*{width:100%!important;height:auto!important;aspect-ratio:1;border-radius:12px!important;object-fit:cover;display:block}
+.ps-fgrid small{display:block;font-size:13px;font-weight:700;color:var(--text);margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ps-btn-wide{width:100%;margin-top:12px;justify-content:center;border-radius:10px;font-weight:700}
+.ps-list{display:flex;flex-direction:column;gap:var(--fb-gap,8px)}
+.ps-post{background:var(--surf);border-top:1px solid var(--brd);border-bottom:1px solid var(--brd);margin-bottom:10px;padding:14px 0 0}
+.ps-post-hd{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--t3);padding:0 16px}
+.ps-post-hd b{color:var(--text);font-size:15px}
+.ps-post p{margin:12px 16px 0;font-size:15px;line-height:1.5;color:var(--text);overflow-wrap:anywhere;white-space:pre-wrap}
+.ps-imgs{display:grid;gap:2px;margin-top:12px}
+.ps-imgs.n1{grid-template-columns:minmax(0,1fr)}.ps-imgs.n2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ps-imgs.n3,.ps-imgs.n4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ps-imgs.n3 button:first-child{grid-column:1/-1}
+.ps-imgs button{position:relative;border:0;padding:0;background:var(--surf2);cursor:pointer;display:block;overflow:hidden}
+.ps-imgs img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.ps-imgs.n1 img{aspect-ratio:auto;max-height:480px}
+.ps-more{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.5);color:#fff;font:800 26px var(--f-display)}
+.ps-post-ft{display:flex;justify-content:space-between;padding:11px 16px 12px;font-size:13px;color:var(--t3);font-variant-numeric:tabular-nums}
+.ps-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.ps-photos button{border:0;padding:0;background:var(--surf2);cursor:pointer;aspect-ratio:1;overflow:hidden}
+.ps-photos img{width:100%;height:100%;object-fit:cover;display:block}
+.ps-frfind{width:100%;box-sizing:border-box;border:1px solid var(--brd);background:var(--surf2);border-radius:999px;padding:11px 16px;font:inherit;font-size:14px;color:var(--text);margin-bottom:6px}
+.ps-fr{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--brd);cursor:pointer}
+.ps-fr:last-child{border-bottom:0}
+.ps-fr:active{background:var(--surf2)}
+.ps-fr b{display:block;font-size:15px;color:var(--text);overflow-wrap:anywhere}
+.ps-fr small{font-size:13px;color:var(--t3)}
+@media (min-width:900px){.ps-cover{aspect-ratio:1.8/1}.ps-av{margin-top:-74px}}
+
+/* ── Perfil pessoal — compacto e sóbrio: capa fina, avatar sobreposto, estatísticas planas, acções numa fila ── */
+.ps-cover{border-radius:var(--rl);margin:0;aspect-ratio:2/1;min-height:150px;max-height:240px}
+.ps-cover::after{display:none}
+.ps-cover .cover-edit-btn{top:8px;right:8px;bottom:auto;left:auto;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:var(--pill);font-weight:var(--fw-bold);font-size:var(--fs-sm);color:#fff;background:rgba(10,16,24,.62);border:0}
+.ps-cover .cover-edit-btn{padding:4px 10px!important;font-size:var(--fs-sm)!important;min-height:0!important;gap:5px!important}
+.ps-cover .cover-edit-btn svg{width:14px!important;height:14px!important}
+.ps-head{align-items:flex-start;text-align:left;padding:0 4px}
+.ps-av{margin-top:-50px;margin-left:12px;width:104px;height:104px;border:4px solid var(--surf);box-shadow:var(--shadow-sm);background:var(--surf);padding:0}
+.ps-av>*:not(.ps-av-vf){width:96px!important;height:96px!important}
+.ps-av-vf{position:absolute;right:2px;bottom:4px;width:32px!important;height:32px!important;border-radius:50%!important;background:var(--b-500);color:#fff;display:grid!important;place-items:center;border:3px solid var(--surf)}
+.ps-av-vf svg{width:16px!important;height:16px!important}
+/* polish visual: fundo suave enquanto a foto carrega, anel + sombra mais leves e resposta ao toque */
+.ps-av{transition:transform .15s ease;-webkit-tap-highlight-color:transparent}
+.ps-av:active{transform:scale(.97)}
+.ps-av>img{background:var(--surf2,#eef0f3)}
+.ps-av{box-shadow:0 0 0 1px var(--brd,rgba(15,23,42,.08)),0 6px 18px -8px rgba(15,23,42,.35)}
+@media (prefers-reduced-motion:reduce){.ps-av{transition:none}.ps-av:active{transform:none}}
+.ps-name{font-family:var(--f-display);font-size:var(--fs-h2);font-weight:var(--fw-black);letter-spacing:var(--ls-snug);line-height:1.2;margin-top:6px}
+.ps-name .ps-vf{display:none}
+.ps-handle{font-size:var(--fs-body-sm);color:var(--t3);margin-top:1px}
+.ps-sub{font-size:var(--fs-body-sm);margin-top:2px}
+.ps-where{display:flex;align-items:center;gap:5px;margin-top:2px;font-size:var(--fs-body-sm);color:var(--t3)}
+.ps-where svg{width:13px;height:13px;flex:none}
+.ps-chips{gap:6px;margin-top:8px}
+.ps-chip{padding:2px 9px;font-size:var(--fs-sm)}
+.ps-chip svg{width:12px;height:12px}
+.ps-bio{font-size:var(--fs-body-sm);line-height:1.45;margin-top:8px;color:var(--t2)}
+.ps-stats{align-self:stretch;margin-top:12px;border:0;border-top:1px solid var(--brd);border-bottom:1px solid var(--brd);border-radius:0;background:transparent}
+.ps-stat{padding:8px 4px;font-size:var(--fs-sm)}
+.ps-stat b{font-size:var(--fs-lg);margin-bottom:0}
+.ps-acts{align-self:stretch;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ps-acts .btn{flex:1 1 calc(50% - 4px);min-width:0;min-height:38px;padding:0 12px;border-radius:var(--r);font-size:var(--fs-body-sm);gap:6px}
+.ps-acts .btn{flex:1 1 auto}
+.ps-acts .btn svg{width:15px;height:15px;flex:none}
+.ps-tabs{margin:10px 0 8px;border-bottom:1px solid var(--brd);background:transparent}
+.ps-tab{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:5px;padding:0 4px;min-height:40px;font-size:var(--fs-body-sm)}.ps-tab svg{width:15px;height:15px}
+.ps-tab.on{color:var(--b-600);border-bottom-color:var(--b-500)}
+@media (max-width:400px){.ps-tab svg{display:none}}
+
+/* ═══ Ronda 150 — Perfil mais bonito: capa com cantos suaves, cartões, estatísticas em cápsulas, separadores tipo pílula ═══
+   Só aparência (CSS): o HTML/JS da página não mudou. Usa os tokens do tema, por isso segue o acento e o modo escuro. */
+.ps-cover{border-radius:0 0 26px 26px;box-shadow:0 10px 24px -16px rgba(15,23,42,.45)}
+.ps-cover::after{display:block;height:46%;background:linear-gradient(to top,rgba(0,0,0,.28),transparent)}
+.ps-cover.has-img img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+@media (hover:hover){.ps-cover.has-img:hover img{transform:scale(1.025)}}
+.ps-head{background:transparent;margin-top:0;padding:0 16px 4px}
+.ps-av{margin-left:0;margin-top:-58px;border-width:5px}
+.ps-av-vf{background:linear-gradient(135deg,var(--b-400),var(--b-600))}
+.ps-name{margin-top:10px;font-size:clamp(22px,6vw,28px);letter-spacing:-.025em;text-wrap:balance}
+.ps-handle{display:inline-block;margin-top:2px;font-weight:600;color:var(--b-600)}
+:root[data-theme="dark"] .ps-handle{color:var(--b-400)}
+.ps-sub{font-weight:600;color:var(--t2)}
+.ps-where{margin-top:4px}
+.ps-chips{margin-top:10px;gap:8px}
+.ps-chip{padding:5px 11px;font-weight:700;border:1px solid var(--brd);background:var(--surf)}
+.ps-chip.ok{border-color:transparent}.ps-chip.prem{border-color:transparent}
+.ps-bio{margin-top:12px;font-size:15px;line-height:1.55;color:var(--text);text-wrap:pretty}
+.ps-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;border:0;padding:0}
+.ps-stat{padding:12px 4px 10px;border:0;border-radius:16px;background:var(--surf2);transition:transform .15s ease,background-color .15s ease;-webkit-tap-highlight-color:transparent}
+.ps-stat+.ps-stat{border-left:0}
+.ps-stat:active{transform:scale(.96)}
+.ps-stat b{font-size:20px;color:var(--text);font-variant-numeric:tabular-nums}
+.ps-acts{margin-top:14px;gap:10px}
+.ps-acts .btn{min-height:44px;border-radius:14px;font-weight:700;transition:transform .15s ease,box-shadow .2s ease}
+.ps-acts .btn-primary{box-shadow:0 8px 18px -10px rgba(var(--ac-0-224-67-rgb),.75)}
+.ps-acts .btn-ghost{border:1px solid var(--brd);background:var(--surf)}
+.ps-tabs{display:flex;gap:4px;margin:18px 16px 12px;padding:4px;border:0;border-radius:16px;background:var(--surf2)}
+.ps-tab{flex:1 1 0;min-height:40px;border:0;border-bottom:0;border-radius:12px;color:var(--t3);transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+.ps-tab.on{border-bottom:0;background:var(--surf);color:var(--b-600);box-shadow:0 1px 2px rgba(15,23,42,.08),0 4px 10px -6px rgba(15,23,42,.25)}
+:root[data-theme="dark"] .ps-tab.on{color:var(--b-400);box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.ps-box,.ps-post{margin:0 12px 12px;border:1px solid var(--brd);border-radius:20px;overflow:hidden;box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 24px -18px rgba(15,23,42,.28)}
+:root[data-theme="dark"] .ps-box,:root[data-theme="dark"] .ps-post{box-shadow:none}
+.ps-box h3{font-size:16px;letter-spacing:-.01em}
+.ps-comp-pill{background:var(--surf2);border-color:transparent}
+.ps-comp-acts button{border-radius:12px}
+.ps-fgrid{gap:12px}
+.ps-fgrid .ps-fav>*{border-radius:16px!important}
+.ps-imgs{gap:3px}
+.ps-photos{gap:4px;padding:0 12px}
+.ps-photos button{border-radius:12px}
+.ps-fr{padding:12px 4px;border-radius:12px}
+@keyframes psIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#ps-root .ps-head>*,#ps-body>*{animation:psIn .42s cubic-bezier(.16,1,.3,1) backwards}
+#ps-root .ps-head>:nth-child(2){animation-delay:.04s}#ps-root .ps-head>:nth-child(3){animation-delay:.08s}
+#ps-root .ps-head>:nth-child(n+4){animation-delay:.12s}
+@media (min-width:900px){.ps-av{margin-top:-64px}}
+/* Ronda 151 — letra na escala Sokofy (título 20 · corpo 14 · pequeno 13 · meta 11.5) */
+.ps-name{font-size:20px;letter-spacing:-.02em}
+.ps-handle,.ps-sub{font-size:13px}
+.ps-where{font-size:12px}
+.ps-chip{padding:4px 10px;font-size:12px}
+.ps-bio{font-size:14px;line-height:1.5}
+.ps-stat b{font-size:16px}
+.ps-stat{font-size:12px;padding:10px 4px 8px}
+.ps-acts .btn{min-height:42px;font-size:13px}
+.ps-tab{min-height:38px;font-size:13px}
+.ps-box h3{font-size:15px}
+.ps-det,.ps-post p,.ps-post-hd b,.ps-fr b,.ps-comp-pill{font-size:14px}
+
+/* ═══ Ronda 174 — Perfil profissional: números numa linha (como no Facebook), cartões compactos, sem duplicados ═══ */
+.ps-statline{margin-top:3px;font-size:13px;gap:2px 6px;align-items:center;color:var(--t3)}
+.ps-statline b{font-size:13px;font-weight:800;color:var(--text)}
+.ps-statline button{-webkit-tap-highlight-color:transparent}
+.ps-statline button:active{opacity:.6}
+.ps-where{margin-top:6px}
+.ps-chips{margin-top:8px}
+.ps-acts{margin-top:12px}
+.ps-acts .btn{min-height:38px;font-size:13px;border-radius:12px}
+.ps-tabs{margin:12px 12px 10px}
+.ps-tab{min-height:34px}
+.ps-box,.ps-post{margin:0 12px 10px;border-radius:14px;box-shadow:none}
+.ps-box{padding:12px 14px}
+.ps-box h3{font-size:15px;margin:0 0 6px}
+.ps-det{padding:5px 0;font-size:14px;gap:10px}
+.ps-comp{gap:8px}
+.ps-comp-pill{padding:8px 14px;font-size:14px}
+.ps-comp-acts{margin-top:8px;padding-top:2px}
+.ps-comp-acts button{padding:6px 4px;font-size:13px}
+.ps-comp-acts button svg{width:16px;height:16px}
+.ps-post-hd span,.ps-fr span{font-size:12px}
+@media (prefers-reduced-motion:reduce){#ps-root .ps-head>*,#ps-body>*{animation:none}.ps-cover.has-img img,.ps-stat,.ps-acts .btn,.ps-tab{transition:none}}
+/* Ronda 159 — capa 25% mais baixa (era 1.7:1 · 180–280px → 2.27:1 · 135–210px).
+   Capa e foto de perfil partilham este estilo com a Loja (bazar.html: .bzm-cover / .bzm-avatar) — se mudares aqui, muda lá. */
+.ps-cover{aspect-ratio:2.2667/1;min-height:135px;max-height:210px}
+</style>
+</head>
+<body data-require-auth="1">
+<header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
+<main id="main"><div class="pg-body ps" id="ps-root">
+  <div class="skel" style="height:225px;border-radius:20px"></div>
+</div></main>
+<div id="modal-root"></div><div id="toast-root"></div>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+
+<script src="/js/wallet.js?v=1800200061"></script>
+<script>
+let _ps={u:null,id:'',own:false,tab:'posts',rel:{status:'NONE'},friends:null,seq:0};
+const psPick=(...v)=>{for(const x of v){if(x!==undefined&&x!==null&&x!=='')return x}return null};
+const psShort=n=>n==null?'—':(n>=1e6?(n/1e6).toFixed(1).replace('.0','').replace('.',',')+' M':n>=1e4?Math.round(n/1e3)+' mil':n>=1e3?(n/1e3).toFixed(1).replace('.0','').replace('.',',')+' mil':String(n));
+
+// Menu ⋮ do cabeçalho: acções deste perfil
+Bazares.PageMenu.register('pessoa.html',()=>{
+  const u=_ps.u; if(!u) return [];
+  const it=[];
+  if(_ps.own){
+    it.push({ico:'pencil',label:'Editar perfil e foto',run:()=>go('settings.html')});
+    it.push({ico:'users',label:'Os meus amigos',run:()=>go('amigos.html')});
+  } else {
+    it.push({ico:'chat',label:'Enviar mensagem',run:()=>psMessage()});
+    if(_ps.rel&&_ps.rel.status==='NONE') it.push({ico:'userPlus',label:'Adicionar aos amigos',run:()=>psAdd()});
+    it.push({ico:'send',label:'Enviar dinheiro',run:()=>psSend()});
+  }
+  if(u.bazar&&(u.bazar.slug||u.bazar.id)) it.push({ico:'store',label:_ps.own?'Ver a minha loja':'Ver a loja',run:()=>go('bazar.html',{id:u.bazar.slug||u.bazar.id})});
+  if(!_ps.own) it.push({ico:'slash',label:'Bloquear',danger:true,run:()=>confirmBlockUser(_ps.id)});
+  return it;
+});
+initPage({ active:'pessoa.html', requireAuth:true, onReady: async(me)=>{
+  if(window.Wallet){ Wallet.user=me; }
+  const uname=getParam('u');
+  _ps.id=getParam('id')||(uname?'':me.id);
+  let u=null;
+  try{
+    const r=uname?await api.get(`/users/username/${encodeURIComponent(uname)}`):await api.get(`/users/${encodeURIComponent(_ps.id)}/view`);
+    const d=r?.data||{}; u=d.user||d;
+    if(u&&u.id) _ps.id=u.id;
+  }catch(e){}
+  _ps.own=_ps.id===me.id;
+  if(!u||!u.id){
+    if(_ps.own) u={...me};
+    else { document.getElementById('ps-root').innerHTML=`<div class="empty"><div class="empty-ico">${icon('user',28,1.6)}</div><h3>Perfil indisponível</h3><p>Esta pessoa não foi encontrada ou o perfil não está disponível.</p><button class="btn btn-primary btn-sm u-mt-16" onclick="goBack()">Voltar</button></div>`; return; }
+  } else if(_ps.own) u={...me,...u};
+  _ps.u=u;
+  if(_ps.own){ try{ const r=await api.get('/friends/summary'); _ps.sum=r?.data||null; }catch(e){} }
+  else { try{ const r=await api.get(`/friends/status/${encodeURIComponent(_ps.id)}`); _ps.rel=r?.data||{status:'NONE'}; }catch(e){} }
+  paint(); psLoadData();
+  if(_ps.own){
+    mountBottomNav('perfil', me.role, Bazares.State.get('unreadChat') || 0);
+    psOwnExtras(me);
+  }
+}});
+
+function psActions(){
+  const id=escJsAttr(_ps.id), st=_ps.rel.status;
+  if(_ps.own){ const lj=_ps.u&&_ps.u.bazar?`<button class="btn btn-ghost btn-sm" style="flex:1 1 0;padding:0 8px;white-space:nowrap" onclick="go('bazar.html',{id:'${escJsAttr(_ps.u.bazar.slug||_ps.u.bazar.id)}'})">${icon('store',15,2)}Ver loja</button>`:''; return `<button class="btn btn-primary btn-sm" style="flex:1 1 0;padding:0 8px;white-space:nowrap" onclick="openEditProfile()">${icon('pencil',15,2)}Editar perfil</button>${lj}<button class="btn btn-ghost btn-sm" style="flex:1 1 0;padding:0 8px;white-space:nowrap" onclick="psShare()">${icon('share',15,2)}Partilhar</button>`; }
+  const msg=`<button class="btn btn-ghost btn-sm" onclick="psMessage()">Mensagem</button>`;
+  const bz=_ps.u&&_ps.u.bazar?`<button class="btn btn-ghost btn-sm" onclick="go('bazar.html',{id:'${escJsAttr(_ps.u.bazar.slug||_ps.u.bazar.id)}'})">Ver loja</button>`:'';
+  const more=bz+`<button class="btn btn-ghost btn-sm" onclick="psShare()">Partilhar</button>`;
+  if(st==='FRIENDS') return msg+`<button class="btn btn-ghost btn-sm" onclick="psSend()">Enviar dinheiro</button>`+more+`<button class="btn btn-ghost btn-sm" onclick="psUnfriend(true)">Remover amigo</button>`;
+  if(st==='REQUEST_RECEIVED') return `<button class="btn btn-primary btn-sm" onclick="psAccept()">Aceitar pedido</button>`+msg+more;
+  if(st==='REQUEST_SENT') return `<button class="btn btn-ghost btn-sm" onclick="psUnfriend(false)">Cancelar pedido</button>`+msg+more;
+  return `<button class="btn btn-primary btn-sm" onclick="psAdd()">Adicionar amigo</button>`+msg+more;
+}
+
+const psImgs=p=>{
+  const out=[];
+  const add=v=>{ const u=typeof v==='string'?v:(v&&(v.url||v.imageUrl)); if(u&&!out.includes(u)) out.push(u); };
+  (p.images||[]).forEach(add); (p.media||[]).forEach(add);
+  if(!out.length){ add(p.imageUrl); add(p.image); }
+  return out;
+};
+function psFirst(){ return String(_ps.u.name||'').split(' ')[0]; }
+function paint(){
+  const u=_ps.u, root=document.getElementById('ps-root');
+  const photo=userPhoto(u)||u.avatarUrl, cover=psPick(u.coverUrl,u.cover,u.coverImage);
+  const nFr=psPick(_ps.sum&&_ps.sum.friends,u.friendsCount,u.counts?.friends,u._count?.friends);
+  const nFo=psPick(u.followersCount,u.counts?.followers,u._count?.followers,u.bazar&&u.bazar.followersCount);
+  const nPo=psPick(u.postsCount,u.counts?.posts,u._count?.posts,(_ps.loaded?(_ps.posts||[]).length:null));
+  const statParts=[nFo!==null?`<button type="button" onclick="psShowFollowers()"><b>${psShort(nFo)}</b> ${nFo===1?'seguidor':'seguidores'}</button>`:'',nFr!==null?`<button type="button" onclick="psTab('friends')"><b>${psShort(nFr)}</b> ${nFr===1?'amigo':'amigos'}</button>`:''].filter(Boolean);
+  const stat=statParts.join('<span aria-hidden="true">·</span>');
+  const job=psPick(u.occupation,u.jobTitle,u.profession), where=psWhere(u);
+  const subtxt=[job,where&&('Vive em '+where)].filter(Boolean).map(esc).join(' · ');
+  const chips=[u.bazar?`<span class="ps-chip">${icon('store',12,2)}${u.bazar.name?esc(u.bazar.name):'Vendedor'}</span>`:'',u.isPremium?`<span class="ps-chip prem">${icon('star',13,2.2)}Premium</span>`:''].join('');
+  document.title=`${u.name} — Sokofy`;
+  try{ const tt=document.getElementById('tb-title'); if(tt) tt.textContent=u.name||'Perfil'; }catch(e){}
+  root.innerHTML=`<div class="ps-cover${cover?' has-img':''}"${(cover||_ps.own)?' onclick="psCoverMenu()" role="button" aria-label="Foto de capa"':''}>${cover?`<img src="${esc(cldImg(cover,1200))}" alt="" decoding="async" fetchpriority="high" onerror="this.parentNode.classList.remove('has-img');this.remove()">`:''}${_ps.own?`<button type="button" class="cover-edit-btn" aria-label="Alterar foto de capa" onclick="event.stopPropagation();psCoverMenu()">${icon('camera',16,2)}<span>${cover?'Alterar capa':'Adicionar capa'}</span></button>`:''}</div>
+  <div class="ps-head">
+    <div class="ps-av" role="button" aria-label="Foto de perfil" onclick="psAvMenu()">${photo?`<img src="${esc(cldImg(photo,360))}" alt="" decoding="async">`:avatar(u.name,120)}${(u.verified||u.isVerified)?`<span class="ps-av-vf" aria-hidden="true">${icon('check',10,3)}</span>`:''}</div>
+    <div class="ps-name">${esc(u.name)}${(u.verified||u.isVerified)?`<span class="ps-vf" title="Verificado">${icon('check',10,2.6)}</span>`:''}</div>
+    <div class="ps-handle">@${esc(u.username||(u.email||'').split('@')[0]||'utilizador')}</div>
+    ${stat?`<div class="ps-statline">${stat}</div>`:''}
+    ${job?`<div class="ps-sub">${esc(job)}</div>`:''}
+    ${where?`<div class="ps-where">${icon('pin',14,2)}<span>Vive em ${esc(where)}</span></div>`:''}
+    ${chips?`<div class="ps-chips">${chips}</div>`:''}
+    ${u.bio?`<div class="ps-bio">${esc(u.bio)}</div>`:(_ps.own?`<button class="btn btn-ghost btn-sm u-mt-8" onclick="openEditProfile()">Adicionar apresentação</button>`:'')}
+    <div class="ps-acts">${psActions()}</div>
+  </div>
+  <div class="ps-tabs" role="tablist">
+    ${[['posts','Publicações','grid'],['about','Sobre','user'],['friends',_ps.own?'Amigos':'Em comum','users'],['photos','Fotos','image']].map(t=>`<button class="ps-tab${_ps.tab===t[0]?' on':''}" role="tab" aria-selected="${_ps.tab===t[0]}" onclick="psTab('${t[0]}')">${icon(t[2],15,1.9)}<span>${t[1]}</span></button>`).join('')}
+  </div>
+  <div id="ps-body"></div>`;
+}
+function psTab(t){ _ps.tab=t; document.querySelectorAll('.ps-tab').forEach((b,i)=>{const on=['posts','about','friends','photos'][i]===t;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)}); loadTab(); }
+
+// Lista de seguidores (Ronda 117): o botão "seguidores" não fazia nada. Os seguidores são os do Bazar da pessoa.
+async function psShowFollowers(){
+  const id=_ps.id; if(!id) return;
+  openModal(`<div class="modal-hd"><h3>Seguidores</h3><button class="modal-x" onclick="closeModal()">${icon('close',18,2)}</button></div><div id="ps-fol-body"><div class="loading-state-lg"><span class="spinner spinner-dark"></span></div></div>`);
+  const body=()=>document.getElementById('ps-fol-body');
+  try{
+    const r=await api.get(`/users/${encodeURIComponent(id)}/followers`,{limit:50});
+    const list=r?.data?.followers||[];
+    if(!body()) return;
+    body().innerHTML=list.length?`<div style="display:flex;flex-direction:column;gap:4px;max-height:60vh;overflow-y:auto">${list.map(f=>`<button type="button" class="hm-row" style="text-align:left;width:100%" onclick="closeModal();go('pessoa.html',{id:'${esc(f.id)}'})"><span style="display:flex;align-items:center;gap:12px">${avatar(f.name,38,f.avatarUrl)}<b>${esc(f.name)}</b></span></button>`).join('')}</div>`:psEmpty('users','Ainda sem seguidores','Quando alguém seguir este perfil, aparece aqui.');
+  }catch(e){ if(body()) body().innerHTML=`<p style="color:var(--t3);padding:12px">${esc(apiErrorMessage(e))}</p>`; }
+}
+function psEmpty(ico,h,p){ return `<div class="empty"><div class="empty-ico">${icon(ico,28,1.6)}</div><h3>${h}</h3><p>${p}</p></div>`; }
+
+async function psLoadData(){
+  const enc=encodeURIComponent(_ps.id);
+  _ps.loaded=false; _ps.err=null; loadTab();
+  const pj=api.get(`/users/${enc}/posts`,{limit:40}).then(r=>{const d=r?.data||{};_ps.posts=d.posts||d.items||[];}).catch(e=>{_ps.err=e;_ps.posts=[];});
+  const fj=(_ps.own?api.get('/friends',{limit:50}):api.get(`/friends/mutual/${enc}`)).then(r=>{const d=r?.data||{};_ps.fr=d.items||d.users||d.friends||d.mutual||[];_ps.frTotal=psPick(d.count,d.total,_ps.fr.length);}).catch(()=>{_ps.fr=[];_ps.frTotal=0;});
+  await Promise.all([pj,fj]);
+  _ps.photos=(_ps.posts||[]).flatMap(p=>psImgs(p).map(x=>cldImg(x,1600)));
+  _ps.loaded=true; loadTab();
+}
+function psOpenImg(pi,ii){ const p=(_ps.posts||[])[pi]; if(p) openImageLightbox(psImgs(p).map(x=>cldImg(x,1600)),ii); }
+function psCoverMenu(){ const u=_ps.u; openPhotoMenu({kind:'cover',own:!!_ps.own,url:psPick(u.coverUrl,u.cover,u.coverImage)}); }
+function psAvMenu(){ const u=_ps.u; openPhotoMenu({kind:'avatar',own:!!_ps.own,url:userPhoto(u)||u.avatarUrl}); }
+function psChangeCover(){ changeCoverPhoto(u=>{ location.reload(); }); }
+function psOpenCover(){ const c=psPick(_ps.u.coverUrl,_ps.u.cover,_ps.u.coverImage); if(c) openImageLightbox([cldImg(c,1600)],0); }
+function psOpenPhoto(i){ openImageLightbox(_ps.photos,i); }
+function psDetRow(ico,html){ return `<div class="ps-det">${icon(ico,20,1.8)}<div>${html}</div></div>`; }
+const psWhere=u=>{ const c=[psPick(u.city),psPick(u.province,u.state),psPick(u.country)].filter(Boolean); return psPick(u.location,c.length?c.join(', '):null); };
+const psDate=(d,o)=>{ try{ return new Date(d).toLocaleDateString('pt-MZ',o); }catch(e){ return ''; } };
+const psAddRow=(ico,label)=>_ps.own?psDetRow(ico,`<button class="ps-add" onclick="openEditProfile()">+ ${label}</button>`):'';
+function psRole(u){ return u.role==='ADMIN'?'Administrador':u.role==='REVENDEDOR'?'Revendedor':u.bazar?'Vendedor':'Membro'; }
+function psBazarLink(u){ return u.bazar&&u.bazar.name?`<a href="#" onclick="event.preventDefault();go('bazar.html',{id:'${escJsAttr(u.bazar.slug||u.bazar.id)}'})">${esc(u.bazar.name)}</a>`:''; }
+function psRows(u,slim){
+  const rows=[];
+  const job=psPick(u.occupation,u.jobTitle,u.profession), co=psPick(u.company,u.workplace);
+  if(u.bazar&&!slim) rows.push(psDetRow('store',`Vendedor${psBazarLink(u)?` em <b>${psBazarLink(u)}</b>`:''}`));
+  if((job||co)&&!slim) rows.push(psDetRow('box',`${job?esc(job):'Trabalha'}${co?` em <b>${esc(co)}</b>`:''}`));
+  const edu=psPick(u.education,u.school,u.university); if(edu) rows.push(psDetRow('clipboard',`Estudou em <b>${esc(edu)}</b>`));
+  const w=psWhere(u); if(w){ if(!slim) rows.push(psDetRow('pin',`Vive em <b>${esc(w)}</b>`)); } else rows.push(psAddRow('pin','Adicionar localização'));
+  const nat=psPick(u.hometown,u.birthplace); if(nat) rows.push(psDetRow('home',`Natural de <b>${esc(nat)}</b>`));
+  const bd=psPick(u.birthDate,u.birthday,u.dateOfBirth); if(bd) rows.push(psDetRow('clock',`Nasceu a <b>${esc(psDate(bd,{day:'numeric',month:'long',year:'numeric'}))}</b>`));
+  const web=psPick(u.website,u.site); if(web){ const href=/^https?:/i.test(web)?web:'https://'+web; rows.push(psDetRow('link',`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(String(web).replace(/^https?:\/\//i,''))}</a>`)); }
+  if(u.createdAt) rows.push(psDetRow('clock',`No Sokofy desde <b>${esc(psDate(u.createdAt,{month:'long',year:'numeric'}))}</b>`));
+  return rows.filter(Boolean);
+}
+function psDetails(){
+  const u=_ps.u;
+  const rows=psRows(u,true);
+  if(!rows.length) return '';
+  return `<div class="ps-box"><h3>Intro${_ps.own?`<button onclick="openEditProfile()">Editar</button>`:''}</h3>${rows.join('')}</div>`;
+}
+function psComposer(){
+  if(!_ps.own) return '';
+  const u=_ps.u;
+  return `<div class="ps-box"><div class="ps-comp">${avatar(u.name,40,userPhoto(u)||u.avatarUrl)}<button class="ps-comp-pill" onclick="go('anuncio.html')">Em que está a pensar, ${esc(psFirst())}?</button></div>
+    <div class="ps-comp-acts"><button onclick="go('anuncio.html')">${icon('image',18,2)} Foto</button><button onclick="go('newreels.html')">${icon('play',18,2)} Reel</button><button onclick="go('historia.html')">${icon('camera',18,2)} História</button></div></div>`;
+}
+function psFriendsBox(){
+  const fr=_ps.fr||[]; if(!fr.length) return '';
+  const total=_ps.frTotal||fr.length;
+  return `<div class="ps-box"><h3>${_ps.own?'Amigos':'Amigos em comum'}<button onclick="psTab('friends')">Ver todos</button></h3>
+    <div style="font-size:13px;color:var(--t3);margin:-6px 0 10px">${total} ${_ps.own?(total===1?'amigo':'amigos'):'em comum'}</div>
+    <div class="ps-fgrid">${fr.slice(0,6).map(p=>`<button onclick="go('pessoa.html',{id:'${escJsAttr(p.id)}'})"><div class="ps-fav">${avatar(p.name,110,p.avatarUrl)}</div><small>${esc(p.name)}</small></button>`).join('')}</div>
+    <button class="btn btn-ghost ps-btn-wide" onclick="psTab('friends')">Ver todos os amigos</button></div>`;
+}
+// Publicação no perfil pessoal: mesmo cartão do feed (cabeçalho, etiquetas, fundo colorido,
+// galeria, enquete, barra de reações, hashtags/menções coloridas) — uma só linguagem visual.
+function psPostHtml(p,i){
+  const u=_ps.u, ann=p.announcement||p, id=ann.id||p.id, tt='ANNOUNCEMENT', cardId=`ps-${tt}-${id}`;
+  const images=psImgs(ann);
+  const parsed=parseQuickTags(psPick(ann.text,ann.content,ann.caption,ann.body,ann.description)||'');
+  const caption=escWithMentions(parsed.text), long=caption.length>140;
+  const myR=psPick(p.myReaction,ann.myReaction), liked=myR===1;
+  const likeN=psPick(p.likeCount,ann.likeCount,p.reactionsCount,ann._count?.reactions,0)||0;
+  const shareN=psPick(p.shareCount,ann.shareCount,0)||0;
+  const comN=psPick(p.commentCount,ann.commentCount,p.commentsCount,ann._count?.comments,0)||0;
+  const own=!!_ps.own, bazId=(u.bazar&&u.bazar.id)||'';
+  const heart=`doubleTapLike(this,'${tt}','${id}',${liked})`;
+  const quick=`<button class="feed-quick-like" title="Gostei" onclick="event.stopPropagation();doubleTapLike(this.parentElement,'${tt}','${id}',${liked})">${icon('plus',18,2.6)}</button>`;
+  const prod=ann.product;
+  const buy=prod?`<div class="fc-buy-bar${images.length?'':' fc-buy-bar--inline'}" onclick="event.stopPropagation()"><span class="fc-buy-price">${fmtMT(prod.price)}</span><button type="button" class="fc-buy-btn" onclick="event.stopPropagation();go('product.html',{id:'${escJsAttr(prod.slug||prod.id)}'})">${icon('cart',20,2.4)}<span>Comprar</span></button></div>`:'';
+  let media='';
+  if(images.length) media=`<div class="fc-carousel u-relative" data-heart-host="${cardId}" ondblclick="${heart}">${carouselHtml(images,'',images,cardId)}${quick}${buy}</div>`;
+  else if(ann.backgroundId) media=`<div class="u-relative" data-heart-host="${cardId}" ondblclick="${heart}">${postBgCardHtml(ann.backgroundId,parsed.text)}${quick}</div>`;
+  else if(ann.poll) media=pollHtml(ann.poll,cardId);
+  const showCaption=caption&&!(ann.backgroundId&&!images.length);
+  const menu=(own&&bazId)?feedKebabBtnHtml(tt,id,bazId):'';
+  return `<div class="card feed-card anim-item" id="${cardId}" style="padding:0;overflow:hidden">
+    <div class="fc-post-header" style="display:flex;align-items:center;gap:10px;padding:12px 14px">
+      <span style="display:flex;cursor:pointer" onclick="psTab('posts');window.scrollTo({top:0,behavior:'smooth'})">${avatar(u.name,38,userPhoto(u)||u.avatarUrl)}</span>
+      <div class="u-flex1-min0"><div style="display:flex;align-items:center;gap:5px"><strong class="fc-name">${esc(u.name)}</strong></div>
+        <div style="font-size:11px;color:var(--t4);display:flex;align-items:center;gap:6px;margin-top:2px"><span class="fc-type-tag fc-type-tag--post">Publicação</span><span class="fc-dot">·</span><span>${p.createdAt||ann.createdAt?timeAgo(p.createdAt||ann.createdAt):''}</span></div></div>
+      ${menu}
+    </div>
+    ${quickTagBadgesHtml(parsed.tags)}
+    ${media}
+    ${(!images.length&&prod)?buyBarUnderHtml(prod):''}
+    ${feedReactionBar(cardId,tt,id,myR,likeN,shareN,comN,own,false,ann.isFavorite)}
+    <div class="fc-caption-block" style="padding:2px 14px 2px">
+      ${showCaption?`<p id="${cardId}-caption" class="fc-caption${long?' truncated':''}" style="font-size:14px;color:var(--t2);white-space:pre-wrap;margin:0">${caption}</p>${long?`<button class="fc-caption-more" onclick="toggleCaption(this)">Ver mais</button>`:''}`:''}
+    </div>
+    <div id="${cardId}-preview" style="padding:6px 14px 4px;display:flex;flex-direction:column;gap:3px"></div>
+  </div>`;
+}
+function psFrFilter(q){
+  q=String(q||'').trim().toLowerCase();
+  const list=document.getElementById('ps-frlist'); if(!list) return;
+  const items=(_ps.fr||[]).filter(p=>!q||((p.name||'')+' '+(p.username||'')).toLowerCase().includes(q));
+  list.innerHTML=items.length?items.map(p=>`<div class="ps-fr" role="link" tabindex="0" onclick="go('pessoa.html',{id:'${escJsAttr(p.id)}'})">${avatar(p.name,52,p.avatarUrl)}<div style="min-width:0"><b>${esc(p.name)}</b>${p.username?`<small>@${esc(p.username)}</small>`:''}</div></div>`).join(''):`<p style="text-align:center;color:var(--t3);padding:22px 0;font-size:14px">Ninguém encontrado.</p>`;
+}
+function loadTab(){
+  const body=document.getElementById('ps-body'), u=_ps.u; if(!body) return;
+  if(_ps.tab==='about'){
+    const lnk=psBazarLink(u);
+    const overview=psRows(u).join('');
+    const basic=[psDetRow('user',`<b>${esc(u.name)}</b><br><small style="color:var(--t3)">@${esc(u.username||'—')}</small>`),
+      u.bio?psDetRow('clipboard',esc(u.bio)):psAddRow('clipboard','Adicionar apresentação'),
+      psDetRow(u.bazar?'store':'users',`Conta de <b>${psRole(u)}</b>${lnk?` · ${lnk}`:''}`),
+      (u.verified||u.isVerified)?psDetRow('check','Conta verificada'):'',
+      u.isPremium?psDetRow('star','Membro <b>Premium</b>'):''].join('');
+    const contact=_ps.own?[u.email?psDetRow('envelope',esc(u.email)):'',u.phone?psDetRow('chat',esc(u.phone)):psAddRow('chat','Adicionar telefone')].join(''):'';
+    body.innerHTML=`<div class="ps-box"><h3>Visão geral${_ps.own?`<button onclick="openEditProfile()">Editar</button>`:''}</h3>${overview}</div>
+      <div class="ps-box"><h3>Informação básica</h3>${basic}</div>${contact?`<div class="ps-box"><h3>Contacto <small style="font:500 12px var(--f-body);color:var(--t4)">só tu vês</small></h3>${contact}</div>`:''}`;
+    return;
+  }
+  if(!_ps.loaded){ body.innerHTML='<div class="ps-box"><div class="skel" style="height:120px;border-radius:14px"></div></div><div class="ps-box"><div class="skel" style="height:160px;border-radius:14px"></div></div>'; return; }
+  if(_ps.tab==='friends'){
+    const fr=_ps.fr||[];
+    body.innerHTML=fr.length?`<div class="ps-box"><h3>${_ps.own?'Amigos':'Amigos em comum'} <small style="font:600 13px var(--f-body);color:var(--t3)">${_ps.frTotal||fr.length}</small></h3><input class="ps-frfind" type="search" placeholder="Procurar amigos" aria-label="Procurar amigos" oninput="psFrFilter(this.value)" autocomplete="off"><div id="ps-frlist"></div>${_ps.own?`<button class="btn btn-ghost ps-btn-wide" onclick="go('amigos.html',{tab:'descobrir'})">Encontrar mais pessoas</button>`:''}</div>`
+      :`<div class="ps-box">${psEmpty('users',_ps.own?'Ainda sem amigos':'Sem amigos em comum',_ps.own?'Adicione pessoas para as ver aqui.':'Quando tiverem amigos em comum, aparecem aqui.')}${_ps.own?`<button class="btn btn-primary ps-btn-wide" onclick="go('amigos.html',{tab:'descobrir'})">Encontrar pessoas</button>`:''}</div>`;
+    if(fr.length) psFrFilter('');
+    return;
+  }
+  if(_ps.err&&!(_ps.posts||[]).length){ body.innerHTML=`<div class="empty"><h3>Não foi possível carregar</h3><p>${esc(apiErrorMessage(_ps.err))}</p><button class="btn btn-primary btn-sm u-mt-16" onclick="psLoadData()">Tentar novamente</button></div>`; return; }
+  if(_ps.tab==='photos'){
+    const ph=_ps.photos||[];
+    body.innerHTML=ph.length?`<div class="ps-photos">${ph.map((x,i)=>`<button type="button" onclick="psOpenPhoto(${i})" aria-label="Abrir foto ${i+1}"><img loading="lazy" decoding="async" src="${esc(x.replace(/\/w_1600/,'/w_400'))}" alt=""></button>`).join('')}</div>`
+      :`<div class="ps-box">${psEmpty('image',_ps.own?'Ainda sem fotos':'Sem fotos',_ps.own?'As fotos que publicar aparecem aqui.':'Esta pessoa ainda não publicou fotos.')}</div>`;
+    return;
+  }
+  const posts=_ps.posts||[];
+  body.innerHTML=psComposer()+psDetails()+psFriendsBox()+(posts.length?`<div class="ps-list">${posts.map(psPostHtml).join('')}</div>`:`<div class="ps-box">${psEmpty('edit',_ps.own?'Ainda sem publicações':'Sem publicações',_ps.own?'O que publicar aparece aqui, no seu perfil pessoal.':'Esta pessoa ainda não publicou nada.')}</div>`);
+}
+async function psSetRel(rel,msg){ _ps.rel=rel; document.querySelector('.ps-acts').innerHTML=psActions(); if(msg) toast(msg,'ok'); }
+async function psAdd(){ try{ await api.post(`/friends/request/${_ps.id}`,{}); psSetRel({status:'REQUEST_SENT'},'Pedido enviado.'); }catch(e){ toast(apiErrorMessage(e),'warn'); } }
+async function psAccept(){ try{ await api.post(`/friends/${_ps.rel.friendshipId}/accept`,{}); psSetRel({status:'FRIENDS'},'Pedido aceite.'); }catch(e){ toast(apiErrorMessage(e),'warn'); } }
+function psSend(){ if(window.Wallet&&_ps.u) Wallet.openTransfer({id:_ps.u.id,name:_ps.u.name,username:_ps.u.username,avatarUrl:userPhoto(_ps.u)||_ps.u.avatarUrl}); }
+async function psUnfriend(ask){
+  if(ask&&!await confirmDialog(`Remover ${_ps.u.name} dos seus amigos?`,{title:'Remover amigo',confirmLabel:'Remover'})) return;
+  try{ await api.delete(`/friends/with/${_ps.id}`); psSetRel({status:'NONE'}); }catch(e){ toast(apiErrorMessage(e),'warn'); } }
+async function psMessage(){ try{ const r=await api.get(`/chat/with/${_ps.id}`); go('chat.html',{with:_ps.id,chatId:r?.data?.chat?.id||''}); }catch(e){ toast(apiErrorMessage(e),'warn'); } }
+function psShare(){ const url=window.BZ_PUBLIC_ORIGIN+'/pessoa.html?id='+encodeURIComponent(_ps.id); openShareSheet('TEXT', null, { title:_ps.u.name, url, allowRepost:false }); }
+
+// ─── Editar o próprio perfil (veio do antigo profile.html) ───────────────
+function infoRow(ico,lbl,val){
+  return `<div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--surf3);border-radius:var(--r);border:1px solid var(--brd)">
+    <span style="width:36px;height:36px;border-radius:10px;background:var(--b-50);color:var(--b-600);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px">${ico}</span>
+    <div><div style="font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;font-weight:700">${lbl}</div><div style="font-weight:700;font-size:14px;color:var(--text)">${esc(val||'Não indicado')}</div></div>
+  </div>`;
+}
+function openAccountInfoModal(u){
+  openModal(`<div class="modal-hd"><h3>Informações da conta</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      ${infoRow(icon('user',16),'Nome',u.name)}
+      ${infoRow(icon('envelope',16),'Email',u.email)}
+      ${u.phone?infoRow(icon('chat',16),'Telefone',u.phone):''}
+      ${u.location?infoRow(icon('pin',16),'Localização',u.location):''}
+      ${infoRow(icon('clock',16),'Membro desde',fmtDate(u.createdAt))}
+    </div>`);
+}
+function openEditProfile(){
+  const u=Session.user;
+  openModal(`<div class="modal-hd"><h3>Editar perfil</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <div class="fg"><label>Nome</label><input id="ep-name" autocomplete="name" value="${esc(u.name)}" placeholder="O seu nome"></div>
+    <div class="fg"><label>Sobre mim</label><textarea id="ep-bio" rows="3" maxlength="240" placeholder="Fale um pouco sobre si...">${esc(u.bio||'')}</textarea><div class="field-counter" id="ep-bio-count">${(u.bio||'').length}/240</div></div>
+    <div class="fg"><label>Telefone</label><input id="ep-phone" type="tel" inputmode="tel" autocomplete="tel" value="${esc(u.phone||'')}" placeholder="+258 8X XXX XXXX"></div>
+    <div class="fg"><label>Localização</label><input id="ep-loc" value="${esc(u.location||'')}" placeholder="Ex: Maputo, Moçambique"></div>
+    <div class="u-flex-g9">
+      <button class="btn btn-primary u-flex1" onclick="saveProfile()">${icon('check',15,2.4)} Guardar</button>
+      <button class="btn btn-ghost" onclick="closeModal()">Cancelar</button>
+    </div>
+    <div class="u-flex-g9" style="margin-top:10px">
+      <button class="btn btn-soft btn-sm u-flex1" onclick="closeModal();openAccountInfoModal(Session.user)">Informações da conta</button>
+      <button class="btn btn-soft btn-sm u-flex1" onclick="closeModal();openPickupAddressModal(Session.user)">Endereço de levantamento</button>
+    </div>`);
+  const bioEl=document.getElementById('ep-bio'), bioCount=document.getElementById('ep-bio-count');
+  bioEl?.addEventListener('input',()=>{
+    const len=bioEl.value.length;
+    bioCount.textContent=`${len}/240`;
+    bioCount.classList.toggle('field-counter--near', len>=200&&len<240);
+    bioCount.classList.toggle('field-counter--full', len>=240);
+  });
+}
+async function saveProfile(){
+  const name=document.getElementById('ep-name').value.trim();
+  const bio=document.getElementById('ep-bio').value.trim();
+  const phone=document.getElementById('ep-phone').value.trim();
+  const location=document.getElementById('ep-loc').value.trim();
+  if(!name){toast('O nome é obrigatório.','warn');return;}
+  if(phone && phone.replace(/\D/g,'').length<9){toast('Indique um telefone válido (9 dígitos, ex.: 84 123 4567).','warn');return;}
+  const btn=document.querySelector('#modal-root .btn-primary');setLoading(btn,true);
+  try{ await api.put('/users/me',{name,bio,phone,location}); closeModal(); toast('Perfil actualizado.'); Bazares.pageTimeout.set(()=>window.location.reload(),700); }
+  catch(e){setLoading(btn,false);toast(apiErrorMessage(e),'err');}
+}
+function openPickupAddressModal(u){
+  openModal(`<div class="modal-hd"><h3>Endereço de levantamento</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
+    <p style="font-size:13px;color:var(--t3);margin-bottom:14px">Usado para entregas e para os compradores saberem onde levantar as suas encomendas.</p>
+    <div class="fg"><label>Endereço</label><input id="pa-addr" value="${esc(u.location||'')}" placeholder="Ex: Maputo, Malanga, Av. Julius Nyerere"></div>
+    <div class="u-flex-g9">
+      <button class="btn btn-primary u-flex1" onclick="savePickupAddress()">Guardar</button>
+      <button class="btn btn-ghost" onclick="closeModal()">Cancelar</button>
+    </div>`);
+}
+async function savePickupAddress(){
+  const location=document.getElementById('pa-addr').value.trim();
+  if(!location){toast('Indique um endereço.','warn');return;}
+  const btn=document.querySelector('#modal-root .btn-primary');setLoading(btn,true);
+  try{ await api.put('/users/me',{location}); closeModal(); toast('Endereço actualizado.'); Bazares.pageTimeout.set(()=>window.location.reload(),700); }
+  catch(e){setLoading(btn,false);toast(apiErrorMessage(e),'err');}
+}
+async function pfComplete(user){
+  const slot = document.getElementById('pf-complete-slot'); if (!slot) return;
+  let addrs = null;
+  try { addrs = (await Bazares.Endpoints.addresses.list())?.data?.addresses || []; } catch (e) {}
+  const items = [
+    { ok: !!user.avatarUrl, l: 'Adicionar foto de perfil', go: () => openEditProfile() },
+    { ok: !!(user.bio && String(user.bio).trim()), l: 'Escrever uma breve apresentação', go: () => openEditProfile() },
+    { ok: !!user.phone, l: 'Indicar o seu telefone', go: () => openEditProfile() },
+    { ok: !!user.location, l: 'Indicar a sua localização', go: () => openEditProfile() },
+    ...(addrs ? [{ ok: addrs.length > 0, l: 'Guardar uma morada de entrega', go: () => goMais('addr') }] : []),
+    { ok: !!user.bazar, l: 'Criar o seu Bazar e vender', go: () => go('my-bazar.html') }
+  ];
+  const done = items.filter(i => i.ok).length, pct = Math.round(done / items.length * 100);
+  if (done === items.length) { slot.innerHTML = ''; return; }
+  window._pfcItems = items.filter(i => !i.ok);
+  slot.innerHTML = `<div class="card pfc"><div class="pfc-top"><div class="pfc-ring" style="--p:${pct}"><span>${pct}%</span></div><div><b>Complete o seu perfil</b><small>${done} de ${items.length} passos concluídos</small></div></div>
+    <div class="pfc-list">${window._pfcItems.slice(0, 3).map((i, k) => `<button type="button" class="pfc-item" onclick="_pfcItems[${k}].go()"><span class="pfc-dot"></span>${esc(i.l)}<em>Fazer</em></button>`).join('')}</div></div>`;
+}
+// Entrada vinda do menu / atalhos: ?edit=1 (perfil) · info (dados da conta) · addr (endereço)
+function psOwnExtras(me){
+  const root=document.getElementById('ps-root'); if(!root) return;
+  let slot=document.getElementById('pf-complete-slot');
+  if(!slot){ slot=document.createElement('div'); slot.id='pf-complete-slot'; const first=root.querySelector('.ps-box'); if(first) first.parentNode.insertBefore(slot,first); else root.appendChild(slot); }
+  try{ pfComplete(Session.user||me); }catch(e){}
+  const ed=getParam('edit');
+  if(ed) setTimeout(()=>{ try{ ed==='info'?openAccountInfoModal(Session.user||me):ed==='addr'?openPickupAddressModal(Session.user||me):openEditProfile(); }catch(e){} },250);
+}
+</script>
+</body>
+</html>

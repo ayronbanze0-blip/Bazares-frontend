@@ -2,48 +2,51 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
 <meta name="theme-color" content="#000000">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Reels — Bazares</title>
+<title>Reels — Sokofy</title>
 <meta name="robots" content="index, follow">
-<meta name="description" content="Vê Reels de produtos e lojas do Bazares: descobre novidades e ofertas em formato de vídeo curto.">
+<meta name="description" content="Veja Reels de produtos e lojas do Sokofy: descobre novidades e ofertas em formato de vídeo curto.">
 <link rel="canonical" href="https://bazares.pages.dev/reels.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Reels — Bazares">
-<meta property="og:description" content="Vê Reels de produtos e lojas do Bazares: descobre novidades e ofertas em formato de vídeo curto.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Reels — Sokofy">
+<meta property="og:description" content="Veja Reels de produtos e lojas do Sokofy: descobre novidades e ofertas em formato de vídeo curto.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/reels.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Reels — Bazares">
-<meta name="twitter:description" content="Vê Reels de produtos e lojas do Bazares: descobre novidades e ofertas em formato de vídeo curto.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Reels — Sokofy">
+<meta name="twitter:description" content="Veja Reels de produtos e lojas do Sokofy: descobre novidades e ofertas em formato de vídeo curto.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://bazares.pages.dev/index.html"}, {"@type": "ListItem", "position": 2, "name": "Reels", "item": "https://bazares.pages.dev/reels.html"}]}</script>
 </head>
 <body>
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body" style="padding:0 !important;max-width:none;margin:0"></div></main>
+<main id="main"><h1 class="sr-only">Reels</h1><div id="view" class="pg-body hm" style="padding:0 !important;max-width:none;margin:0"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _reelPage = 1;
 let _reelMeta = {};
+let _reelDone = false; // sem mais páginas — evita pedir de novo a cada deslize quando a lista acabou ou veio vazia
 let _reelLoading = false;
 let _reelItems = [];
 let _reelIndex = 0;
@@ -53,6 +56,34 @@ let _reelScope = 'foryou'; // 'foryou' | 'following'
 
 initPage({ active:'reels.html', onReady: async(user) => {
   document.body.classList.add('reels-fullscreen');
+  // Sem isto, `reels-fullscreen` (que no CSS tem `overflow:hidden` no
+  // body, esconde o topbar, tira a margem do sidebar, etc.) ficava
+  // preso para sempre ao sair desta página — o router só troca #main,
+  // nunca limpa classes que a própria página tenha posto no body. Uma
+  // vez visitado o Reels, a app INTEIRA ficava com o scroll bloqueado
+  // a partir daí, em qualquer página. 'bz:spa-leave' dispara mesmo
+  // antes de qualquer navegação (avançar ou "voltar"), tal como já
+  // usa newreels.html para a sua própria limpeza.
+  // Ao SAIR: tira a classe e os listeners. Ao VOLTAR (página guardada em cache pelo router):
+  // `bz:page-thaw` repõe-os. Os handlers são sempre os mesmos (window.__reelLeave/__reelThaw) para
+  // nunca acumular duplicados, e já NÃO são `once` — antes, na segunda saída, nada era limpo.
+  if (window.__reelLeave) document.removeEventListener('bz:spa-leave', window.__reelLeave);
+  if (window.__reelThaw) document.removeEventListener('bz:page-thaw', window.__reelThaw);
+  window.__reelLeave = () => {
+    if (!document.getElementById('reel-scroll')) return;       // outra página já tomou conta
+    document.body.classList.remove('reels-fullscreen');
+    window.removeEventListener('resize', _reelOnResize);
+    document.removeEventListener('keydown', _reelOnKeydown);
+  };
+  window.__reelThaw = (e) => {
+    if (!e.detail || e.detail.file !== 'reels.html') return;
+    document.body.classList.add('reels-fullscreen');
+    window.removeEventListener('resize', _reelOnResize); window.addEventListener('resize', _reelOnResize);
+    document.removeEventListener('keydown', _reelOnKeydown); document.addEventListener('keydown', _reelOnKeydown);
+    _reelOnResize();
+  };
+  document.addEventListener('bz:spa-leave', window.__reelLeave);
+  document.addEventListener('bz:page-thaw', window.__reelThaw);
   if(user) mountBottomNav('home', user.role, 0);
 
   const view = document.getElementById('view');
@@ -60,10 +91,11 @@ initPage({ active:'reels.html', onReady: async(user) => {
     <div class="reel-topbar">
       <button class="reel-back-btn" onclick="history.length>1?history.back():go('home.html')" aria-label="Voltar"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 19"/></svg></button>
       <div class="reel-tabs">
-        <button class="reel-tab-btn active" id="reel-tab-foryou" onclick="switchReelScope('foryou')">Para ti</button>
+        <button class="reel-tab-btn active" id="reel-tab-foryou" onclick="switchReelScope('foryou')">Para si</button>
         <button class="reel-tab-btn" id="reel-tab-following" onclick="switchReelScope('following')">A seguir</button>
       </div>
-      ${user?.role==='SELLER'?`<button class="reel-back-btn" onclick="go('newreels.html')" aria-label="Criar Reel">${icon('plus',20,2.2)}</button>`:`<span style="width:38px"></span>`}
+      ${user?`<button class="reel-back-btn" onclick="go('newreels.html')" aria-label="Criar Reel">${icon('plus',20,2.2)}</button>`:''}
+      <button class="reel-back-btn" onclick="openPageMenu()" aria-label="Mais opções"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><circle cx="12" cy="5" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="12" cy="19" r="1.9"/></svg></button>
     </div>
     <div class="reel-scroll" id="reel-scroll">
       <div class="reel-track" id="reel-track"><div style="height:100%;width:100%;display:flex;align-items:center;justify-content:center"><span class="spinner"></span></div></div>
@@ -84,88 +116,85 @@ initPage({ active:'reels.html', onReady: async(user) => {
 // exactamente UM reel — mesmo com um "fling" rápido ou um trackpad que
 // dispare dezenas de eventos wheel numa única passagem de dedo.
 function initReelPaging(){
+  // Scroll NATIVO com snap (como o TikTok): corre no compositor, fora da thread principal — é o que
+  // garante a fluidez. `scroll-snap-stop:always` impede que um fling salte vários reels de uma vez.
   const scroll = document.getElementById('reel-scroll');
-  const track = document.getElementById('reel-track');
   _reelViewportH = scroll.clientHeight;
-  window.addEventListener('resize', ()=>{ _reelViewportH = scroll.clientHeight; setReelIndex(_reelIndex, false); });
-
-  let startY = 0, dragY = 0, dragging = false;
-
-  scroll.addEventListener('touchstart', e=>{
-    if(e.touches.length!==1) return;
-    if(e.target.closest('.reel-progress')) return; // arrastar a barra de progresso não deve mexer no reel
-    startY = e.touches[0].clientY; dragY = 0; dragging = true;
-    track.classList.add('dragging');
-  }, { passive:true });
-
-  scroll.addEventListener('touchmove', e=>{
-    if(!dragging) return;
-    dragY = e.touches[0].clientY - startY;
-    // Resistência elástica nas pontas (primeiro/último reel)
-    const atStart = _reelIndex===0 && dragY>0;
-    const atEnd = _reelIndex>=_reelItems.length-1 && dragY<0;
-    const eff = (atStart||atEnd) ? dragY*0.35 : dragY;
-    track.style.transform = `translateY(${-_reelIndex*_reelViewportH + eff}px)`;
-  }, { passive:true });
-
-  scroll.addEventListener('touchend', ()=>{
-    if(!dragging) return;
-    dragging = false;
-    track.classList.remove('dragging');
-    const threshold = _reelViewportH * 0.16;
-    if(dragY <= -threshold) advanceReel(1);
-    else if(dragY >= threshold) advanceReel(-1);
-    // Arrasto pequeno a mais para mudar de reel — só reencaixa a
-    // posição, sem tocar na reprodução do vídeo (senão um simples
-    // toque para pausar era anulado por isto logo a seguir, dando
-    // o efeito de "reinicia e pára outra vez" ao fim de um instante).
-    else snapReelPosition();
-  });
-
-  // Trackpad/roda do rato (desktop) — um "lock" temporário evita que
-  // uma única passagem de dois dedos, que dispara vários eventos wheel,
-  // avance mais do que um reel de cada vez.
-  scroll.addEventListener('wheel', e=>{
-    e.preventDefault();
-    if(_reelLocked) return;
-    if(Math.abs(e.deltaY) < 12) return;
-    advanceReel(e.deltaY > 0 ? 1 : -1);
-  }, { passive:false });
-
-  // Setas do teclado — bónus de acessibilidade em desktop
-  document.addEventListener('keydown', e=>{
-    if(!document.body.classList.contains('reels-fullscreen')) return;
-    if(e.key==='ArrowDown'){ e.preventDefault(); advanceReel(1); }
-    else if(e.key==='ArrowUp'){ e.preventDefault(); advanceReel(-1); }
-  });
+  window.addEventListener('resize', _reelOnResize);
+  document.addEventListener('keydown', _reelOnKeydown);
+  if(_reelIO) _reelIO.disconnect();
+  _reelIO = new IntersectionObserver(entries=>{
+    for(const en of entries){
+      if(!en.isIntersecting || en.intersectionRatio < 0.6) continue; // reel dominante (≥60%): arranca já, como o TikTok, sem esperar pelo fim do snap (o peso que causava soluços — animação reelPeek — foi removido)
+      const i = Array.prototype.indexOf.call(en.target.parentNode.children, en.target);
+      if(i >= 0 && i !== _reelIndex) _reelActivate(i);
+    }
+  }, { root: scroll, threshold: [0.6] });
+}
+let _reelIO = null;
+// Regista na observação os slides novos (chamado depois de cada inserção)
+function _reelObserve(){
+  const kids = document.getElementById('reel-track')?.children;
+  if(!kids || !_reelIO) return;
+  for(let i=0;i<kids.length;i++){
+    const el = kids[i];
+    if(el.classList && el.classList.contains('reel-slide') && !el._reelObs){ el._reelObs = 1; _reelIO.observe(el); }
+  }
+  _reelPreloadPhotos(kids[_reelIndex]);   // o 1.º Reel (nunca passa por _reelActivate)
+}
+function _reelOnResize(){
+  const scroll = document.getElementById('reel-scroll');
+  if(!scroll) return;
+  _reelViewportH = scroll.clientHeight;
+  scroll.scrollTop = _reelIndex * _reelViewportH;
+}
+function _reelOnKeydown(e){
+  if(!document.body.classList.contains('reels-fullscreen')) return;
+  if(e.key==='ArrowDown'){ e.preventDefault(); advanceReel(1); }
+  else if(e.key==='ArrowUp'){ e.preventDefault(); advanceReel(-1); }
 }
 function advanceReel(dir){
   const next = _reelIndex + dir;
-  if(next < 0 || next > _reelItems.length-1) { setReelIndex(_reelIndex); return; }
-  _reelLocked = true;
-  setReelIndex(next);
-  setTimeout(()=>{ _reelLocked = false; }, 380);
-  if(next >= _reelItems.length - 2 && (!_reelMeta.pages || _reelMeta.page < _reelMeta.pages)){
-    loadReels(_reelPage+1);
+  if(next < 0 || next > _reelItems.length-1) return;
+  document.getElementById('reel-scroll')?.scrollTo({ top: next * _reelViewportH, behavior: 'smooth' });
+}
+// O reel visível mudou (o snap nativo assentou a ≥90%)
+let _reelMoreT = null;
+function _reelActivate(i){
+  const prev = _reelIndex;
+  _reelIndex = i;
+  _reelWindow(prev);
+  _reelPreloadPhotos(document.getElementById('reel-track')?.children[i]);
+  syncReelVideos('now');                                    // barato: pausa o antigo, toca o novo (já pré-carregado)
+  clearTimeout(_reelWarmT);
+  _reelWarmT = setTimeout(()=>syncReelVideos('warm'), 260); // pesado: só com o movimento parado
+  if(i >= _reelItems.length - 3 && !_reelDone && (!_reelMeta.pages || _reelMeta.page < _reelMeta.pages)){
+    clearTimeout(_reelMoreT);
+    _reelMoreT = setTimeout(()=>{ if(_reelIndex >= _reelItems.length - 3) loadReels(_reelPage+1); }, 350);
   }
 }
-function setReelIndex(i, animate){
-  const track = document.getElementById('reel-track');
-  if(!track) return;
-  _reelIndex = Math.max(0, Math.min(i, Math.max(_reelItems.length-1,0)));
-  if(animate===false) track.classList.add('dragging'); // sem transição, reposiciona logo
-  track.style.transform = `translateY(${-_reelIndex*_reelViewportH}px)`;
-  if(animate===false) requestAnimationFrame(()=>track.classList.remove('dragging'));
-  syncReelVideos();
+let _reelWarmT = null;
+// Só os reels perto do actual são renderizados (±2). Os restantes ficam sem pintura nem memória gráfica.
+function _reelWindow(prev){
+  const kids = document.getElementById('reel-track')?.children; if(!kids) return;
+  const cur = _reelIndex;
+  const lo = Math.max(0, Math.min(prev, cur) - 4), hi = Math.min(kids.length-1, Math.max(prev, cur) + 4);
+  for(let i=lo;i<=hi;i++) kids[i].classList.toggle('reel-far', Math.abs(i-cur) > 2);
 }
-// Só reencaixa visualmente o slide actual, sem chamar syncReelVideos()
-// — usado quando um arrasto não chega a mudar de reel (ver touchend
-// acima), para nunca reiniciar/retomar um vídeo que o utilizador
-// pode ter pausado de propósito com um toque.
-function snapReelPosition(){
-  const track = document.getElementById('reel-track');
-  if(!track) return;
-  track.style.transform = `translateY(${-_reelIndex*_reelViewportH}px)`;
+function _reelWindowAll(){
+  const kids = document.getElementById('reel-track')?.children; if(!kids) return;
+  for(let i=0;i<kids.length;i++) if(kids[i].classList) kids[i].classList.toggle('reel-far', Math.abs(i-_reelIndex) > 2);
+}
+// Posicionamento programático (início, mudança de separador, resize) — sem animação
+function setReelIndex(i){
+  const scroll = document.getElementById('reel-scroll');
+  if(!scroll) return;
+  const prev = _reelIndex;
+  _reelIndex = Math.max(0, Math.min(i, Math.max(_reelItems.length-1,0)));
+  scroll.scrollTop = _reelIndex * _reelViewportH;
+  _reelWindow(prev);
+  clearTimeout(_reelWarmT);
+  syncReelVideos();
 }
 // Som ligado por padrão — se o browser bloquear o autoplay com som,
 // cai para mudo automaticamente e sincroniza o ícone. Só o vídeo do
@@ -180,14 +209,37 @@ function snapReelPosition(){
 // descarregar 10 vídeos em simultâneo ao abrir os Reels (a causa
 // principal da lentidão/pesadelo reportado); ao sair dessa janela,
 // larga-se o "src" de novo para libertar memória/decoder.
-let _reelMuted = false;
-function syncReelVideos(){
-  document.querySelectorAll('#reel-track .reel-slide').forEach((slide,i)=>{
-    const v = slide.querySelector('video');
-    if(!v) return;
-    const dist = Math.abs(i - _reelIndex);
-    if(i === _reelIndex){
-      if(!v.src && v.dataset.src){ v.preload = 'auto'; v.src = v.dataset.src; v.load(); }
+let _reelMuted = (function(){ try{ return localStorage.getItem('bz_reel_muted')==='1'; }catch(e){ return false; } })();
+// Rede lenta / "Poupança de dados" → variante mais leve (720p, qualidade eco). Rede boa → a variante
+// 1080 pré-gerada (eager) no upload, que o Cloudinary já serve de cache.
+function _reelNetSlow(){
+  try{
+    if(typeof bzDataSaver === 'function' && bzDataSaver()) return true;
+    const c = navigator.connection;
+    return !!(c && (/(^|-)2g$|^3g$/.test(c.effectiveType||'') || (c.downlink && c.downlink < 1.5)));
+  }catch(_){ return false; }
+}
+function reelVideoSrc(url){
+  if(_reelNetSlow() && url && url.includes('res.cloudinary.com') && url.includes('/upload/'))
+    return url.replace('/upload/', '/upload/w_720,c_limit,q_auto:eco,f_auto/');
+  return cldVideo(url, 1080);
+}
+function _reelAttach(v, preload){
+  if(!v.dataset.src) return;
+  if(!v.src){ v.preload = preload; v.src = v.dataset.src; v.load(); }
+  else if(v.preload !== preload && preload === 'auto') v.preload = 'auto';
+}
+const _reelAttached = new Set();
+function syncReelVideos(phase){
+  const kids = document.getElementById('reel-track')?.children; if(!kids) return;
+  const slow = _reelNetSlow();
+  const vid = i => kids[i]?.querySelector?.('video');
+  const cur = _reelIndex;
+  if(phase !== 'warm'){
+    _reelAttached.forEach(i=>{ if(i !== cur){ const v = vid(i); if(v) v.pause(); } });
+    const v = vid(cur);
+    if(v){
+      _reelAttach(v, 'auto'); _reelAttached.add(cur);
       v.muted = _reelMuted;
       v.play().catch(()=>{
         if(!v.muted){
@@ -197,26 +249,42 @@ function syncReelVideos(){
           v.play().catch(()=>{});
         }
       });
-    } else {
-      v.pause();
-      v.currentTime = 0;
-      if(dist <= 1){
-        // vizinho imediato — pré-carregado, para a transição ficar
-        // instantânea. `preload="none"` no HTML bloqueia o carregamento
-        // mesmo depois de se atribuir o "src" (o browser só respeita o
-        // atributo, não o facto de agora já haver ficheiro para buscar)
-        // — sem isto o vídeo só começava a chegar quando o slide já
-        // estava visível, obrigando a 2-3 gestos até haver imagem.
-        // `v.load()` força o início do download desde já.
-        if(!v.src && v.dataset.src){ v.preload = 'auto'; v.src = v.dataset.src; v.load(); }
-      } else if(v.src){
-        v.removeAttribute('src'); v.preload = 'none'; v.load(); // fora da janela — larga o vídeo
-      }
     }
-  });
+  }
+  if(phase !== 'now'){
+    _reelAttached.forEach(i=>{
+      const v = vid(i);
+      if(!v){ _reelAttached.delete(i); return; }
+      if(i !== cur){
+        if(v.currentTime > 0.3) v.currentTime = 0;
+        kids[i].querySelector('.reel-media')?.classList.remove('reel-buffering');
+        if(Math.abs(i-cur) > 1){ v.removeAttribute('src'); v.preload = 'none'; v.load(); _reelAttached.delete(i); } // fora da janela — larga o vídeo
+      }
+    });
+    const nx = vid(cur+1), pv = vid(cur-1);
+    if(nx){ _reelAttach(nx, slow ? 'metadata' : 'auto'); _reelAttached.add(cur+1); }  // próximo: já descarrega (só em rede boa)
+    if(pv){ _reelAttach(pv, 'metadata'); _reelAttached.add(cur-1); }                  // anterior: só metadados
+  }
 }
+// Indicador de "a carregar" quando o vídeo atual encrava (eventos de media não fazem bubble → captura no document)
+if(!window._bzReelBufBound){
+  window._bzReelBufBound = true;
+  const on = (v, yes)=>{ v.closest('.reel-media')?.classList.toggle('reel-buffering', yes); };
+  const isReel = e => e.target && e.target.tagName==='VIDEO' && e.target.closest('#reel-track');
+  ['waiting','stalled'].forEach(ev=>document.addEventListener(ev, e=>{ if(isReel(e) && !e.target.paused) on(e.target,true); }, true));
+  ['playing','canplay','pause','ended','emptied'].forEach(ev=>document.addEventListener(ev, e=>{ if(isReel(e)) on(e.target,false); }, true));
+}
+// Pausa ao sair da app/separador (poupa dados e bateria) e retoma ao voltar
+if(!window._bzReelVisBound) document.addEventListener('visibilitychange', ()=>{
+  if(!document.getElementById('reel-track')) return;
+  const v = document.querySelectorAll('#reel-track .reel-slide')[_reelIndex]?.querySelector('video');
+  if(!v) return;
+  if(document.hidden) v.pause(); else if(!v.dataset.userPaused) v.play().catch(()=>{});
+});
+window._bzReelVisBound = true;
 function toggleReelMute(btn){
   _reelMuted = !_reelMuted;
+  try{ localStorage.setItem('bz_reel_muted', _reelMuted ? '1' : '0'); }catch(e){}
   document.querySelectorAll('#reel-track .reel-slide video').forEach((v,i)=>{
     if(i === _reelIndex) v.muted = _reelMuted;
   });
@@ -245,16 +313,114 @@ function handleReelTap(ev, el, targetType, targetId, liked){
     }, 260);
   }
 }
+// ─── Fotos de um Reel: só a visível (e a seguinte) têm `src` ───────
+// As outras esperam em `data-src`. Antes tinham `src` + loading="lazy" + display:none: um browser
+// nunca descarrega uma imagem escondida com lazy, por isso o indicador de carregamento ficava
+// eternamente em "A melhorar imagem…" por cima do Reel, como se esperasse um vídeo.
+function _reelLoadFrame(stage, i){
+  if(!stage || i < 0) return;
+  ['img.reel-fg','img.reel-bg'].forEach(sel=>{
+    const im = stage.querySelector(`${sel}[data-stage-i="${i}"]`);
+    if(im && im.dataset.src && !im.getAttribute('src')){ im.src = im.dataset.src; delete im.dataset.src; }
+  });
+}
+// Ao ficar activo um Reel de fotos: deixa a foto actual e a seguinte prontas
+function _reelPreloadPhotos(slideEl){
+  const stage = slideEl && slideEl.querySelector && slideEl.querySelector('.reel-photo-stage');
+  if(!stage) return;
+  const idx = parseInt(stage.dataset.idx || '0', 10);
+  _reelLoadFrame(stage, idx); _reelLoadFrame(stage, idx + 1);
+  _reelLayoutPhotos(stage, idx, 0, false);
+}
+// ─── Fotos de um Reel: o dedo ARRASTA a foto (como no TikTok) ────────
+// Todas as fotos ficam lado a lado numa pista horizontal (translateX em px). Enquanto o dedo se
+// move, a pista acompanha-o em tempo real; ao largar, desliza (com inércia) para a foto certa ou
+// volta atrás se o gesto foi curto. O deslize vertical continua a mudar de Reel.
+function _reelLayoutPhotos(stage, idx, dx, animate){
+  if(!stage) return;
+  const W = stage.clientWidth || 360;
+  stage.querySelectorAll('img[data-stage-i]').forEach(im=>{
+    const off = parseInt(im.dataset.stageI, 10) - idx;
+    im.style.display = '';
+    im.style.visibility = Math.abs(off) <= 1 ? '' : 'hidden';   // só a anterior/actual/seguinte são pintadas
+    im.style.transition = animate ? '' : 'none';
+    im.style.transform = `translate3d(${off * W + (dx || 0)}px,0,0)`;
+  });
+}
+function _reelSetPhotoDots(stage, idx){
+  stage.querySelectorAll('[data-dot-i]').forEach((d,i)=>{
+    d.style.width = (i===idx ? '16px' : '6px');
+    d.style.background = (i===idx ? '#fff' : 'rgba(255,255,255,.45)');
+  });
+}
+if(!window._bzReelSwipeBound){
+  window._bzReelSwipeBound = true;
+  let _sx = 0, _sy = 0, _st = 0, _stage = null, _mode = '', _dx = 0;
+  document.addEventListener('touchstart', e=>{
+    const s = e.target && e.target.closest ? e.target.closest('.reel-photo-stage') : null;
+    if(!s || !e.touches || e.touches.length !== 1 || s.querySelectorAll('img.reel-fg[data-stage-i]').length < 2){ _stage = null; return; }
+    _stage = s; _mode = ''; _dx = 0; _sx = e.touches[0].clientX; _sy = e.touches[0].clientY; _st = Date.now();
+  }, { passive:true });
+  document.addEventListener('touchmove', e=>{
+    if(!_stage || !e.touches || !e.touches[0]) return;
+    const dx = e.touches[0].clientX - _sx, dy = e.touches[0].clientY - _sy;
+    if(!_mode){
+      if(Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      _mode = (Math.abs(dx) > Math.abs(dy) * 1.2) ? 'h' : 'v';   // decide uma vez: horizontal = fotos, vertical = Reels
+    }
+    if(_mode !== 'h') return;
+    const total = _stage.querySelectorAll('img.reel-fg[data-stage-i]').length;
+    const idx = parseInt(_stage.dataset.idx || '0', 10);
+    // nas pontas a foto "resiste" (só acompanha 35% do dedo), como no TikTok
+    _dx = ((idx === 0 && dx > 0) || (idx === total - 1 && dx < 0)) ? dx * 0.35 : dx;
+    _reelLoadFrame(_stage, idx - 1); _reelLoadFrame(_stage, idx + 1);
+    _reelLayoutPhotos(_stage, idx, _dx, false);
+  }, { passive:true });
+  const end = ()=>{
+    if(!_stage) return;
+    const s = _stage, mode = _mode, dx = _dx; _stage = null;
+    if(mode !== 'h') return;
+    window._bzReelSwiped = Date.now();            // evita que o "clique" fantasma do toque troque outra vez
+    const W = s.clientWidth || 360, v = Math.abs(dx) / Math.max(1, Date.now() - _st);
+    const idx = parseInt(s.dataset.idx || '0', 10);
+    if(Math.abs(dx) > W * 0.2 || v > 0.45) cycleReelPhoto(s, dx < 0 ? 1 : -1);
+    else _reelLayoutPhotos(s, idx, 0, true);       // gesto curto: volta ao sítio
+  };
+  document.addEventListener('touchend', end, { passive:true });
+  document.addEventListener('touchcancel', end, { passive:true });
+}
+// ─── Reel de várias fotos: avançar/recuar dentro do próprio Reel ────
+// Chamado pelas zonas de toque esquerda/direita e pelo fim do arrasto — não mexe no scroll
+// vertical entre Reels, só desliza para a foto seguinte/anterior (já pré-renderizadas).
+function cycleReelPhoto(stage, dir){
+  if(!stage) return;
+  const frames = stage.querySelectorAll('img.reel-fg[data-stage-i]');
+  const total = frames.length;
+  if(total < 2) return;
+  let idx = parseInt(stage.dataset.idx || '0', 10) + dir;
+  idx = Math.max(0, Math.min(total - 1, idx)); // sem "wrap" — última foto pára na última
+  const changed = String(idx) !== (stage.dataset.idx || '0');
+  stage.dataset.idx = idx;
+  _reelLoadFrame(stage, idx); _reelLoadFrame(stage, idx + 1); _reelLoadFrame(stage, idx - 1);
+  _reelLayoutPhotos(stage, idx, 0, true);
+  // Se a foto escolhida ainda estiver a chegar, o indicador aparece nela (e só nela)
+  const fg = frames[idx]; if(fg && fg._bzl && fg._bzl.begin) fg._bzl.begin();
+  _reelSetPhotoDots(stage, idx);
+  if(changed && window.BazaresWeb && BazaresWeb.hapticLight){ try{ BazaresWeb.hapticLight(); }catch(_){} }
+}
+
 function toggleReelPlayback(mediaEl){
   const video = mediaEl.querySelector('video');
   if(!video) return; // slides de produto (imagem) não têm vídeo para pausar
   const cardId = mediaEl.dataset.heartHost;
   const iconEl = document.getElementById(`tap-icon-${cardId}`);
   if(video.paused){
+    delete video.dataset.userPaused;
     video.play().catch(()=>{});
     if(iconEl) iconEl.innerHTML = icon('play',26,2.2);
   } else {
     video.pause();
+    video.dataset.userPaused = '1';
     if(iconEl) iconEl.innerHTML = `<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>`;
   }
   if(iconEl){
@@ -323,12 +489,28 @@ function reelSlideHtml(p){
   const infoTarget = isReel
     ? (p.product ? `go('product.html',{id:'${escJsAttr(p.product.slug || p.product.id)}'})` : `go('bazar.html',{id:'${p.bazar?.id||''}'})`)
     : `go('product.html',{id:'${escJsAttr(p.slug || p.id)}'})`;
+  const reelImgs = isReel ? (p.images?.length ? p.images.map(im=>im.url) : (p.imageUrl ? [p.imageUrl] : [])) : [];
   const mediaHtml = isReel
-    ? `<video class="reel-fg" data-src="${esc(cldVideo(p.videoUrl,1080))}" poster="${esc(cldVideoPoster(p.videoUrl,640))}" playsinline loop preload="none"></video>
-       <button type="button" class="reel-mute-btn" onclick="event.stopPropagation();toggleReelMute(this)" aria-label="Som">${icon(_reelMuted?'volumeOff':'volumeOn',18,2)}</button>`
+    ? (p.videoUrl
+        ? `<video class="reel-fg" data-src="${esc(reelVideoSrc(p.videoUrl))}" poster="${esc(cldVideoPoster(p.videoUrl,480))}" playsinline webkit-playsinline loop preload="none" disablepictureinpicture disableremoteplayback></video>
+           <button type="button" class="reel-mute-btn" onclick="event.stopPropagation();toggleReelMute(this)" aria-label="Som">${icon(_reelMuted?'volumeOff':'volumeOn',18,2)}</button>`
+        : (reelImgs.length
+            ? `<div class="reel-photo-stage" data-idx="0">
+                 ${reelImgs.map((u,i)=>`
+                   <img decoding="async" class="reel-bg" data-stage-i="${i}" style="display:${i===0?'':'none'}" ${i===0?'src':'data-src'}="${esc(cldUrl(u,'w_640,e_blur:1200,q_auto:eco,f_auto,c_fill'))}" alt="" aria-hidden="true">
+                   <img decoding="async" class="reel-fg" data-stage-i="${i}" style="display:${i===0?'':'none'}" ${i===0?'src':'data-src'}="${esc(cldUrl(u,'w_1080,dpr_auto,q_auto:best,f_auto,c_limit'))}" alt="${esc(p.text||'')}"${i===0?' loading="lazy"':''}>`).join('')}
+                 ${reelImgs.length>1?`
+                   <div class="reel-photo-tapzones" style="position:absolute;inset:0;display:flex;z-index:2">
+                     <div style="flex:1" onclick="if(Date.now()-(window._bzReelSwiped||0)<450)return;cycleReelPhoto(this.closest('.reel-photo-stage'),-1)"></div>
+                     <div style="flex:1" onclick="if(Date.now()-(window._bzReelSwiped||0)<450)return;cycleReelPhoto(this.closest('.reel-photo-stage'),1)"></div>
+                   </div>
+                   <div class="reel-photo-dots" style="position:absolute;top:10px;left:0;right:0;display:flex;justify-content:center;gap:5px;z-index:3">${reelImgs.map((_,i)=>`<span data-dot-i="${i}" style="width:${i===0?'16px':'6px'};height:6px;border-radius:3px;background:${i===0?'#fff':'rgba(255,255,255,.45)'};transition:.15s"></span>`).join('')}</div>
+                 `:''}
+               </div>`
+            : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--g-400)">${icon('image',48,1.5)}</div>`))
     : (p.images?.[0]?.url
-        ? `<img class="reel-bg" src="${esc(cldUrl(p.images[0].url,'w_640,e_blur:1200,q_auto:eco,f_auto,c_fill'))}" alt="" loading="lazy" aria-hidden="true">
-           <img class="reel-fg" src="${esc(cldUrl(p.images[0].url,'w_1080,dpr_auto,q_auto:best,f_auto,c_limit'))}" alt="${esc(p.name)}" loading="lazy">`
+        ? `<img decoding="async" class="reel-bg" src="${esc(cldUrl(p.images[0].url,'w_640,e_blur:1200,q_auto:eco,f_auto,c_fill'))}" alt="" loading="lazy" aria-hidden="true">
+           <img decoding="async" class="reel-fg" src="${esc(cldUrl(p.images[0].url,'w_1080,dpr_auto,q_auto:best,f_auto,c_limit'))}" alt="${esc(p.name)}" loading="lazy">`
         : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--g-400)">${icon('image',48,1.5)}</div>`);
   const title = isReel ? (p.text || p.product?.name || '') : p.name;
   const priceLine = isReel
@@ -346,8 +528,8 @@ function reelSlideHtml(p){
     </div>
     <div class="reel-info" onclick="${infoTarget}">
       <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
-        ${storeAvatar(p.bazar?.name,30,bazarLogo(p.bazar))}
-        <strong style="font-size:13.5px">${esc(p.bazar?.name||'')}</strong>
+        <span data-fc-avatar="${p.bazar?.id||''}" data-fc-size="30" style="display:flex">${storeAvatar(p.bazar?.name,30,bazarLogo(p.bazar),false,bazarOwner(p.bazar,{...(p.seller||{}),id:(p.seller&&p.seller.id)||p.sellerId}))}</span>
+        <strong style="font-size:14px">${esc(p.bazar?.name||'')}</strong>
         ${(p.bazar?.id && p.bazar.id!==window._myBazarId) ? `
         <button type="button" class="btn ${p.bazar.isFollowing?'btn-follow-on':'btn-follow-off'} btn-xs" id="ff-${p.bazar.id}"
           onclick="event.stopPropagation();feedToggleFollow('${p.bazar.id}',this)"
@@ -362,7 +544,7 @@ function reelSlideHtml(p){
           ${icon('more',18,2)}
         </button>` : '')}
       </div>
-      <div style="font-size:14.5px;font-weight:700;margin-bottom:2px">${esc(title)}</div>
+      <div style="font-size:15px;font-weight:700;margin-bottom:2px">${esc(title)}</div>
       ${priceLine}
     </div>
     <div class="reel-actions">
@@ -370,12 +552,17 @@ function reelSlideHtml(p){
         onpointerdown="reactionPressStart(event,'${cardId}','${targetType}','${p.id}')" onpointerup="reactionPressEnd()" onpointerleave="reactionPressEnd()" onpointercancel="reactionPressEnd()"
         onclick="reactFeedTap(event,'${targetType}','${p.id}')">
         <span data-like-ico="${cardId}" style="display:inline-flex">${reactionIconSvg(p.myReaction||0,31)}</span>
-        <span data-like-count="${cardId}">${p.likeCount||0}</span>
+        <span data-like-count="${cardId}" onpointerdown="event.stopPropagation()" onclick="event.stopPropagation();openReactorsModal('${targetType}','${p.id}')">${p.likeCount||0}</span>
       </button>
+      ${p.allowComments===false ? `
+      <button class="reel-action-btn reel-action-btn--disabled" disabled title="O autor desligou os comentários">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="30" height="30">${ICONS.chat}</svg>
+        <span>0</span>
+      </button>` : `
       <button class="reel-action-btn" onclick="openCommentsModal('${targetType}','${p.id}',{isOwner:${p.bazar?.id===window._myBazarId}})" aria-label="Comentários">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="30" height="30">${ICONS.chat}</svg>
         <span>${p.commentCount||0}</span>
-      </button>
+      </button>`}
       <button class="reel-action-btn${faved?' faved':''}${(isReel && !p.product)?' reel-action-btn--disabled':''}" data-fav-btn="${cardId}"
         onclick="${(isReel && !p.product) ? `event.stopPropagation();toast('Este reel não tem produto associado para guardar','info')` : `toggleReelFavorite('${isReel ? (p.product?.id||'') : p.id}',this)`}">
         ${faved?`<svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="29" height="29">${ICONS.bookmark}</svg>`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="29" height="29">${ICONS.bookmark}</svg>`}
@@ -439,6 +626,7 @@ async function loadReels(page, pinnedReelId, pinnedBazarId){
   _reelLoading = true;
   const track = document.getElementById('reel-track');
   const scope = _reelScope;
+  if(page===1) _reelDone = false;
   try{
     // Se veio de um deep-link (Meu Feed → tocar num reel próprio), busca
     // esse reel específico primeiro e mostra-o já no topo, em vez de
@@ -461,6 +649,12 @@ async function loadReels(page, pinnedReelId, pinnedBazarId){
       api.get('/products', { sort: 'sales', page, limit: 10 }).catch(()=>null)
     ]);
     if(scope!==_reelScope) return; // trocou de separador enquanto isto carregava — descarta
+    if(!reelsRes && !productsRes){ // as duas chamadas falharam: é erro, não "lista vazia"
+      if(page===1 && !pinned) track.innerHTML = `<div style="height:100vh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px;gap:12px"><div>Não foi possível carregar. Verifique a ligação e tente outra vez.</div><button class="btn btn-ghost btn-sm" onclick="loadReels(1)" style="color:#fff;border-color:rgba(255,255,255,.4)">Tentar outra vez</button></div>`;
+      else if(typeof toast==='function') toast('Sem ligação — não foi possível carregar mais.','warn');
+      if(page===1 && !pinned) return;
+    }
+    const _rawCount = (reelsRes?.data?.reels || []).length + (productsRes?.data?.products || []).length;
     let reels = (reelsRes?.data?.reels || []).filter(r=>r.id!==_reelPinnedId).map(r => ({ ...r, _kind: 'reel' }));
     let products = (productsRes?.data?.products || []).map(p => ({ ...p, _kind: 'product' }));
     if(scope==='following'){
@@ -468,12 +662,13 @@ async function loadReels(page, pinnedReelId, pinnedBazarId){
       products = products.filter(p=>p.bazar?.isFollowing);
     }
     _reelMeta = reelsRes?.data?.meta || productsRes?.data?.meta || {};
+    _reelDone = !!(reelsRes||productsRes) && (_rawCount===0 || (_reelMeta.pages ? (_reelMeta.page||page) >= _reelMeta.pages : false));
     const items = (pinned ? [pinned] : []).concat(reels).concat(products); // reel apontado (se houver) primeiro, depois vídeos reais, depois produtos a preencher o resto
     if(page===1 && !items.length){
       track.innerHTML = scope==='following'
         ? `<div style="height:100vh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px;gap:12px">
-             <div>Ainda não vês nada aqui — segue lojas para veres os reels e produtos delas.</div>
-             <button class="btn btn-ghost btn-sm" onclick="switchReelScope('foryou')" style="color:#fff;border-color:rgba(255,255,255,.4)">Ver Para ti</button>
+             <div>Ainda não vê nada aqui — segue lojas para ver os reels e produtos delas.</div>
+             <button class="btn btn-ghost btn-sm" onclick="switchReelScope('foryou')" style="color:#fff;border-color:rgba(255,255,255,.4)">Ver Para si</button>
            </div>`
         : `<div style="height:100vh;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px">Ainda sem produtos para mostrar aqui.</div>`;
       return;
@@ -482,9 +677,11 @@ async function loadReels(page, pinnedReelId, pinnedBazarId){
     if(page===1) track.innerHTML = '';
     track.insertAdjacentHTML('beforeend', items.map(reelSlideHtml).join(''));
     initReelProgressBars(track);
+    hydrateBazarAvatars(items.map(p => p.bazar));
     _reelPage = page;
-    if(page===1) setReelIndex(0, false);
-    else syncReelVideos();
+    _reelObserve();
+    if(page===1){ _reelAttached.clear(); _reelIndex = 0; _reelWindowAll(); setReelIndex(0); }
+    else _reelWindowAll();
   }catch(e){
     if(page===1) track.innerHTML = `<div style="height:100vh;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px">Não foi possível carregar. <button class="btn btn-ghost btn-sm" onclick="loadReels(1)">Tentar de novo</button></div>`;
   } finally { _reelLoading = false; }

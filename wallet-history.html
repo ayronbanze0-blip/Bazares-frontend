@@ -2,109 +2,125 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Histórico da Carteira — Bazares</title>
+<title>Histórico da Carteira — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Histórico da Carteira no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Histórico da Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/wallet-history.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Histórico da Carteira — Bazares">
-<meta property="og:description" content="Histórico da Carteira no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Histórico da Carteira — Sokofy">
+<meta property="og:description" content="Histórico da Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/wallet-history.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Histórico da Carteira — Bazares">
-<meta name="twitter:description" content="Histórico da Carteira no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Histórico da Carteira — Sokofy">
+<meta name="twitter:description" content="Histórico da Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 </head>
 <body data-require-auth="1">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/wallet.js?v=1800200061"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _hPage = 1;
+const _F = { direction: '', type: '', from: '', to: '', q: '' };
+let _qTimer = null;
+let _per = '';
 
-initPage({ active:'wallet.html', requireAuth:true, onReady: async () => {
-  await renderShell();
+initPage({ active:'wallet.html', requireAuth:true, onReady: async (user) => {
+  Wallet.user = user;
+  Wallet.onChange = () => loadMovimentos(_hPage);
+  renderShell();
   await loadMovimentos(1);
 }});
 
-async function renderShell() {
+function renderShell() {
+  const types = [['', 'Todos os tipos'], ['CREDITO_DEPOSITO', 'Depósito'], ['DEBITO_LEVANTAMENTO', 'Levantamento'], ['TRANSFERENCIA_ENVIADA', 'Enviado'], ['TRANSFERENCIA_RECEBIDA', 'Recebido'], ['ESTORNO', 'Valor devolvido'], ['DEBITO_COMISSAO', 'Comissão paga'], ['CREDITO_COMISSAO', 'Comissão recebida'], ['AJUSTE_ADMIN', 'Ajuste']];
   document.getElementById('view').innerHTML = `
-    <div class="sh-row"><h2>Histórico da Carteira</h2><a href="wallet.html" style="font-size:12.5px;font-weight:600;color:var(--b-500)"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> Voltar à carteira</a></div>
-    <div id="hist-content"><div style="text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div></div>
+    <div class="hm-head hm-head--row"><div class="hm-head-main"><h1>Histórico da carteira</h1><p>Todos os movimentos, com filtros.</p></div><div class="hm-head-act"><a href="wallet.html" class="wl-link">${icon('undo', 14)} Voltar à carteira</a></div></div>
+    <div class="wl-chips">${[['', 'Tudo'], ['IN', 'Entradas'], ['OUT', 'Saídas']].map(([d, l]) => `<button class="wl-chip ${_F.direction === d ? 'on' : ''}" data-d="${d}" onclick="setF('direction','${d}')">${l}</button>`).join('')}</div>
+    <div class="wl-chips" id="wl-period" role="group" aria-label="Período">${[['hoje','Hoje'],['7d','7 dias'],['30d','30 dias'],['mes','Este mês']].map(([k,l]) => `<button class="wl-chip ${_per===k?'on':''}" data-p="${k}" aria-pressed="${_per===k}" onclick="setPeriod('${k}')">${l}</button>`).join('')}</div>
+    <div class="wl-filters">
+      <div class="fg wl-span"><input id="f-q" type="search" placeholder="Pesquisar na descrição" oninput="searchDebounced(this.value)"></div>
+      <div class="fg wl-span"><select id="f-type" onchange="setF('type', this.value)">${types.map(([v, l]) => `<option value="${v}">${l}</option>`).join('')}</select></div>
+      <div class="fg"><label for="f-from">De</label><input id="f-from" type="date" onchange="setF('from', this.value)"></div>
+      <div class="fg"><label for="f-to">Até</label><input id="f-to" type="date" onchange="setF('to', this.value)"></div>
+    </div>
+    <div class="wl-toolbar"><span class="wl-sub" id="hist-count"></span><span><button class="wl-link" onclick="clearF()">Limpar filtros</button> · <button class="wl-link" onclick="Wallet.exportCsv(curFilters())">Exportar CSV</button></span></div>
+    <div class="card" style="padding:4px 14px" id="hist-content"><div class="loading-state-lg"><span class="spinner spinner-dark"></span></div></div>
     <div id="hist-pagination"></div>`;
+}
+
+const curFilters = () => ({ direction: _F.direction, type: _F.type, from: _F.from, to: _F.to, q: _F.q });
+
+
+// Período rápido: preenche De/Até e recarrega. Tocar de novo no mesmo período limpa-o.
+function _iso(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+function setPeriod(k) {
+  const now = new Date(), from = new Date(now);
+  if (_per === k) { _per = ''; _F.from = ''; _F.to = ''; }
+  else {
+    _per = k;
+    if (k === '7d') from.setDate(from.getDate() - 6);
+    else if (k === '30d') from.setDate(from.getDate() - 29);
+    else if (k === 'mes') from.setDate(1);
+    _F.from = _iso(from); _F.to = _iso(now);
+  }
+  const f = document.getElementById('f-from'), t = document.getElementById('f-to');
+  if (f) f.value = _F.from; if (t) t.value = _F.to;
+  document.querySelectorAll('#wl-period .wl-chip').forEach(b => { const on = b.dataset.p === _per; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  loadMovimentos(1);
+}
+
+function setF(k, v) {
+  _F[k] = v;
+  if (k === 'from' || k === 'to') { _per = ''; document.querySelectorAll('#wl-period .wl-chip').forEach(b => { b.classList.remove('on'); b.setAttribute('aria-pressed', 'false'); }); }
+  if (k === 'direction') document.querySelectorAll('.wl-chips .wl-chip[data-d]').forEach(b => b.classList.toggle('on', b.dataset.d === v));
+  loadMovimentos(1);
+}
+function searchDebounced(v) { clearTimeout(_qTimer); _qTimer = setTimeout(() => setF('q', v.trim()), 400); }
+function clearF() {
+  Object.keys(_F).forEach(k => { _F[k] = ''; });
+  _per = '';
+  renderShell();
+  loadMovimentos(1);
 }
 
 async function loadMovimentos(page) {
   _hPage = page;
   const content = document.getElementById('hist-content');
-  content.innerHTML = `<div style="text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div>`;
+  content.style.opacity = '.5';
   try {
-    const res = await api.get('/wallet/me', { page, limit: 30 });
+    const res = await api.get('/wallet/me', { page, limit: 30, ...curFilters() });
     const { transactions, meta } = res.data;
-    content.innerHTML = `<div class="tbl-wrap"><table>
-      <thead><tr><th>Data</th><th>Descrição</th><th>Tipo</th><th>Valor</th><th>Saldo após</th></tr></thead>
-      <tbody>${transactions.length ? transactions.map(t => `<tr>
-        <td style="color:var(--t3);font-size:12px">${fmtDate(t.createdAt)}</td>
-        <td>${esc(t.description)}</td>
-        <td>${txTypeBadge(t.type)}</td>
-        <td style="font-weight:700;color:${isCreditType(t.type) ? 'var(--grn)' : 'var(--red)'}">${isCreditType(t.type) ? '+' : '−'}${fmtMT(t.amount)}</td>
-        <td style="color:var(--t3)">${fmtMT(t.balanceAfter)}</td>
-      </tr>`).join('') : `<tr><td colspan="5" style="text-align:center;color:var(--t4);padding:32px">Sem movimentos</td></tr>`}</tbody>
-    </table></div>`;
+    content.innerHTML = Wallet.txList(transactions, 'Sem movimentos com estes filtros.');
+    document.getElementById('hist-count').textContent = meta.total ? `${meta.total} movimento${meta.total > 1 ? 's' : ''}` : '';
     renderPagination('hist-pagination', meta, (p) => loadMovimentos(p));
   } catch (e) {
-    content.innerHTML = `<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>${esc(apiErrorMessage(e))}</h3></div>`;
+    content.innerHTML = errorStateHtml(apiErrorMessage(e), `loadMovimentos(${page})`);
   }
-}
-
-function isCreditType(type) {
-  return ['CREDITO_COMISSAO', 'AJUSTE_ADMIN'].includes(type);
-}
-function txTypeBadge(type) {
-  const map = {
-    DEBITO_COMISSAO: ['Comissão paga', 'b-red'], CREDITO_COMISSAO: ['Comissão recebida', 'b-grn'],
-    AJUSTE_ADMIN: ['Ajuste admin', 'b-gld']
-  };
-  const [label, cls] = map[type] || [type, 'b-blu'];
-  return `<span class="badge ${cls}">${label}</span>`;
+  content.style.opacity = '';
 }
 </script>
 </body></html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Admin — API — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<link rel="canonical" href="https://bazares.pages.dev/admin-api.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Admin — API — Sokofy">
+<meta property="og:description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/admin-api.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Admin — API — Sokofy">
+<meta name="twitter:description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript><link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+</head>
+<body data-require-auth="1" data-roles="ADMIN">
+<header id="topbar"></header>
+<div class="overlay" id="overlay"></div>
+<aside id="sidebar" class="closed"></aside>
+<main id="main">
+  <div class="pg-body hm">
+    <div class="hm-head"><h1 id="ea-title">API — Endpoints</h1><p>Catálogo dos endpoints do backend para consulta e teste.</p></div>
+    <input id="ea-q" class="input" type="search" placeholder="Procurar (ex.: coupons, /orders, DELETE)" autocomplete="off" style="margin-bottom:10px">
+    <div id="ea-groups" style="display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px"></div>
+    <div id="ea-list"></div>
+  </div>
+</main>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script>
+<script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-api.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
+<script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script>
+initPage({ active: 'admin-api.html', requireAuth: true, roles: ['ADMIN'], onReady: () => eaInit() });
+
+let eaGroup = '', eaOpen = null;
+const EA_COL = { GET: 'b-grn', POST: 'b-blu', PUT: 'b-gld', PATCH: 'b-gld', DELETE: 'b-red' };
+
+function eaInit() {
+  const E = Bazares.Endpoints;
+  document.getElementById('ea-title').textContent = `API — ${E.list.length} endpoints`;
+  const g = document.getElementById('ea-groups');
+  const count = {}; E.list.forEach((m) => { count[m.group] = (count[m.group] || 0) + 1; });
+  g.innerHTML = ['', ...E.groupNames].map((k) => `<button class="btn btn-sm ${k === eaGroup ? 'btn-primary' : 'btn-soft'}" style="flex:0 0 auto" data-g="${esc(k)}">${k ? esc(k) + ' ' + count[k] : 'Todos'}</button>`).join('');
+  g.onclick = (ev) => { const b = ev.target.closest('[data-g]'); if (!b) return; eaGroup = b.dataset.g; eaOpen = null; eaInit(); };
+  document.getElementById('ea-q').oninput = eaRender;
+  eaRender();
+}
+
+function eaRender() {
+  const q = document.getElementById('ea-q').value.trim().toLowerCase();
+  const rows = Bazares.Endpoints.list.filter((m) => (!eaGroup || m.group === eaGroup) &&
+    (!q || (m.method + ' ' + m.path + ' ' + m.group + '.' + m.name).toLowerCase().includes(q)));
+  const el = document.getElementById('ea-list');
+  el.innerHTML = rows.length ? rows.map((m, i) => {
+    const id = m.method + ' ' + m.path;
+    const open = eaOpen === id;
+    const params = (m.path.match(/:([A-Za-z]+)/g) || []).map((p) => p.slice(1));
+    const isRead = m.method === 'GET';
+    return `<div class="card" style="padding:10px 12px;margin-bottom:8px">
+      <div data-o="${esc(id)}" style="cursor:pointer;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="badge ${EA_COL[m.method]}">${m.method}</span>
+        <code style="font-size:13px;word-break:break-all;flex:1;min-width:0">${esc(m.path)}</code>
+        ${m.auth === 'y' ? '<span class="badge b-gray">login</span>' : m.auth === 'o' ? '<span class="badge b-gray">opc.</span>' : ''}
+        ${m.role ? `<span class="badge b-gray">${esc(m.role)}</span>` : ''}
+      </div>
+      <div class="u-caption" style="margin-top:4px">${esc(m.group)}.${esc(m.name)}()</div>
+      ${open ? `<div style="margin-top:10px;display:grid;gap:8px">
+        ${params.map((p) => `<input class="input" data-p="${esc(p)}" placeholder="${esc(p)} (parâmetro do caminho)">`).join('')}
+        <textarea class="input" id="ea-in" rows="3" placeholder='${isRead || m.method === 'DELETE' ? 'Query em JSON, ex.: {"page":1,"limit":20}' : 'Corpo em JSON, ex.: {"campo":"valor"}'}' style="font-family:monospace;font-size:12px"></textarea>
+        <button class="btn btn-primary" id="ea-run">Executar ${m.download ? '(descarrega ficheiro)' : ''}</button>
+        <pre id="ea-out" style="white-space:pre-wrap;word-break:break-word;font-size:12px;max-height:320px;overflow:auto;margin:0"></pre>
+      </div>` : ''}
+    </div>`;
+  }).join('') : '<div class="empty"><p>Nenhum endpoint encontrado.</p></div>';
+  el.onclick = (ev) => {
+    const o = ev.target.closest('[data-o]');
+    if (o) { eaOpen = eaOpen === o.dataset.o ? null : o.dataset.o; eaRender(); return; }
+    if (ev.target.id === 'ea-run') eaRun();
+  };
+}
+
+async function eaRun() {
+  const [method, path] = [eaOpen.split(' ')[0], eaOpen.split(' ')[1]];
+  const m = Bazares.Endpoints.find(method, path);
+  const out = document.getElementById('ea-out');
+  const pv = {}; document.querySelectorAll('[data-p]').forEach((i) => { pv[i.dataset.p] = i.value.trim(); });
+  let data;
+  try { const t = document.getElementById('ea-in').value.trim(); data = t ? JSON.parse(t) : undefined; }
+  catch { out.textContent = 'JSON inválido.'; return; }
+  if (method !== 'GET' && !(await confirmDialog(`Executar ${method} ${path} em PRODUÇÃO?`, { title: 'Executar em produção', confirmLabel: 'Executar', danger: true }))) return;
+  out.textContent = 'A executar…';
+  try {
+    if (m.download) {
+      const p = path.replace(/:([A-Za-z]+)/g, (_, k) => encodeURIComponent(pv[k] || ''));
+      await api.download(p, data, 'ficheiro-' + Date.now()); out.textContent = 'Ficheiro descarregado.';
+    } else {
+      const r = await Bazares.Endpoints.call(method, path, { path: pv, params: data, body: data });
+      out.textContent = '✓ OK\n' + JSON.stringify(r, null, 2);
+    }
+  } catch (e) { out.textContent = `✗ ${e?.status || ''} ${e?.message || e}\n` + (e?.errors ? JSON.stringify(e.errors, null, 2) : ''); }
+}
+</script>
+</body></html>

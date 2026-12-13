@@ -2,138 +2,343 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Admin — Monitorização — Bazares</title>
+<title>Admin — Monitorização — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Admin no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/admin-monitoring.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Admin — Monitorização — Bazares">
-<meta property="og:description" content="Admin no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Admin — Monitorização — Sokofy">
+<meta property="og:description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/admin-monitoring.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Admin — Monitorização — Bazares">
-<meta name="twitter:description" content="Admin no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Admin — Monitorização — Sokofy">
+<meta name="twitter:description" content="Admin no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript><link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 </head><body data-require-auth="1" data-roles="ADMIN">
 <header id="topbar"></header>
 <div class="overlay" id="overlay"></div>
 <aside id="sidebar" class="closed"></aside>
 <main id="main">
-  <div class="pg-body">
-    <div class="sh"><h2>Monitorização</h2></div>
+  <div class="pg-body hm">
+    <div class="hm-head hm-head--row">
+      <div class="hm-head-main"><h1>Monitorização</h1><p>Erros, desempenho e saúde da aplicação.</p></div>
+      <div class="hm-head-act adm-tools">
+        <span style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--t3)">
+          Actualização automática (30s)
+          <label class="switch" style="transform:scale(.8)"><input type="checkbox" id="mon-auto" onchange="toggleMonAuto(this.checked)"><span class="switch__track"></span><span class="switch__thumb"></span></label>
+        </span>
+        <span id="mon-updated-at" style="font-size:11px;color:var(--t4)"></span>
+      </div>
+    </div>
 
-    <div class="reveal" style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
+    <div class="reveal" style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;align-items:center">
       <button class="btn btn-ghost btn-sm" data-hours="6" onclick="setMonHours(6)">6h</button>
       <button class="btn btn-primary btn-sm" data-hours="24" onclick="setMonHours(24)">24h</button>
       <button class="btn btn-ghost btn-sm" data-hours="168" onclick="setMonHours(168)">7 dias</button>
+      <button class="btn btn-ghost btn-sm" data-hours="720" onclick="setMonHours(720)">30 dias</button>
+      <span style="display:flex;align-items:center;gap:6px;margin-left:4px">
+        <input id="mon-custom-hours" type="number" min="1" max="8760" placeholder="Horas..." style="width:84px;padding:6px 8px;border:1px solid var(--brd);border-radius:var(--r);font-size:13px;color:var(--n-900)">
+        <button class="btn btn-ghost btn-sm" onclick="applyMonCustomHours()">Aplicar</button>
+      </span>
+      <button class="btn btn-ghost btn-sm" style="margin-left:auto" onclick="loadMonitoring()">
+        <svg class="ico-inline" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        Actualizar agora
+      </button>
     </div>
 
-    <div id="mon-summary" class="row2 reveal" style="margin-bottom:16px"></div>
+    <div id="mon-summary" class="row2 reveal u-mb-16"></div>
 
-    <div class="sh" style="margin-top:4px"><h4>Rotas com problemas</h4></div>
+    <div class="sh u-mt-4" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <h4>Rotas com problemas</h4>
+      <button class="btn btn-ghost btn-sm" id="mon-export-btn" onclick="exportMonCSV()">Exportar CSV</button>
+    </div>
     <p style="font-size:12px;color:var(--t4);margin:-6px 0 12px">Chamadas falhadas ou a demorar mais de 3s, no período seleccionado — "utilizadores" conta pessoas diferentes afectadas, não só número de chamadas.</p>
-    <div id="mon-routes" class="reveal"><div style="text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div></div>
+
+    <div class="reveal" style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px;align-items:center">
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn btn-primary btn-sm" data-monfilter="all" onclick="setMonFilter('all')">Todas</button>
+        <button class="btn btn-ghost btn-sm" data-monfilter="api_error" onclick="setMonFilter('api_error')">Falhas</button>
+        <button class="btn btn-ghost btn-sm" data-monfilter="api_slow" onclick="setMonFilter('api_slow')">Lentas</button>
+      </div>
+      <input id="mon-search" placeholder="Pesquisar por rota (ex.: /orders)..." oninput="onMonSearch(this.value)" style="flex:1;min-width:200px;padding:8px 10px;border:1px solid var(--brd);border-radius:var(--r);font-size:13px;color:var(--n-900)">
+    </div>
+
+    <div id="mon-routes" class="reveal"><div class="skel-rows-ph"><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div></div></div>
+    <div id="mon-routes-pagination"></div>
   </div>
 </main>
 <div id="modal-root"></div>
 <div id="toast-root"></div>
 
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script>
-<script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script>
+<script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
-<script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script>
+<script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _monHours = 24;
+let _monFilter = 'all';      // 'all' | 'api_error' | 'api_slow'
+let _monSearch = '';
+let _monSort = { key: 'count', dir: 'desc' };
+let _monAutoTimer = null;
+let _monData = { byEvent: {}, routes: [] }; // última resposta guardada — filtrar/ordenar não volta a pedir ao servidor
+let _monLoading = false;
 
 initPage({ active: 'admin-monitoring.html', requireAuth: true, roles: ['ADMIN'], onReady: async () => {
   loadMonitoring();
 }});
 
+const _monSearchDebounced = Bazares.Utils.debounce((v) => { _monSearch = (v || '').trim().toLowerCase(); renderMonRoutes(); }, 250);
+function onMonSearch(v) { _monSearchDebounced(v); }
+
 function setMonHours(h) {
   _monHours = h;
-  document.querySelectorAll('[data-hours]').forEach(b => b.classList.toggle('btn-primary', Number(b.dataset.hours) === h));
-  document.querySelectorAll('[data-hours]').forEach(b => b.classList.toggle('btn-ghost', Number(b.dataset.hours) !== h));
+  document.getElementById('mon-custom-hours').value = '';
+  document.querySelectorAll('[data-hours]').forEach(b => {
+    const on = Number(b.dataset.hours) === h;
+    b.classList.toggle('btn-primary', on);
+    b.classList.toggle('btn-ghost', !on);
+  });
   loadMonitoring();
 }
 
-async function loadMonitoring() {
+function applyMonCustomHours() {
+  const v = Number(document.getElementById('mon-custom-hours').value);
+  if (!v || v < 1) { toast('Indique um número de horas válido.', 'err'); return; }
+  _monHours = Math.min(8760, Math.round(v));
+  document.querySelectorAll('[data-hours]').forEach(b => { b.classList.remove('btn-primary'); b.classList.add('btn-ghost'); });
+  loadMonitoring();
+}
+
+function toggleMonAuto(on) {
+  if (_monAutoTimer) { clearInterval(_monAutoTimer); _monAutoTimer = null; }
+  if (on) _monAutoTimer = setInterval(() => loadMonitoring(true), 30000);
+}
+// nunca deixar o timer a correr numa página que já foi abandonada pelo SPA
+document.addEventListener('bz:spa-leave', () => { if (_monAutoTimer) { clearInterval(_monAutoTimer); _monAutoTimer = null; } });
+
+function setMonFilter(f) {
+  _monFilter = f;
+  document.querySelectorAll('[data-monfilter]').forEach(b => {
+    const on = b.dataset.monfilter === f;
+    b.classList.toggle('btn-primary', on);
+    b.classList.toggle('btn-ghost', !on);
+  });
+  renderMonRoutes();
+}
+
+function sortMonBy(key) {
+  if (_monSort.key === key) _monSort.dir = _monSort.dir === 'desc' ? 'asc' : 'desc';
+  else _monSort = { key, dir: 'desc' };
+  renderMonRoutes();
+}
+
+function sortMonArrow(key) {
+  if (_monSort.key !== key) return '';
+  return _monSort.dir === 'desc' ? ' ▼' : ' ▲';
+}
+
+async function loadMonitoring(silent) {
+  if (_monLoading) return;
+  _monLoading = true;
   const summaryEl = document.getElementById('mon-summary');
   const routesEl = document.getElementById('mon-routes');
-  routesEl.innerHTML = `<div style="text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div>`;
+  if (!silent) routesEl.innerHTML = `<div class="skel-rows-ph"><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div></div>`;
   try {
     const [summaryRes, routesRes] = await Promise.all([
-      api.get('/analytics/summary'),
+      api.get('/analytics/summary', { hours: _monHours }),
       api.get('/analytics/routes-health', { hours: _monHours })
     ]);
 
     const totals = summaryRes?.data?.totals || [];
-    const byEvent = Object.fromEntries(totals.map(t => [t.event, t.count]));
-    const cards = [
-      { label: 'Erros no cliente', value: byEvent.client_error || 0, icon: 'alert' },
-      { label: 'Chamadas à API falhadas', value: byEvent.api_error || 0, icon: 'alert' },
-      { label: 'Chamadas lentas (>3s)', value: byEvent.api_slow || 0, icon: 'clock' },
-      { label: 'Visitas registadas', value: byEvent.page_view || 0, icon: 'eye' }
-    ];
-    summaryEl.innerHTML = cards.map(c => `<div class="card" style="text-align:center;padding:16px">
-      <div style="font-size:24px;font-weight:800;color:var(--n-900)">${c.value.toLocaleString('pt-PT')}</div>
-      <div style="font-size:12px;color:var(--t3);margin-top:4px">${c.label}</div>
-    </div>`).join('');
+    _monData.byEvent = Object.fromEntries(totals.map(t => [t.event, t.count]));
+    _monData.routes = routesRes?.data?.routes || [];
 
-    const routes = routesRes?.data?.routes || [];
-    if (!routes.length) {
-      routesEl.innerHTML = `<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3>Sem falhas nem lentidão no período — tudo saudável.</h3></div>`;
+    renderMonSummary();
+    renderMonRoutes();
+    document.getElementById('mon-updated-at').textContent = 'Actualizado às ' + fmtTime(new Date());
+  } catch (e) {
+    if (!silent) {
+      routesEl.innerHTML = errorStateHtml(apiErrorMessage(e), 'loadMonitoring()');
+      summaryEl.innerHTML = '';
+    }
+  } finally {
+    _monLoading = false;
+  }
+}
+
+function renderMonSummary() {
+  const summaryEl = document.getElementById('mon-summary');
+  const byEvent = _monData.byEvent;
+  const cards = [
+    { label: 'Erros no cliente', value: byEvent.client_error || 0, action: 'openMonClientErrors()' },
+    { label: 'Chamadas à API falhadas', value: byEvent.api_error || 0, action: "setMonFilterAndScroll('api_error')" },
+    { label: 'Chamadas lentas (>3s)', value: byEvent.api_slow || 0, action: "setMonFilterAndScroll('api_slow')" },
+    { label: 'Visitas registadas', value: byEvent.page_view || 0, action: null }
+  ];
+  summaryEl.innerHTML = cards.map(c => `<div class="card" style="text-align:center;padding:16px${c.action ? ';cursor:pointer' : ''}" ${c.action ? `onclick="${c.action}"` : ''}>
+    <div style="font-size:24px;font-weight:800;color:var(--n-900)">${c.value.toLocaleString('pt-PT')}</div>
+    <div style="font-size:12px;color:var(--t3);margin-top:4px">${c.label}</div>
+  </div>`).join('');
+}
+
+function setMonFilterAndScroll(f) {
+  setMonFilter(f);
+  document.getElementById('mon-routes').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function _monFilteredSortedRoutes() {
+  let rows = _monData.routes.slice();
+  if (_monFilter !== 'all') rows = rows.filter(r => r.event === _monFilter);
+  if (_monSearch) rows = rows.filter(r => (r.path || '').toLowerCase().includes(_monSearch) || (r.method || '').toLowerCase().includes(_monSearch));
+  const { key, dir } = _monSort;
+  const val = (r) => key === 'count' ? (r.count || 0) : key === 'users' ? (r.affected_users || 0) : (r.avg_duration_ms ?? -1);
+  rows.sort((a, b) => (val(a) - val(b)) * (dir === 'desc' ? -1 : 1));
+  return rows;
+}
+
+function renderMonRoutes() {
+  const routesEl = document.getElementById('mon-routes');
+  if (!_monData.routes.length) {
+    document.getElementById('mon-routes-pagination').innerHTML = '';
+    routesEl.innerHTML = `<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3>Sem falhas nem lentidão no período — tudo saudável.</h3></div>`;
+    return;
+  }
+  const rows = _monFilteredSortedRoutes();
+  if (!rows.length) {
+    routesEl.innerHTML = `<div class="empty"><h3>Nada corresponde ao filtro/pesquisa actual.</h3></div>`;
+    return;
+  }
+  routesEl.innerHTML = `<div class="tbl-wrap"><table><thead><tr>
+      <th>Rota</th><th>Tipo</th>
+      <th style="cursor:pointer" onclick="sortMonBy('count')">Ocorrências${sortMonArrow('count')}</th>
+      <th style="cursor:pointer" onclick="sortMonBy('users')">Utilizadores${sortMonArrow('users')}</th>
+      <th style="cursor:pointer" onclick="sortMonBy('duration')">Duração média${sortMonArrow('duration')}</th>
+      <th></th>
+    </tr></thead><tbody>
+    ${rows.map(r => `<tr>
+      <td style="font-size:13px"><span class="badge b-gray" style="margin-right:4px">${esc(r.method || '—')}</span>${esc(r.path || '—')}</td>
+      <td>${r.event === 'api_error' ? '<span class="badge b-red">Falha</span>' : '<span class="badge b-amb">Lenta</span>'}</td>
+      <td class="u-fw-700">${r.count}</td>
+      <td>${r.affected_users}</td>
+      <td class="u-caption">${r.avg_duration_ms != null ? r.avg_duration_ms + 'ms' : '—'}</td>
+      <td><button class="btn btn-ghost btn-xs" onclick="openMonRouteDrilldown('${escJsAttr(r.method || '')}','${escJsAttr(r.path || '')}','${escJsAttr(r.event)}')">Ver ocorrências</button></td>
+    </tr>`).join('')}
+  </tbody></table></div>`;
+}
+
+async function exportMonCSV() {
+  const rows = _monFilteredSortedRoutes();
+  if (!rows.length) { toast('Não há linhas para exportar.', 'err'); return; }
+  const header = ['metodo', 'rota', 'tipo', 'ocorrencias', 'utilizadores_afetados', 'duracao_media_ms'];
+  const lines = [header.join(',')];
+  rows.forEach(r => {
+    const vals = [r.method || '', r.path || '', r.event === 'api_error' ? 'falha' : 'lenta', r.count, r.affected_users, r.avg_duration_ms ?? ''];
+    lines.push(vals.map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+  });
+  const blob = new Blob(['\uFEFF' + lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+  const filename = `bazares-monitorizacao-${_monHours}h-${new Date().toISOString().slice(0, 10)}.csv`;
+  // Descarga normal do browser (vai para Transferências).
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  URL.revokeObjectURL(url);
+}
+
+// ── drill-down: ocorrências em bruto (mensagens/stack/rota) por evento ──
+// Usa GET /api/analytics/events — endpoint novo, entregue à parte para o
+// backend (entregue à parte, não faz parte deste frontend).
+let _monDrill = { event: null, path: null, method: null, page: 1 };
+
+function openMonClientErrors() {
+  _monDrill = { event: 'client_error', path: null, method: null, page: 1 };
+  openModal(`<div class="pg-body" style="padding:16px;min-width:280px">
+    <div class="sh"><h3>Erros no cliente</h3></div>
+    <div id="mon-drill-body"><div class="skel-rows-ph"><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div></div></div>
+    <div id="mon-drill-pagination"></div>
+  </div>`, true);
+  loadMonDrilldown();
+}
+
+function openMonRouteDrilldown(method, path, event) {
+  _monDrill = { event, path, method: method || null, page: 1 };
+  openModal(`<div class="pg-body" style="padding:16px;min-width:280px">
+    <div class="sh"><h3>${esc(method || '')} ${esc(path || '')}</h3></div>
+    <div id="mon-drill-body"><div class="skel-rows-ph"><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div></div></div>
+    <div id="mon-drill-pagination"></div>
+  </div>`, true);
+  loadMonDrilldown();
+}
+
+async function loadMonDrilldown(page) {
+  if (page) _monDrill.page = page;
+  const body = document.getElementById('mon-drill-body');
+  if (!body) return; // modal já fechado entretanto
+  body.innerHTML = `<div class="skel-rows-ph"><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div><div style="display:flex;gap:12px;align-items:center;padding:12px 4px"><div class="skel skel-avatar" style="width:40px;height:40px;flex-shrink:0"></div><div style="flex:1;min-width:0"><div class="skel skel-text" style="width:75%"></div><div class="skel skel-text" style="width:45%;margin-bottom:0"></div></div></div></div>`;
+  try {
+    const res = await api.get('/analytics/events', {
+      event: _monDrill.event,
+      path: _monDrill.path || undefined,
+      method: _monDrill.method || undefined,
+      hours: _monHours,
+      page: _monDrill.page,
+      limit: 20
+    });
+    const events = res?.data?.events || [];
+    const meta = res?.data?.meta || {};
+    if (!events.length) {
+      body.innerHTML = `<div class="empty"><h3>Sem ocorrências registadas neste período.</h3></div>`;
+      document.getElementById('mon-drill-pagination').innerHTML = '';
       return;
     }
-    routesEl.innerHTML = `<div class="tbl-wrap"><table><thead><tr>
-        <th>Rota</th><th>Tipo</th><th>Ocorrências</th><th>Utilizadores</th><th>Duração média</th>
+    body.innerHTML = `<div class="tbl-wrap"><table><thead><tr>
+        <th>Quando</th><th>Utilizador</th><th>Detalhe</th>
       </tr></thead><tbody>
-      ${routes.map(r => `<tr>
-        <td style="font-size:12.5px"><span class="badge b-gray" style="margin-right:4px">${esc(r.method || '—')}</span>${esc(r.path || '—')}</td>
-        <td>${r.event === 'api_error' ? '<span class="badge b-red">Falha</span>' : '<span class="badge b-amb">Lenta</span>'}</td>
-        <td style="font-weight:700">${r.count}</td>
-        <td>${r.affected_users}</td>
-        <td style="font-size:12px;color:var(--t3)">${r.avg_duration_ms != null ? r.avg_duration_ms + 'ms' : '—'}</td>
-      </tr>`).join('')}
+      ${events.map(ev => {
+        const p = ev.properties || {};
+        let detail;
+        if (ev.event === 'client_error') {
+          detail = `<div class="u-fw-700" style="font-size:13px">${esc(p.message || '—')}</div>
+            <div class="u-caption" style="margin-top:2px">${esc(p.context || '')}</div>
+            ${p.stack ? `<div class="u-caption" style="margin-top:2px;white-space:pre-wrap;word-break:break-all">${esc(p.stack)}</div>` : ''}`;
+        } else if (ev.event === 'api_error') {
+          detail = `<span class="badge b-gray" style="margin-right:4px">${esc(p.method || '')}</span>${esc(p.path || '')} → <span class="badge b-red">${esc(String(p.status ?? 'sem resposta'))}</span> <span class="u-caption">${p.duration_ms != null ? p.duration_ms + 'ms' : ''}</span>`;
+        } else {
+          detail = `<span class="badge b-gray" style="margin-right:4px">${esc(p.method || '')}</span>${esc(p.path || '')} <span class="u-caption">${p.duration_ms != null ? p.duration_ms + 'ms' : ''}</span>`;
+        }
+        return `<tr>
+          <td style="font-size:11px;color:var(--t4);white-space:nowrap">${fmtDate(ev.timestamp)} ${fmtTime(ev.timestamp)}</td>
+          <td class="u-caption">${esc(ev.user_id || 'anónimo')}</td>
+          <td>${detail}</td>
+        </tr>`;
+      }).join('')}
     </tbody></table></div>`;
+    renderPagination('mon-drill-pagination', meta, loadMonDrilldown);
   } catch (e) {
-    routesEl.innerHTML = `<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>${esc(apiErrorMessage(e))}</h3></div>`;
-    summaryEl.innerHTML = '';
+    body.innerHTML = errorStateHtml(apiErrorMessage(e), 'loadMonDrilldown()');
+    document.getElementById('mon-drill-pagination').innerHTML = '';
   }
 }
 </script>

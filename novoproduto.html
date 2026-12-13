@@ -2,57 +2,78 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Novo produto — Bazares</title>
+<title>Novo produto — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Novo produto no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Novo produto no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/novoproduto.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Novo produto — Bazares">
-<meta property="og:description" content="Novo produto no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Novo produto — Sokofy">
+<meta property="og:description" content="Novo produto no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/novoproduto.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Novo produto — Bazares">
-<meta name="twitter:description" content="Novo produto no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Novo produto — Sokofy">
+<meta name="twitter:description" content="Novo produto no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+/* Os campos deste formulário seguem agora a escala global do design system
+   (css/style.css, camada V38): campos de 50px, textarea ≥112px, labels em
+   frase normal. O ajuste de -15% que existia aqui (padding 9.4px/12.75px,
+   textarea 68px) foi retirado: contradizia a escala e deixava os campos
+   deste ecrã mais pequenos que todos os outros da app. */
+.pmc{margin:-4px 0 14px;padding:12px;border:1px solid var(--brd);border-radius:20px;background:var(--surf);box-shadow:0 4px 12px -8px rgba(17,24,39,.25)}
+.pmc-hd{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.pmc-ico{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;color:#fff;background:var(--hid-green,linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54)));flex:none}
+.pmc-ico svg{width:17px;height:17px}
+.pmc-hd b{display:block;font:700 13px var(--f-display);color:var(--text)}
+.pmc-hd small{display:block;font-size:12px;color:var(--t3)}
+.pmc-hd .pmc-chev{margin-left:auto;color:var(--t4);transition:transform .2s;flex:none}
+.pmc.open .pmc-chev{transform:rotate(180deg)}
+.pmc-body{display:none;margin-top:12px}
+.pmc.open .pmc-body{display:block}
+.pmc-row{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;font-size:13px;color:var(--t2);border-bottom:1px dashed var(--brd)}
+.pmc-row b{font-variant-numeric:tabular-nums;color:var(--text);font-weight:700}
+.pmc-row--net{border-bottom:0;padding-top:10px;font-size:14px;font-weight:700;color:var(--text)}
+.pmc-row--net b{font:800 18px var(--f-display);color:var(--b-700)}
+.pmc-cost{margin-top:10px}
+.pmc-cost label{font-size:12px;font-weight:700;color:var(--t3)}
+.pmc-prof{margin-top:8px;padding:8px 10px;border-radius:12px;background:var(--grn-bg);font-size:13px;font-weight:700;color:var(--b-800)}
+.pmc-prof.neg{background:rgba(239,68,68,.1);color:var(--red)}
+.pmc-note{font-size:11px;color:var(--t4);margin-top:8px;line-height:1.35}
+</style>
 </head>
 <body data-require-auth="1" data-roles="SELLER">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/form-kit.js?v=1800200040" defer></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1788700000"></script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/image-editor.js?v=1788710001"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/image-editor.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onReady: async()=>{
   const view=document.getElementById('view');
   view.innerHTML = `
-    <div class="pg-hero pg-hero--compact">
-      <button type="button" class="pg-hero-corner" onclick="openPmDrafts()">${icon('folder',14,2)} Rascunhos</button>
-      <div class="pg-hero-content">
-        <div class="section-pill">${icon('box',16)} Novo produto</div>
-        <h1>Adicionar Produto</h1>
-        <p>Preenche os detalhes do artigo à venda na tua loja</p>
-      </div>
-    </div>
-    <div class="card reveal" style="max-width:640px;margin:0 auto">
+    <header class="hm-head hm-head--row"><div class="hm-head-main"><h1>Adicionar Produto</h1><p>Preencha os detalhes do artigo à venda na sua loja</p></div><button type="button" class="btn btn-ghost btn-sm hm-head-act" onclick="openPmDrafts()">${icon('folder',14,2)} Rascunhos</button></header>
+    <div class="card reveal np-form-card" style="max-width:640px;margin:0 auto">
       <div class="form-sec-label"><b>1</b> Fotos do produto</div>
       <p class="form-sec-hint">A primeira foto é a capa — aparece na loja e nos resultados de pesquisa</p>
       <div class="fg" style="margin-bottom:0">
@@ -66,48 +87,19 @@ initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onRead
         <div class="imgup-grid" id="imgup-grid"></div>
       </div>
 
-      <div class="form-sec-label"><b>2</b> Informações principais</div>
-      <p class="form-sec-hint">O nome e a categoria certos ajudam os compradores a encontrar o teu produto</p>
-      <div class="fg" id="pm-name-grp"><label>Nome do produto *</label><input id="pm-name" placeholder="Nome do produto"><div class="field-err-msg" id="pm-name-err">Escreve o nome do produto.</div></div>
-      <div class="row2">
-        <div class="fg" id="pm-price-grp"><label>Preço (MT) *</label><input type="number" id="pm-price" min="0" step="0.01" placeholder="0">
-          <button type="button" onclick="suggestPrice()" style="background:none;border:none;color:var(--grn);font-size:11px;font-weight:600;padding:4px 0;cursor:pointer">${icon('star',11,2.5)} Sugerir preço com IA</button>
-          <div class="field-err-msg" id="pm-price-err">Indica um preço válido, maior que 0.</div>
-        </div>
-        <div class="fg"><label>Stock</label><input type="number" id="pm-stock" value="1" min="0" placeholder="0"></div>
-      </div>
+      <div class="form-sec-label"><b>2</b> Informações do produto</div>
+      <p class="form-sec-hint">Nome, categoria e descrição — o que o comprador lê primeiro</p>
+      <div class="fg" id="pm-name-grp"><label>Nome do produto *</label><input id="pm-name" placeholder="Nome do produto"><div class="field-err-msg" id="pm-name-err">Escreva o nome do produto.</div></div>
       <div class="fg" id="pm-cat-grp"><label>Categoria *</label>
         <button type="button" class="cat-picker-btn" id="pm-cat-btn" onclick="Bazares.CategoryPicker.open(document.getElementById('pm-cat').value, document.getElementById('pm-subcat').value, _onPmCatPicked)">
-          <span id="pm-cat-display">Escolhe uma categoria</span>
+          <span id="pm-cat-display">Escolha uma categoria</span>
           ${icon('chevronRight', 16, 2)}
         </button>
         <input type="hidden" id="pm-cat">
         <input type="hidden" id="pm-subcat">
-        <div class="field-err-msg" id="pm-cat-err">Escolhe uma categoria.</div>
+        <div class="field-err-msg" id="pm-cat-err">Escolha uma categoria.</div>
       </div>
-
-      <div class="form-sec-label"><b>3</b> Venda</div>
-      <p class="form-sec-hint">Onde e como o comprador recebe o produto</p>
-      <div class="row2">
-        <div class="fg"><label>Localização</label><input id="pm-loc" placeholder="Ex: Maputo"></div>
-        <div class="fg"><label>Método de entrega</label>
-          <select id="pm-del">${['Entrega ao domicílio','Recolha no local','Envio por correio','Combinado'].map(v=>`<option>${v}</option>`).join('')}</select>
-        </div>
-      </div>
-
-      <div class="form-sec-label"><b>4</b> Características</div>
-      <p class="form-sec-hint">Detalhes que ajudam o comprador a decidir</p>
-      <div class="row2">
-        <div class="fg"><label>Condição</label>
-          <select id="pm-cond">${['Novo','Usado - Bom estado','Usado - Estado razoável','Para peças'].map(v=>`<option>${v}</option>`).join('')}</select>
-        </div>
-        <div class="fg"><label>Cor</label><input id="pm-color" placeholder="Ex: Preto"></div>
-      </div>
-      <div class="fg"><label>Tamanho</label><input id="pm-size" placeholder="Ex: M / 42"></div>
-
-      <div class="form-sec-label"><b>5</b> Descrição</div>
-      <p class="form-sec-hint">Escreve uma descrição clara e honesta do produto</p>
-      <div class="fg" id="pm-desc-grp"><label>Descrição *</label><textarea id="pm-desc" rows="3" maxlength="1000" placeholder="Descreva o produto..."></textarea><div class="field-counter" id="pm-desc-count">0/1000</div><div class="field-err-msg" id="pm-desc-err">Escreve uma descrição com pelo menos 20 caracteres.</div></div>
+      <div class="fg" id="pm-desc-grp"><label>Descrição *</label><textarea id="pm-desc" rows="3" maxlength="1000" placeholder="Descreva o produto..."></textarea><div class="field-counter" id="pm-desc-count">0/1000</div><div class="field-err-msg" id="pm-desc-err">Escreva uma descrição com pelo menos 20 caracteres.</div></div>
       <div class="fg">
         <label>Palavras-chave para a IA (opcional)</label>
         <input id="pm-ai-keywords" placeholder="Ex: novo, cor preta, entrega rápida">
@@ -117,6 +109,54 @@ initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onRead
         </button>
       </div>
 
+      <div class="form-sec-label"><b>3</b> Preço e stock</div>
+      <p class="form-sec-hint">Quanto custa e quantas unidades tem disponíveis</p>
+      <div class="row2">
+        <div class="fg" id="pm-price-grp"><label>Preço (MT) *</label><input type="number" inputmode="decimal" id="pm-price" min="0" step="0.01" placeholder="0">
+          <button type="button" onclick="suggestPrice()" style="background:none;border:none;color:var(--grn);font-size:11px;font-weight:600;padding:4px 0;cursor:pointer">${icon('star',11,2.5)} Sugerir preço com IA</button>
+          <div class="field-err-msg" id="pm-price-err">Indique um preço válido, maior que 0.</div>
+        </div>
+        <div class="fg"><label>Stock (unidades) *</label><input type="number" inputmode="numeric" id="pm-stock" value="1" min="0" placeholder="0"></div>
+      </div>
+
+      <div class="form-sec-label"><b>4</b> Características</div>
+      <p class="form-sec-hint">Estado, marca, cor e tamanho — detalhes que ajudam o comprador a decidir</p>
+      <div class="row2">
+        <div class="fg"><label>Condição *</label>
+          <select id="pm-cond">${['Novo','Usado - Bom estado','Usado - Estado razoável','Para peças'].map(v=>`<option>${v}</option>`).join('')}</select>
+        </div>
+        <div class="fg"><label>Marca</label><input id="pm-brand" maxlength="60" placeholder="Ex: Samsung"></div>
+      </div>
+      <div class="row2">
+        <div class="fg"><label>Cor</label><input id="pm-color" placeholder="Ex: Preto"></div>
+        <div class="fg"><label>Tamanho</label><input id="pm-size" placeholder="Ex: M / 42"></div>
+      </div>
+
+      <div class="form-sec-label"><b>5</b> Localização, entrega e pagamento</div>
+      <p class="form-sec-hint">Onde está o produto, como chega ao comprador e como pode receber</p>
+      <div class="fg"><label>Localização</label><input id="pm-loc" placeholder="Ex: Maputo"></div>
+      <div class="row2">
+        <div class="fg"><label>Método de entrega *</label>
+          <select id="pm-del">${['Entrega ao domicílio','Recolha no local','Envio por correio','Combinado'].map(v=>`<option>${v}</option>`).join('')}</select>
+        </div>
+        <div class="fg"><label>Prazo de entrega</label>
+          <select id="pm-dtime">${['','No mesmo dia','1 a 2 dias','3 a 5 dias','Mais de 5 dias'].map(v=>`<option value="${v}">${v||'Não indicar'}</option>`).join('')}</select>
+        </div>
+      </div>
+      <div class="fg"><label>Formas de pagamento aceites</label>
+        <div class="fk-opts" id="pm-pay">
+          ${['M-Pesa','e-Mola','Dinheiro na entrega','Transferência bancária'].map(v=>`<label class="fk-opt"><input type="checkbox" value="${v}"><span>${v}</span></label>`).join('')}
+        </div>
+      </div>
+      <div class="row2">
+        <div class="fg"><label>Garantia</label>
+          <select id="pm-warranty">${['','7 dias','30 dias','3 meses','6 meses','1 ano'].map(v=>`<option value="${v}">${v||'Sem garantia'}</option>`).join('')}</select>
+        </div>
+        <div class="fg"><label>Devoluções</label>
+          <select id="pm-return">${['','Aceita em 7 dias','Aceita em 15 dias','Aceita em 30 dias'].map(v=>`<option value="${v}">${v||'Não aceita'}</option>`).join('')}</select>
+        </div>
+      </div>
+
       <div id="pm-progress-wrap" style="display:none">
         <div class="ve-progress-bar"><div class="ve-progress-fill" id="pm-progress-fill"></div></div>
         <p id="pm-progress-txt" style="text-align:center;font-size:12px;color:var(--t3);margin-top:8px">A preparar imagens…</p>
@@ -124,12 +164,20 @@ initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onRead
 
       <div style="display:flex;gap:9px;padding-top:4px" id="pm-actions">
         <button class="btn btn-soft" onclick="previewProduct()" title="Pré-visualizar">${icon('eye',15,2.4)}</button>
-        <button class="btn btn-primary" style="flex:1" id="pm-submit" onclick="saveProduct()">${icon('check',15,2.4)} Publicar produto</button>
+        <button class="btn btn-primary u-flex1" id="pm-submit" onclick="saveProduct()">${icon('check',15,2.4)} Publicar produto</button>
         <button class="btn btn-ghost" onclick="go('my-products.html')">Cancelar</button>
       </div>
-      <p id="pm-autosave-note" style="display:none;text-align:center;font-size:11.5px;color:var(--t4);margin-top:8px">${icon('folder',12,2)} Rascunho recuperado automaticamente — <button type="button" onclick="discardAutosave()" style="background:none;border:none;color:var(--t4);text-decoration:underline;font-size:11.5px;cursor:pointer;padding:0">descartar</button></p>
+      <button type="button" class="btn btn-ghost btn-block u-mt-8" onclick="saveNpDraft()">${icon('folder',15,2)} Guardar rascunho</button>
+      <p id="pm-autosave-note" style="display:none;text-align:center;font-size:12px;color:var(--t4);margin-top:8px">${icon('folder',12,2)} Rascunho recuperado automaticamente — <button type="button" onclick="discardAutosave()" style="background:none;border:none;color:var(--t4);text-decoration:underline;font-size:12px;cursor:pointer;padding:0">descartar</button></p>
     </div>`;
   initImageUploader();
+  Bazares.enhanceSelect(document.getElementById('pm-del'), 'Método de entrega');
+  Bazares.enhanceSelect(document.getElementById('pm-cond'), 'Condição');
+  _pmcMount();
+  // Chegou de rascunhos.html a continuar um rascunho específico (em vez
+  // do autosave normal, que só recupera o mais recente desta mesma página).
+  const _npDraftId = new URLSearchParams(location.search).get('draft');
+  if (_npDraftId) restoreNpDraft(Number(_npDraftId));
   const descEl = document.getElementById('pm-desc');
   const descCount = document.getElementById('pm-desc-count');
   if(descEl && descCount){
@@ -147,7 +195,8 @@ initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onRead
   // Barra de acção fixa em mobile — o botão "Publicar" fica sempre visível
   // sem exigir scroll até ao fim do formulário (mesmo padrão do checkout).
   document.body.classList.add('has-sticky-cta');
-  document.body.insertAdjacentHTML('beforeend', `<div class="sticky-cta" id="sticky-cta-mount">
+  document.getElementById('sticky-cta-mount')?.remove();
+    document.body.insertAdjacentHTML('beforeend', `<div class="sticky-cta" id="sticky-cta-mount">
     <button class="btn btn-primary" onclick="saveProduct()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Publicar produto</button>
   </div>`);
 }});
@@ -156,7 +205,7 @@ initPage({ active:'novoproduto.html', requireAuth:true, roles:['SELLER'], onRead
 let _imgState=[];
 // Ronda 42 — sem isto, ficheiros ainda por gravar ficavam com o
 // objectURL preso em memória se a pessoa saísse a meio via SPA.
-document.addEventListener('bz:spa-leave', () => { _imgState.forEach(it => { if (it?.previewUrl) URL.revokeObjectURL(it.previewUrl); }); }, { once: true });
+document.addEventListener('bz:spa-leave', () => { _imgState.forEach(it => { if (it?.previewUrl) URL.revokeObjectURL(it.previewUrl); }); document.body.classList.remove('has-sticky-cta'); document.getElementById('sticky-cta-mount')?.remove(); }, { once: true });
 const MAX_IMAGES=20;
 
 function initImageUploader(){
@@ -224,7 +273,7 @@ function renderImgGrid(){
   if(drop) drop.style.display = _imgState.length ? 'none' : '';
   grid.innerHTML=_imgState.map((item,i)=>`<div class="imgup-thumb" draggable="true" data-idx="${i}">
       ${_imgState.length>1?'<span class="imgup-grip">⠿</span>':''}
-      <img loading="lazy" decoding="async" src="${esc(item.previewUrl)}" alt="" onclick="event.stopPropagation();openImageLightbox('${esc(item.previewUrl)}')">
+      <img loading="lazy" decoding="async" src="${esc(item.previewUrl)}" alt="" onclick="event.stopPropagation();openImageLightbox(_imgState.map(x=>x.previewUrl).filter(Boolean),${i})">
       <button type="button" class="imgup-edit" onclick="event.stopPropagation();editImg(${i})" title="Editar foto">${icon('pencil',12,2.2)}</button>
       <button type="button" class="imgup-rm" onclick="event.stopPropagation();removeImg(${i})" aria-label="Remover imagem"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
       ${i===0?'<div class="imgup-cover">Capa</div>':''}
@@ -251,7 +300,7 @@ function renderImgGrid(){
 async function generateWithAI(){
   const nameEl=document.getElementById('pm-name');
   const name=nameEl?.value?.trim();
-  if(!name){ toast('Escreve o nome do produto primeiro.','warn'); nameEl?.focus(); return; }
+  if(!name){ toast('Escreva o nome do produto primeiro.','warn'); nameEl?.focus(); return; }
   const catEl=document.getElementById('pm-cat');
   const condEl=document.getElementById('pm-cond');
   const kwEl=document.getElementById('pm-ai-keywords');
@@ -280,7 +329,7 @@ async function suggestPrice(){
   const catEl=document.getElementById('pm-cat');
   const nameEl=document.getElementById('pm-name');
   const category=catEl?.value;
-  if(!category){ toast('Escolhe a categoria primeiro.','warn'); return; }
+  if(!category){ toast('Escolha a categoria primeiro.','warn'); return; }
   try{
     toast('A analisar preços de produtos semelhantes...','info');
     const res=await api.get('/premium/price-suggestion',{ category, name: nameEl?.value?.trim()||'' });
@@ -288,10 +337,10 @@ async function suggestPrice(){
     if(!d || d.sampleSize < 3){ toast(d?.message||'Sem dados suficientes para sugerir um preço.','warn'); return; }
     openModal(`
       <div class="modal-hd"><h3>Preço sugerido</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close',18,2)}</button></div>
-      <p style="font-size:12.5px;color:var(--t3);margin-bottom:14px">Baseado em ${d.sampleSize} produtos semelhantes já publicados.</p>
+      <p style="font-size:13px;color:var(--t3);margin-bottom:14px">Baseado em ${d.sampleSize} produtos semelhantes já publicados.</p>
       <div style="text-align:center;padding:14px 0;margin-bottom:14px;background:var(--b-50);border-radius:12px">
         <div style="font-size:11px;color:var(--t3)">Preço sugerido</div>
-        <div style="font-family:'Sora',sans-serif;font-weight:800;font-size:28px;color:var(--grn)">${fmtMT(d.suggested)}</div>
+        <div style="font-family:var(--f-strong);font-weight:800;font-size:22px;color:var(--grn)">${fmtMT(d.suggested)}</div>
       </div>
       <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--t3);margin-bottom:16px">
         <span>Mín: ${fmtMT(d.min)}</span><span>Média: ${fmtMT(d.average)}</span><span>Máx: ${fmtMT(d.max)}</span>
@@ -358,8 +407,35 @@ function validateAllFields() {
    reabrir a página é que se nota. Limpo sozinho ao publicar com
    sucesso ou se a pessoa descartar manualmente. */
 const AUTOSAVE_KEY = 'bz_np_autosave';
+/* ── Qualidade do anúncio (usada pelo form-kit no passo Revisão) ── */
+window.bzQuality = function(){
+  const v=id=>(document.getElementById(id)?.value||'').trim();
+  const photos=_imgState.length, desc=v('pm-desc').length, name=v('pm-name').length;
+  const checks=[
+    [photos>=3?25:(photos>=1?12:0),25,'Adicione 3 ou mais fotos de ângulos diferentes'],
+    [name>=15?10:(name>0?5:0),10,'Use um nome mais descritivo (marca, modelo, tamanho)'],
+    [desc>=150?20:(desc>=20?10:0),20,'Escreva uma descrição com mais de 150 caracteres'],
+    [v('pm-cat')?5:0,5,'Escolha a categoria'],
+    [v('pm-brand')?5:0,5,'Indique a marca'],
+    [(v('pm-color')||v('pm-size'))?5:0,5,'Indique cor ou tamanho'],
+    [v('pm-dtime')?10:0,10,'Indique o prazo de entrega'],
+    [_getPay()?10:0,10,'Escolha as formas de pagamento aceites'],
+    [(v('pm-warranty')||v('pm-return'))?10:0,10,'Dá garantia ou aceita devoluções — gera confiança']
+  ];
+  const score=checks.reduce((a,c)=>a+c[0],0);
+  const tips=checks.filter(c=>c[0]<c[1]).sort((a,b)=>(b[1]-b[0])-(a[1]-a[0])).slice(0,3).map(c=>c[2]);
+  return {score,tips};
+};
+
+function _getPay(){ return Array.from(document.querySelectorAll('#pm-pay input:checked')).map(i=>i.value).join(','); }
+function _setPay(csv){ const a=String(csv||'').split(','); document.querySelectorAll('#pm-pay input').forEach(i=>{ i.checked=a.includes(i.value); }); }
 function _collectAutosaveFields() {
   return {
+    brand: document.getElementById('pm-brand')?.value || '',
+    dtime: document.getElementById('pm-dtime')?.value || '',
+    warranty: document.getElementById('pm-warranty')?.value || '',
+    ret: document.getElementById('pm-return')?.value || '',
+    pay: _getPay(),
     name: document.getElementById('pm-name')?.value || '',
     price: document.getElementById('pm-price')?.value || '',
     stock: document.getElementById('pm-stock')?.value || '',
@@ -391,10 +467,16 @@ function initAutosave() {
     document.getElementById('pm-size').value = saved.size || '';
     document.getElementById('pm-desc').value = saved.desc || '';
     document.getElementById('pm-ai-keywords').value = saved.kw || '';
+    const _sv=(id,v)=>{ const el=document.getElementById(id); if(el && v) el.value=v; };
+    _sv('pm-brand',saved.brand); _sv('pm-dtime',saved.dtime); _sv('pm-warranty',saved.warranty); _sv('pm-return',saved.ret); _setPay(saved.pay);
     document.getElementById('pm-desc').dispatchEvent(new Event('input'));
     const note = document.getElementById('pm-autosave-note');
     if (note) note.style.display = '';
   }
+
+  // Sem rascunho: preenche com as definições habituais do vendedor
+  // (localização, entrega, prazo, garantia, devolução, estado, pagamentos).
+  if (!(saved && !_isAutosaveEmpty(saved))) _npApplyDefaults();
 
   const debouncedSave = Bazares.Utils.debounce(() => {
     try { localStorage.setItem(AUTOSAVE_KEY, JSON.stringify(_collectAutosaveFields())); } catch {}
@@ -403,6 +485,89 @@ function initAutosave() {
   document.getElementById('view')?.addEventListener('change', debouncedSave);
 }
 
+// ─── Calculadora do vendedor: quanto recebe ao certo ───────────────────
+let _pmcFee = null;
+const _pmcNum = (v) => { const n = parseFloat(String(v || '').replace(/\s/g, '').replace(',', '.')); return Number.isFinite(n) ? n : 0; };
+async function _pmcMount() {
+  const grp = document.getElementById('pm-price-grp'); if (!grp || document.getElementById('pm-calc')) return;
+  grp.insertAdjacentHTML('afterend', `<div class="pmc" id="pm-calc">
+    <button type="button" class="pmc-hd" onclick="document.getElementById('pm-calc').classList.toggle('open')">
+      <span class="pmc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><rect x="8" y="5.5" width="8" height="3.5" rx="1"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg></span>
+      <span><b>Quanto vou receber?</b><small id="pmc-sum">Veja a comissão e o seu lucro</small></span>
+      <svg class="pmc-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="pmc-body">
+      <div class="pmc-row"><span>Preço de venda</span><b id="pmc-price">0 MT</b></div>
+      <div class="pmc-row"><span>Comissão do Sokofy <span id="pmc-rate"></span></span><b id="pmc-fee">—</b></div>
+      <div class="pmc-row pmc-row--net"><span>Recebe</span><b id="pmc-net">0 MT</b></div>
+      <div class="pmc-cost"><label for="pmc-cost">Quanto lhe custou? (opcional)</label><input id="pmc-cost" class="input" inputmode="decimal" autocomplete="off" placeholder="0"></div>
+      <div class="pmc-prof" id="pmc-prof" hidden></div>
+      <div class="pmc-note">Cálculo estimado. A entrega e outros custos não estão incluídos.</div>
+    </div></div>`);
+  document.getElementById('pm-price')?.addEventListener('input', _pmcUpdate);
+  document.getElementById('pmc-cost')?.addEventListener('input', _pmcUpdate);
+  try { _pmcFee = (await api.get('/premium/me'))?.data?.feeRate; if (typeof _pmcFee !== 'number') _pmcFee = null; } catch (e) { _pmcFee = null; }
+  _pmcUpdate();
+}
+function _pmcUpdate() {
+  const price = _pmcNum(document.getElementById('pm-price')?.value), cost = _pmcNum(document.getElementById('pmc-cost')?.value);
+  const fee = _pmcFee == null ? null : price * _pmcFee / 100, net = fee == null ? price : price - fee;
+  const set = (id, t) => { const el = document.getElementById(id); if (el) el.textContent = t; };
+  set('pmc-price', fmtMT(price));
+  set('pmc-rate', _pmcFee == null ? '' : '(' + _pmcFee + '%)');
+  set('pmc-fee', fee == null ? 'Indisponível' : '- ' + fmtMT(fee));
+  set('pmc-net', fmtMT(net));
+  set('pmc-sum', price > 0 ? 'Recebe cerca de ' + fmtMT(net) : 'Veja a comissão e o seu lucro');
+  const pr = document.getElementById('pmc-prof');
+  if (pr) {
+    if (price > 0 && cost > 0) { const lucro = net - cost, m = Math.round(lucro / cost * 100); pr.hidden = false; pr.classList.toggle('neg', lucro < 0); pr.textContent = (lucro >= 0 ? 'Lucro: ' : 'Prejuízo: ') + fmtMT(Math.abs(lucro)) + ' (' + (m >= 0 ? '+' : '') + m + '% sobre o custo)'; }
+    else pr.hidden = true;
+  }
+}
+
+const NP_DEF_IDS = ['pm-loc','pm-del','pm-dtime','pm-warranty','pm-return','pm-cond'];
+function _npSaveTemplate() {
+  const d = _collectAutosaveFields(); delete d.kw;
+  if (d.name) window.FormMemory.save('np-template', d);
+}
+function _npApplyTemplate() {
+  const saved = window.FormMemory.load('np-template'); if (!saved) return;
+  const set = (id, v) => { const el = document.getElementById(id); if (el && v !== undefined && v !== '') { el.value = v; el.dispatchEvent(new Event('input', { bubbles:true })); el.dispatchEvent(new Event('change', { bubbles:true })); } };
+  if (saved.cat) _onPmCatPicked(saved.cat, saved.subcat || '');
+  ['price','stock','brand','color','size','desc','cond','loc','del','dtime','warranty'].forEach(k => set('pm-' + k, saved[k]));
+  set('pm-return', saved.ret); _setPay(saved.pay);
+  document.getElementById('pm-tpl-note')?.remove();
+  toast('Dados copiados. Escreva só o nome e ajuste o que mudou.', 'ok');
+  document.getElementById('pm-name')?.focus();
+}
+function _npSaveDefaults() {
+  const d = window.FormMemory.read(NP_DEF_IDS);
+  d.pay = Array.from(document.querySelectorAll('#pm-pay input:checked')).map(i => i.value).join(',');
+  window.FormMemory.save('novoproduto', d);
+}
+function _npApplyDefaults() {
+  if (new URLSearchParams(location.search).get('draft') || new URLSearchParams(location.search).get('edit')) return;
+  let d = window.FormMemory.load('novoproduto');
+  // 1.ª vez: usa a localização da loja, se existir
+  if (!d) { const l = Session.user?.bazar?.location || Session.user?.location; if (l) d = { 'pm-loc': l }; }
+  if (!d) return;
+  const n = window.FormMemory.fill(d);
+  if (d.pay) { const none = !document.querySelector('#pm-pay input:checked'); if (none) _setPay(d.pay); }
+  const tpl = window.FormMemory.load('np-template');
+  if (tpl && tpl.name && !document.getElementById('pm-tpl-note') && !document.getElementById('pm-name').value.trim()) {
+    const h = document.getElementById('pm-autosave-note');
+    if (h) h.insertAdjacentHTML('beforebegin', `<div id="pm-tpl-note" class="co-saved" style="margin-top:10px"><span>Publicar parecido com «${esc(tpl.name.length > 28 ? tpl.name.slice(0, 27) + '…' : tpl.name)}»?</span><button type="button" onclick="_npApplyTemplate()">Usar como modelo</button></div>`);
+  }
+  if (n) {
+    const p = document.getElementById('pm-autosave-note');
+    if (p && !document.getElementById('pm-defaults-note')) p.insertAdjacentHTML('beforebegin', `<p id="pm-defaults-note" style="text-align:center;font-size:12px;color:var(--t4);margin-top:8px">${icon('check',12,2.4)} Preenchemos localização, entrega e garantia com os seus dados habituais — <button type="button" onclick="_npClearDefaults()" style="background:none;border:none;color:var(--t4);text-decoration:underline;font-size:12px;cursor:pointer;padding:0">limpar</button></p>`);
+  }
+}
+function _npClearDefaults() {
+  window.FormMemory.clear('novoproduto');
+  NP_DEF_IDS.forEach(id => { const el = document.getElementById(id); if (el) { el.value = el.tagName === 'SELECT' ? el.options[0]?.value || '' : ''; el.dispatchEvent(new Event('change', { bubbles:true })); } });
+  document.getElementById('pm-defaults-note')?.remove();
+}
 function discardAutosave() {
   try { localStorage.removeItem(AUTOSAVE_KEY); } catch {}
   const note = document.getElementById('pm-autosave-note');
@@ -427,18 +592,18 @@ function previewProduct() {
     <p style="font-size:12px;color:var(--t4);margin-bottom:12px">É assim que o produto vai aparecer aos compradores — ainda não foi publicado.</p>
     <div style="border:1px solid var(--brd);border-radius:var(--r);overflow:hidden">
       <div style="width:100%;aspect-ratio:1;background:var(--surf3);display:flex;align-items:center;justify-content:center">
-        ${cover ? `<img src="${esc(cover)}" alt="" style="width:100%;height:100%;object-fit:cover">` : `<span style="color:var(--t4);font-size:12px">Sem foto ainda</span>`}
+        ${cover ? `<img decoding="async" src="${esc(cover)}" alt="" style="width:100%;height:100%;object-fit:cover">` : `<span style="color:var(--t4);font-size:12px">Sem foto ainda</span>`}
       </div>
       <div style="padding:12px">
-        <div style="font-weight:700;font-size:14.5px;margin-bottom:4px">${esc(name)}</div>
-        <div style="font-family:'Sora',sans-serif;font-weight:800;color:var(--grn);font-size:17px;margin-bottom:6px">${fmtMT(price)}</div>
-        <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:11.5px;color:var(--t3);margin-bottom:8px">
-          <span>${esc(cat)}</span>${cond?`<span>· ${esc(cond)}</span>`:''}${loc?`<span>· ${esc(loc)}</span>`:''}
+        <div style="font-weight:700;font-size:15px;margin-bottom:4px">${esc(name)}</div>
+        <div style="font-family:var(--f-strong);font-weight:800;color:var(--grn);font-size:18px;margin-bottom:6px">${fmtMT(price)}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--t3);margin-bottom:8px">
+          <span>${esc(cat)}</span>${cond?`<span>· ${esc(cond)}</span>`:''}${loc?`<span>· ${esc(loc)}</span>`:''}${_getPay()?`<span>· ${esc(_getPay().split(',').join(' / '))}</span>`:''}
         </div>
-        <p style="font-size:12.5px;color:var(--t2);white-space:pre-wrap">${esc(desc)}</p>
+        <p style="font-size:13px;color:var(--t2);white-space:pre-wrap">${esc(desc)}</p>
       </div>
     </div>
-    <button class="btn btn-primary btn-block" style="margin-top:14px" onclick="closeModal();saveProduct()">${icon('check',15,2.4)} Tudo certo — publicar agora</button>
+    <button class="btn btn-primary btn-block u-mt-14" onclick="closeModal();saveProduct()">${icon('check',15,2.4)} Tudo certo — publicar agora</button>
   `, true);
 }
 
@@ -459,6 +624,13 @@ function _onPmCatPicked(cat, subcat) {
   catEl.dispatchEvent(new Event('input', { bubbles: true }));
 }
 
+// Regras do produto na Mente (a validação campo-a-campo continua em validateAllFields; isto cobre o que ela não vê).
+if(window.Mente){
+  Mente.regras
+    .definir('produto','preco',c=>{const v=Mente.valida.preco(c.price);return v.ok?true:v.razao;},{prioridade:10})
+    .definir('produto','stock',c=>(Number.isInteger(c.stock)&&c.stock>=0)?true:'O stock não pode ser negativo.',{prioridade:5});
+}
+
 async function saveProduct(){
   const name=document.getElementById('pm-name').value.trim();
   const description=document.getElementById('pm-desc').value.trim();
@@ -472,16 +644,31 @@ async function saveProduct(){
   const size=document.getElementById('pm-size').value.trim();
   const deliveryMethod=document.getElementById('pm-del').value;
 
-  if(!validateAllFields()){ toast('Verifica os campos assinalados a vermelho.','warn'); return; }
+  if(!validateAllFields()){ toast('Verifique os campos assinalados a vermelho.','warn'); return; }
   if(_imgState.length===0){toast('Adicione pelo menos uma imagem do produto.','warn');return;}
+  if(window.Mente){
+    const _r=Mente.regras.avaliar('produto',{price,stock});
+    if(!_r.ok){ toast(_r.razao,'warn'); return; }
+    // Stock a zero publica um produto já "esgotado" — pergunta antes, em vez de assumir.
+    if(stock===0 && !(await confirmDialog('O stock está a 0, por isso o produto aparece como esgotado. Publicar mesmo assim?',{title:'Stock a zero',confirmLabel:'Publicar'}))) return;
+  }
+
+  // A compressão + envio de imagens pode demorar vários segundos. Se o
+  // utilizador sair desta página a meio (Voltar, ou outra navegação SPA)
+  // antes do pedido terminar, o produto ainda deve ser publicado — mas
+  // não devemos "sequestrar" a navegação dele com um go('my-products.html')
+  // nem mostrar um toast de sucesso numa página que já não é esta.
+  let _left = false;
+  document.addEventListener('bz:spa-leave', () => { _left = true; }, { once: true });
 
   const btn=document.getElementById('pm-submit');
   const progWrap=document.getElementById('pm-progress-wrap');
   const progFill=document.getElementById('pm-progress-fill');
   const progTxt=document.getElementById('pm-progress-txt');
   setLoading(btn,true);
-  if(progWrap) progWrap.style.display='';
-  if(progFill) progFill.style.width='4%';
+  if(progWrap) progWrap.style.display='none'; // o círculo de progresso (PublishProgress) substitui a barra antiga
+  const pp = PublishProgress.start({ title:'A publicar o produto' });
+  pp.to(3,'A preparar…');
   try{
     const fd=new FormData();
     fd.append('name',name); fd.append('description',description); fd.append('price',price);
@@ -492,39 +679,54 @@ async function saveProduct(){
     if(subcategory) fd.append('subcategory',subcategory);
     fd.append('condition',condition); fd.append('color',color); fd.append('size',size);
     fd.append('deliveryMethod',deliveryMethod);
+    // Campos comerciais novos — só enviados quando preenchidos (backend aceita opcionais)
+    [['brand','pm-brand'],['deliveryTime','pm-dtime'],['warranty','pm-warranty'],['returnPolicy','pm-return']].forEach(([k,id])=>{ const v=(document.getElementById(id)?.value||'').trim(); if(v) fd.append(k,v); });
+    const _pay=_getPay(); if(_pay) fd.append('paymentMethods',_pay);
 
-    if(progTxt) progTxt.textContent=`A preparar ${_imgState.length} imagem${_imgState.length>1?'ns':''}…`;
     let done=0;
+    pp.label(`A preparar ${_imgState.length} imagem${_imgState.length>1?'ns':''}…`);
     for(const it of _imgState){
       const compressed = await compressImage(it.file);
       fd.append('images', compressed);
       done++;
-      // Compressão é ~40% do progresso mostrado; o resto (envio real)
-      // é preenchido pelo XHR a seguir — assim a barra nunca fica
-      // parada a 0% enquanto imagens grandes ainda estão a comprimir.
-      if(progFill) progFill.style.width = `${4 + Math.round((done/_imgState.length)*36)}%`;
+      // Compressão ocupa 3→30 %; o envio real (XHR) ocupa 30→92 % e o
+      // resto é a espera pelo servidor — o círculo nunca fica parado a 0 %.
+      pp.to(3 + (done/_imgState.length)*27);
     }
-    if(progTxt) progTxt.textContent='A enviar…';
+    pp.to(30,'A enviar…');
 
     const res = await (window.api?.postFormProgress
       ? api.postFormProgress('/products', fd, (frac) => {
-          if(progFill) progFill.style.width = `${40 + Math.round(frac*60)}%`;
+          pp.upload(frac);
+          if(frac>=1) pp.waitServer('A guardar o produto…');
         })
       : api.postForm('/products', fd));
-    if(progFill) progFill.style.width='100%';
     const imagesFailed=res?.data?.imageUploadErrors?.length||0, serverMsg=res?.message;
     Bazares.Analytics?.trackProductPublished(res?.data?.product||{name,description,price,stock,category});
     clearAutosave();
+    _npSaveTemplate();
+    _npSaveDefaults();
+
+    // O produto FOI publicado — isso já aconteceu no servidor e não se
+    // desfaz. O que evitamos aqui é incomodar quem já saiu desta página:
+    // sem toast a interromper o que estão a ver agora, e sem um go()
+    // a arrancá-los do sítio para onde já tinham navegado entretanto.
+    if (_left) { pp.fail(); return; }
+    await pp.done(imagesFailed>0 ? 'Produto guardado' : 'Produto publicado');
 
     if(imagesFailed>0){
       toast(serverMsg||'Produto guardado, mas algumas fotos falharam — tente adicioná-las novamente em Editar.','warn');
     } else {
-      toast('Produto publicado! <svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg>');
+      toast('Produto publicado. <svg class="ico-inline ico-fill" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4 21l3-9 6 6z"/><circle cx="18" cy="6" r="1.5"/><circle cx="14" cy="4" r="1"/><circle cx="20" cy="11" r="1"/><path d="M13 2l1.5 1.5L13 5l-1.5-1.5z"/></svg>',"ok",3800,{silent:true});
     }
-    go('my-products.html');
+    // Vai direto ao produto acabado de publicar (se o servidor devolveu o produto); senão, à lista.
+    const _newP = res?.data?.product;
+    { const _d = window.Mente ? Mente.destino('produto', _newP) : (_newP && (_newP.slug || _newP.id) ? {pagina:'product.html',params:{id:_newP.slug || _newP.id}} : {pagina:'my-products.html',params:{}}); go(_d.pagina,_d.params); }
   }catch(e){
+    pp.fail();
     setLoading(btn,false);
     if(progWrap) progWrap.style.display='none';
+    if (_left) return;
     toast(apiErrorMessage(e),'err');
   }
 }
@@ -542,9 +744,11 @@ function saveNpDraft(){
     color: document.getElementById('pm-color')?.value||'',
     size: document.getElementById('pm-size')?.value||'',
     desc: document.getElementById('pm-desc')?.value||'',
+    brand: document.getElementById('pm-brand')?.value||'', dtime: document.getElementById('pm-dtime')?.value||'',
+    warranty: document.getElementById('pm-warranty')?.value||'', ret: document.getElementById('pm-return')?.value||'', pay: _getPay(),
     savedAt: new Date().toISOString(),
   };
-  if(!draft.name && !draft.desc){ toast('Preenche pelo menos o nome ou a descrição antes de guardar.','warn'); return; }
+  if(!draft.name && !draft.desc){ toast('Preencha pelo menos o nome ou a descrição antes de guardar.','warn'); return; }
   let drafts = [];
   try{ drafts = JSON.parse(localStorage.getItem('bz_np_drafts')||'[]'); }catch{ drafts = []; }
   drafts.unshift(draft);
@@ -560,17 +764,17 @@ function openPmDrafts(){
       <b>${esc(d.name || 'Sem nome')}</b>
       <span>${d.price ? fmtMT(Number(d.price))+' · ' : ''}${new Date(d.savedAt).toLocaleDateString('pt-PT')}</span>
       <div style="display:flex;gap:8px;margin-top:8px">
-        <button type="button" class="btn btn-primary btn-sm" style="flex:1" onclick="restoreNpDraft(${d.id})">Restaurar</button>
+        <button type="button" class="btn btn-primary btn-sm u-flex1" onclick="restoreNpDraft(${d.id})">Restaurar</button>
         <button type="button" class="btn btn-ghost btn-sm" onclick="deleteNpDraft(${d.id})" aria-label="Eliminar rascunho">${icon('trash',14,2)}</button>
       </div>
     </div>`).join('')
-    : `<p style="font-size:12.5px;color:var(--t4);text-align:center;padding:20px 0">Ainda não tens rascunhos guardados.</p>`;
-  const html = `<div class="card" style="max-width:420px">
-    <h3 style="margin-bottom:4px">Rascunhos</h3>
-    <p style="font-size:12.5px;color:var(--t3);margin-bottom:16px">Nota: as fotos não são guardadas — volta a adicioná-las ao restaurar.</p>
-    <div style="display:flex;flex-direction:column;gap:8px">${list}</div>
-    <button type="button" class="btn btn-ghost btn-block" style="margin-top:16px" onclick="saveNpDraft();closeModal();openPmDrafts()">${icon('folder',15,2)} Guardar rascunho atual</button>
-    <button class="btn btn-ghost btn-block" style="margin-top:8px" onclick="closeModal()">Fechar</button>
+    : `<p style="font-size:13px;color:var(--t4);text-align:center;padding:20px 0">Ainda não tem rascunhos guardados.</p>`;
+  const html = `<div class="card u-maxw-420">
+    <h3 class="u-mb-4">Rascunhos</h3>
+    <p style="font-size:13px;color:var(--t3);margin-bottom:16px">Nota: as fotos não são guardadas — volta a adicioná-las ao restaurar.</p>
+    <div class="u-flex-col-g8">${list}</div>
+    <button type="button" class="btn btn-ghost btn-block u-mt-16" onclick="saveNpDraft();closeModal();openPmDrafts()">${icon('folder',15,2)} Guardar rascunho atual</button>
+    <button class="btn btn-ghost btn-block u-mt-8" onclick="closeModal()">Fechar</button>
   </div>`;
   openModal(html);
 }
@@ -583,6 +787,7 @@ function restoreNpDraft(id){
   set('pm-cat', d.cat); set('pm-loc', d.loc); set('pm-del', d.del);
   set('pm-cond', d.cond); set('pm-color', d.color); set('pm-size', d.size);
   set('pm-desc', d.desc);
+  set('pm-brand', d.brand); set('pm-dtime', d.dtime); set('pm-warranty', d.warranty); set('pm-return', d.ret); _setPay(d.pay);
   const descEl = document.getElementById('pm-desc'), descCount = document.getElementById('pm-desc-count');
   if(descEl && descCount){
     const len = descEl.value.length;

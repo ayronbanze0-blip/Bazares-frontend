@@ -2,52 +2,37 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Home — Bazares</title>
+<title>Home — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Home no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Home no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/home.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Home — Bazares">
-<meta property="og:description" content="Home no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Home — Sokofy">
+<meta property="og:description" content="Home no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/home.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Home — Bazares">
-<meta name="twitter:description" content="Home no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Home — Sokofy">
+<meta name="twitter:description" content="Home no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <style>
 /* ══════════════════════════════════════════════════════════════════
    HOME — reescrita de raiz (31 Jul 2026).
@@ -64,10 +49,8 @@
   .home-wrap{max-width:none;margin:0}
 }
 body{background:var(--bg)}
-.home-section{margin-bottom:20px}
+.home-section{margin-bottom:var(--sp-8)}
 .home-section:last-child{margin-bottom:0}
-.home-section-title{font-size:12.5px;font-weight:800;letter-spacing:.01em;color:var(--t3);margin-bottom:10px;padding:0 2px 0 10px;text-transform:uppercase;position:relative}
-.home-section-title::before{content:'';position:absolute;left:0;top:2px;bottom:2px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--b-500),var(--a-500))}
 
 .chip-strip{scrollbar-width:none}
 .chip-strip::-webkit-scrollbar{display:none}
@@ -77,53 +60,35 @@ body{background:var(--bg)}
 /* ── Cartão de saudação — avatar próprio com anel + botão de
    história, saudação, e (para vendedores) atalhos rápidos de
    publicação. Para quem não vende, cai numa barra de pesquisa. ──── */
-.hh-card{padding:12px}
 .hh-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .hh-user{display:flex;align-items:center;gap:9px;min-width:0}
-.hh-avatar-wrap{position:relative;flex-shrink:0;width:38px;height:38px;border-radius:50%;padding:2px;background:linear-gradient(135deg,var(--g-green),#F59E0B)}
+.hh-avatar-wrap{position:relative;flex-shrink:0;width:38px;height:38px;border-radius:50%;padding:2px;background:linear-gradient(135deg,var(--b-400),var(--b-700))}
 .hh-avatar-wrap .store-ring-inner{width:100%;height:100%;border-radius:50%;overflow:hidden;border:2px solid var(--surf)}
 .hh-avatar-add{position:absolute;bottom:-1px;right:-1px;width:15px;height:15px;border-radius:50%;background:var(--b-500);color:#fff;
   border:2px solid var(--surf);display:flex;align-items:center;justify-content:center}
 .hh-greet{font-family:var(--f-display);font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hh-sub{font-size:10px;color:var(--t3);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hh-level{flex-shrink:0;display:flex;align-items:center;gap:5px;background:var(--surf2);border:1px solid var(--brd);
-  color:var(--a-700);padding:4px 8px;border-radius:var(--pill);font-size:10.5px;font-weight:800;cursor:pointer;white-space:nowrap}
-.hh-level svg{color:var(--a-500)}
+.hh-sub{font-size:11px;color:var(--t3);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ── Linha do topo: cartão de saudação + mini-cartão de carteira,
    lado a lado (a carteira nunca tem menos de 148px, por isso empilha
    por baixo em ecrãs muito estreitos). ─────────────────────────────── */
-.hh-row{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap}
-.hh-row .hh-card{flex:1 1 200px}
-.hh-wallet-card{flex:1 1 148px;min-width:148px;padding:10px 11px;position:relative;display:flex;flex-direction:column;justify-content:center;gap:3px;cursor:pointer}
-.hh-wallet-label{display:flex;align-items:center;gap:5px;font-size:10px;font-weight:700;color:var(--t3);padding-right:20px}
-.hh-wallet-label svg{color:var(--t4);flex-shrink:0}
-.hh-wallet-bottom{display:flex;align-items:center;justify-content:space-between;gap:6px}
-.hh-wallet-amt{font-family:var(--f-display);font-size:23px;font-weight:900;letter-spacing:-.02em;color:var(--grn);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.05}
-.hh-wallet-amt small{font-size:11px;font-weight:700;color:var(--t3);margin-right:2px}
 .hh-wallet-eye{flex-shrink:0;background:none;border:none;color:var(--t4);cursor:pointer;padding:1px;display:flex;align-items:center;transition:color .15s ease;margin-left:1px}
-.hh-wallet-chev{flex-shrink:0;color:var(--t4);display:flex;align-items:center;opacity:.7}
 @media(max-width:420px){
-  .hh-row{flex-wrap:nowrap;flex-direction:column}
-  .hh-row .hh-card,.hh-wallet-card{flex-basis:auto;width:100%;min-width:0}
   .hh-greet,.hh-sub{max-width:none}
 }
 .hh-wallet-eye:active{transform:scale(.85)}
-.hh-wallet-add{position:absolute;top:7px;right:7px;width:18px;height:18px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
-  background:transparent;color:var(--t4);border:1.3px solid var(--brd2);border-radius:50%;cursor:pointer;transition:var(--ease)}
-.hh-wallet-add:active{transform:scale(.85);background:var(--surf2)}
 
 /* ── Barra de pesquisa — entrada directa para produtos, sem repetir
    a barra do topbar (que já existe, mas fica escondida no scroll). */
 .hh-search{display:flex;align-items:center;gap:8px;background:var(--surf2);border:1.5px solid var(--brd);border-radius:var(--pill);
-  padding:9px 14px;margin-top:10px;color:var(--t3);font-size:12.5px;cursor:pointer}
+  padding:9px 14px;margin-top:10px;color:var(--t3);font-size:13px;cursor:pointer}
 
 /* ── Atalhos rápidos de publicação (Publicar / Foto / Reel / Enquete) */
 .hh-quick-row{display:flex;gap:6px;margin-top:8px}
 .hh-quick{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;background:none;border:1.5px solid var(--brd);
-  border-radius:var(--pill);padding:5px 4px;cursor:pointer;font-size:10.5px;font-weight:700;color:var(--t2);font-family:var(--f-body);white-space:nowrap}
+  border-radius:var(--pill);padding:5px 4px;cursor:pointer;font-size:11px;font-weight:700;color:var(--t2);font-family:var(--f-body);white-space:nowrap}
 .hh-quick:active{transform:scale(.96);background:var(--surf2)}
-.hh-quick-ico{width:16px;height:16px;border-radius:5px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hh-quick-ico{width:16px;height:16px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 
 /* ── Composer ─────────────────────────────────────────────────── */
 .fc-composer{border:1px solid var(--brd)!important;box-shadow:var(--sh0);overflow:visible!important}
@@ -131,7 +96,7 @@ body{background:var(--bg)}
 .fc-actions-scroll{display:flex;align-items:center;gap:12px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
   -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%)}
 .fc-actions-scroll::-webkit-scrollbar{display:none}
-.fc-action{display:flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--t2);cursor:pointer;flex-shrink:0}
+.fc-action{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--t2);cursor:pointer;flex-shrink:0}
 .fc-action svg{flex-shrink:0}
 .fc-publish-btn{margin-left:auto;flex-shrink:0;background:var(--g-green);color:#fff;border:none;border-radius:var(--pill);
   padding:6px 15px;font-size:12px;font-weight:800;font-family:var(--f-body);cursor:pointer;box-shadow:var(--sh-green);transition:transform .12s ease,box-shadow .15s ease}
@@ -141,14 +106,6 @@ body{background:var(--bg)}
    composer (metade de cima é o composer), atalho para a página de
    Reels. Altura reduzida a metade (pedido do Darwin) — icon/gaps/
    padding encolhidos proporcionalmente. ── */
-.reels-quickcard{flex:1;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:var(--rl);
-  background:var(--g-reels);color:#fff;text-decoration:none;box-shadow:var(--sh0);min-height:0}
-.reels-quickcard-ico{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.reels-quickcard-ico svg{width:14px;height:14px}
-.reels-quickcard-text{min-width:0}
-.reels-quickcard-text b{display:block;font-family:var(--f-display);font-size:12px;font-weight:800}
-.reels-quickcard-text span{display:block;font-size:9.5px;opacity:.9;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.reels-quickcard-cta{flex-shrink:0;background:rgba(255,255,255,.22);color:#fff;font-size:9.5px;font-weight:800;padding:4px 9px;border-radius:var(--pill);white-space:nowrap;margin-left:auto}
 
 /* ── Banner promocional — cartão cheio de cor a convidar a vender
    mais / assinar Premium. Roda entre 5 "vantagens" (título, subtítulo,
@@ -157,33 +114,14 @@ body{background:var(--bg)}
    empurrar o resto da página (era isso que causava o "salto" a cada
    5s). Altura reduzida a metade (pedido do Darwin), a par do cartão
    Reels ao lado. ── */
-.promo-banner{position:relative;display:flex;flex-direction:column;gap:6px;padding:9px;border-radius:var(--rl);
-  background:var(--g-green);color:#fff;text-decoration:none;flex-shrink:0;width:150px;overflow:hidden;box-shadow:var(--sh-green);
-  transition:background-color .35s ease}
 .promo-banner--full{width:100%;flex-direction:row;align-items:center;gap:14px;padding:16px 20px;height:auto!important}
 .promo-banner--full .promo-banner-text{order:1}
 .promo-banner--full em{order:2}
 .promo-banner--full .promo-img-frame{order:3}
-.promo-img-frame{position:relative;z-index:1;flex-shrink:0;border-radius:9px;overflow:hidden;background:var(--promo-color,var(--g-green));width:100%;height:30px}
 .promo-banner--full .promo-img-frame{width:120px;height:72px;margin-left:auto}
-.promo-img-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.5;transition:opacity .3s ease}
-.promo-img-frame img.promo-img-out{opacity:0}
 /* Degradê a fundir a foto com a cor do banner — em vez de a imagem
    parecer um recorte colado por cima, dissolve-se no fundo colorido. */
-.promo-img-frame::after{
-  content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(115deg,var(--promo-color,var(--g-green)) 0%,transparent 68%);
-}
-.promo-banner-text{position:relative;z-index:1;min-width:0;flex:1}
-.promo-banner b{display:block;font-family:var(--f-display);font-size:11.5px;font-weight:800;line-height:1.2;transition:opacity .3s ease;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.promo-banner .promo-sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;
-  font-size:9.5px;opacity:.9;line-height:1.25;margin-top:2px;transition:opacity .3s ease;max-height:calc(9.5px*1.25)}
-.promo-banner b.promo-txt-out,.promo-banner .promo-sub.promo-txt-out{opacity:0}
-.promo-banner em{position:relative;z-index:1;flex-shrink:0;font-style:normal;align-self:flex-start;background:#fff;color:var(--b-700);
-  font-size:10px;font-weight:800;padding:5px 11px;border-radius:var(--pill);white-space:nowrap}
 .promo-banner--full em{align-self:center;font-size:12px;padding:9px 16px}
-.promo-banner:focus-visible{outline-offset:2px;border-radius:var(--rl)}
 
 /* ── Botão flutuante "gostei rápido" sobre a imagem do post ─────── */
 /* Canto superior esquerdo — evita colidir com o selo "Produto
@@ -196,7 +134,7 @@ body{background:var(--bg)}
 
 /* ── Selo "Produto disponível" + mini-cartão de compra flutuante,
    para publicações associadas a um produto (ver feedCardHtml). ──── */
-.fc-avail-badge{position:absolute;top:12px;right:12px;background:var(--g-green);color:#fff;font-size:10.5px;font-weight:800;
+.fc-avail-badge{position:absolute;top:12px;right:12px;background:var(--g-green);color:#fff;font-size:12px;font-weight:800;
   padding:5px 10px 5px 8px;border-radius:var(--pill);display:flex;align-items:center;gap:4px;box-shadow:var(--sh1);z-index:2}
 .fc-shop-card{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);
   backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:var(--rl);padding:6px 12px 6px 6px;box-shadow:var(--sh2);
@@ -205,9 +143,9 @@ body{background:var(--bg)}
 .fc-shop-thumb{width:36px;height:36px;border-radius:var(--r);overflow:hidden;flex-shrink:0;background:var(--surf2)}
 .fc-shop-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .fc-shop-info{display:flex;flex-direction:column;min-width:0}
-.fc-shop-info b{font-size:11.5px;font-weight:700;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
-.fc-shop-info span{font-size:9.5px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
-.fc-shop-price{font-size:12.5px;font-weight:800;color:var(--b-700);margin-left:2px;flex-shrink:0}
+.fc-shop-info b{font-size:12px;font-weight:700;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
+.fc-shop-info span{font-size:12px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
+.fc-shop-price{font-size:13px;font-weight:800;color:var(--b-700);margin-left:2px;flex-shrink:0}
 /* .fc-buy-bar / .fc-buy-price / .fc-buy-btn agora vivem em css/style.css
    (partilhado com o visualizador de Histórias) — substituem o antigo
    .fc-linked-product-chip usado só aqui. */
@@ -215,36 +153,18 @@ body{background:var(--bg)}
 /* ── Tabs do feed (Para si / Seguindo / Amigos / Lojas / Novidades) ── */
 .tab-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--b-500);margin-left:4px;vertical-align:middle}
 
-/* ── Cartão "Nível e desafios" — anel de progresso à esquerda (SVG),
-   lista de missões à direita. Substitui a barra horizontal + cartão
-   separado das versões anteriores por uma composição só. ─────────── */
-.mission-card{display:none;border:1px solid var(--brd);border-radius:var(--rl);background:var(--surf);padding:14px;gap:14px;align-items:center}
-.mission-ring{position:relative;width:64px;height:64px;flex-shrink:0}
-.mission-ring svg{transform:rotate(-90deg)}
-.mission-ring-num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;line-height:1.1}
-.mission-ring-num b{font-family:var(--f-display);font-size:17px;font-weight:800;color:var(--text)}
-.mission-ring-num span{font-size:8.5px;color:var(--t4);text-transform:uppercase;letter-spacing:.03em}
-.mission-list{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}
-.mission-row{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--t2)}
-.mission-row.done{color:var(--t4)}
-.mission-row.done b{text-decoration:line-through}
-.mission-check{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--brd2);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:transparent}
-.mission-row.done .mission-check{background:var(--b-500);border-color:var(--b-500);color:#fff}
-.mission-row b{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mission-row em{font-style:normal;font-weight:800;font-size:10.5px;color:var(--a-700);flex-shrink:0}
-
 /* ── Comunidades — chips com ícone (não depende de imagem de
    produto, funciona mesmo em categorias sem fotos boas). ─────────── */
 .comm-chip{flex-shrink:0;width:96px;text-align:center;padding:14px 8px;border-radius:var(--rl);border:1px solid var(--brd);
   background:var(--surf);cursor:pointer;transition:transform .12s ease,border-color .15s ease,box-shadow .15s ease}
 .comm-chip:active{transform:scale(.95);border-color:var(--b-200)}
 .comm-chip-ico{width:38px;height:38px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;background:var(--b-50);color:var(--b-600)}
-.comm-chip b{display:block;font-size:11px;font-weight:700;color:var(--text);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.comm-chip span{display:block;font-size:9.5px;color:var(--t4);margin-top:2px}
+.comm-chip b{display:block;font-size:12px;font-weight:700;color:var(--text);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.comm-chip span{display:block;font-size:12px;color:var(--t4);margin-top:2px}
 
 .store-ring-inner{width:100%;height:100%;border-radius:50%;overflow:hidden;border:2px solid var(--surf)}
 
-.feed-tab-btn{background:none;border:none;padding:10px 2px;font-size:13.5px;font-weight:700;color:var(--t4);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;flex-shrink:0;white-space:nowrap;transition:color .2s ease,border-color .2s ease,transform .12s ease}
+.feed-tab-btn{background:none;border:none;padding:10px 2px;font-size:14px;font-weight:700;color:var(--t4);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;flex-shrink:0;white-space:nowrap;transition:color .2s ease,border-color .2s ease,transform .12s ease}
 .feed-tab-btn.active{color:var(--grn);border-bottom-color:var(--grn)}
 .feed-tab-btn:active{transform:scale(.96)}
 
@@ -266,19 +186,437 @@ body{background:var(--bg)}
    Em vez disso, o preço (e a barra de gosto/comentário, se existir)
    ficam sempre ancorados ao fundo, ocupando esse espaço. */
 .reco-strip .pc-compact .p-price-row{margin-top:6px!important}
-.reco-strip .pc-compact .p-store{font-size:9.5px;margin-bottom:4px;flex-shrink:0}
+.reco-strip .pc-compact .p-store{font-size:11px;margin-bottom:4px;flex-shrink:0}
 .reco-strip .pc-compact .p-store-name{max-width:70px}
-.reco-strip .pc-compact .p-name{font-size:12.5px;margin-bottom:5px;line-height:1.3;-webkit-line-clamp:2}
+.reco-strip .pc-compact .p-name{font-size:13px;margin-bottom:5px;line-height:1.3;-webkit-line-clamp:2}
 .reco-strip .pc-compact .p-loc{
-  font-size:8.5px;line-height:1.3;margin-top:2px;flex-shrink:0;
+  font-size:11px;line-height:1.3;margin-top:2px;flex-shrink:0;
   display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;
   overflow:hidden;white-space:normal;
 }
 .reco-strip .pc-compact .p-loc .ico-inline{margin-right:2px}
 .reco-strip .pc-compact .p-price{font-size:15px}
-.reco-strip .pc-compact .p-price-old{font-size:10px}
-.reco-strip .pc-compact .p-badge{font-size:9px;padding:2px 7px}
-.reco-strip .pc-compact .stock-low{font-size:9px}
+.reco-strip .pc-compact .p-price-old{font-size:11px}
+.reco-strip .pc-compact .p-badge{font-size:11px;padding:2px 7px}
+.reco-strip .pc-compact .stock-low{font-size:11px}
+
+
+/* ── Tendências (mockup): 3 cartões que enchem a largura, imagem mais alta,
+   texto em escala do sistema (11 loja · 14 título · 12 apoio · 16 preço).
+   Só afecta #trending-strip — "Produtos para si" mantém a faixa horizontal. ── */
+#trending-strip.reco-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3);overflow:visible;padding:0}
+#trending-strip .pc-compact{width:auto;min-width:0;height:auto;align-self:stretch}
+#trending-strip .pc-compact .p-img{height:auto;aspect-ratio:1/1.12}
+#trending-strip .pc-compact .p-body{padding:var(--sp-3) 10px}
+#trending-strip .pc-compact .p-store{font-size:11px;font-weight:500;letter-spacing:.02em;margin-bottom:var(--sp-1);gap:6px}
+#trending-strip .pc-compact .p-store-name{max-width:none;min-width:0;flex:1}
+#trending-strip .pc-compact .p-name{font-size:14px;font-weight:700;line-height:1.3;margin-bottom:var(--sp-1);min-height:calc(2 * 1.3em)}
+#trending-strip .pc-compact .p-loc{font-size:12px;line-height:1.35;margin-top:0}
+#trending-strip .pc-compact .p-price-row{margin-top:auto!important;padding-top:var(--sp-2)}
+#trending-strip .pc-compact .p-price-row>div:first-child{min-width:0}
+#trending-strip .pc-compact .p-price{font-size:16px;font-weight:700}
+#trending-strip .pc-compact .p-price-old{font-size:12px}
+#trending-strip .pc-compact .p-price-row{flex-wrap:wrap;gap:0 var(--sp-2)}
+#trending-strip .pc-compact .stock-low{font-size:11px}
+
+/* ═══ HOME — redesenho v2 (tokens do design system, ver css/style.css) ═══ */
+.home-section--tight{margin-bottom:var(--sp-3)}
+.home-section--cozy{margin-bottom:var(--sp-4)}
+
+/* Cartão de topo: saudação + carteira num só cartão (antes eram dois a competir) */
+.home-hero{padding:var(--sp-4)}
+.home-hero .hh-greet{font-size:15px}
+.home-hero .hh-sub{font-size:12px;margin-top:2px}
+.home-hero-user{display:flex;align-items:center;gap:var(--sp-3);min-width:0}
+.home-hero .hh-search{margin-top:var(--sp-3)}
+.home-hero-wallet{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);margin-top:var(--sp-3);padding-top:var(--sp-3);border-top:1px solid var(--brd);cursor:pointer}
+.home-hero-wallet-label{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--t4);white-space:nowrap}
+.home-hero-wallet-label svg{flex-shrink:0}
+.home-hero-wallet-right{display:flex;align-items:center;gap:var(--sp-3);min-width:0}
+.hh-wallet-amt{font-family:var(--f-strong);font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.1;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hh-wallet-amt small{font-size:12px;font-weight:600;color:var(--t4);margin-left:2px}
+.home-hero-wallet-add{flex-shrink:0;width:32px;height:32px;border-radius:50%;border:none;background:var(--b-50);color:var(--b-700);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .12s ease,background-color .12s ease}
+.home-hero-wallet-add:active{transform:scale(.92)}
+[data-theme=dark] .home-hero-wallet-add{background:rgba(var(--ac-0-224-67-rgb),0.14);color:var(--b-400)}
+
+/* ═══ HERO v2 (cópia melhorada do cartão saudação + carteira) ═══ */
+.hero-v2{padding:var(--sp-4);border-radius:22px}
+.hero-v2 .hh-avatar-wrap{width:52px;height:52px;padding:2.5px}
+.hero-v2 .hh-avatar-add{width:18px;height:18px;bottom:-2px;right:-2px}
+.hero-v2 .hh-greet{font-size:18px;letter-spacing:-.02em}
+.hero-v2 .hh-sub{font-size:13px;margin-top:3px}
+.hw2{position:relative;overflow:hidden;margin-top:var(--sp-4);padding:16px;border-radius:18px;color:#fff;cursor:pointer;
+  background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 55%),var(--g-hero);
+  box-shadow:0 10px 24px -12px rgba(var(--ac-1-146-47-rgb),0.55),inset 0 1px 0 rgba(255,255,255,.18)}
+.hw2::after{content:"";position:absolute;right:-26px;bottom:-34px;width:120px;height:120px;border-radius:50%;border:18px solid rgba(255,255,255,.07);pointer-events:none}
+.hw2-top{display:flex;align-items:center;justify-content:space-between}
+.hw2-label{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;opacity:.88}
+.hw2-eye{color:#fff;opacity:.85;padding:6px;margin:-6px -6px -6px 0}
+.hw2-amt{font-family:var(--f-strong);font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:8px 0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hw2-amt small{font-size:14px;font-weight:600;opacity:.8;margin-right:4px}
+.hw2-amt .spinner{border-color:rgba(255,255,255,.35);border-top-color:#fff}
+.hw2-actions{position:relative;z-index:1;display:flex;gap:8px}
+.hw2-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:38px;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:13px;font-weight:700;cursor:pointer;transition:transform .12s ease,background-color .12s ease}
+.hw2-btn--main{background:#fff;color:var(--b-800);border-color:#fff}
+.hw2-btn:active{transform:scale(.96)}
+[data-theme=dark] .hw2{box-shadow:0 10px 24px -12px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.1)}
+
+
+
+/* ═══ Saudação + carteira (mockup): dois cartões compactos lado a lado ═══
+   Tipografia do sistema: 16/700 título, 12/400 apoio; espaçamento 8·12·16. */
+.hx-top{display:flex;flex-wrap:wrap;gap:var(--sp-3);align-items:stretch}
+.hx-card{background:var(--surf);border:1px solid var(--brd);border-radius:var(--radius-md,16px);box-shadow:var(--shadow-sm);padding:var(--sp-3)}
+.hx-greet-card{flex:1 1 150px;min-width:0;display:flex;align-items:center;gap:var(--sp-2)}
+.hx-greet-text{min-width:0;flex:1}
+.hx-greet-card .hh-avatar-wrap{width:44px;height:44px;padding:2.5px}
+.hx-greet-card .hh-avatar-add{width:18px;height:18px;bottom:-3px;right:-3px}
+.hx-greet-card .hh-greet{font-size:16px;font-weight:700;line-height:1.25;letter-spacing:-.01em;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hx-greet-card .hh-sub{font-size:12px;font-weight:400;line-height:1.35;margin-top:2px;color:var(--t3);white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hx-wallet-card{flex:1 1 150px;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:var(--sp-2);cursor:pointer}
+.hx-wallet-row{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-2);min-width:0}
+.hx-wallet-label{display:flex;align-items:center;gap:6px;min-width:0;font-size:12px;font-weight:500;line-height:1.3;color:var(--t3);white-space:nowrap}
+.hx-wallet-label svg{flex-shrink:0}
+.hx-wallet-label>span{overflow:hidden;text-overflow:ellipsis}
+.hx-eye{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:0;background:none;color:var(--t3);cursor:pointer}
+.hx-circle-btn,.hx-arrow-btn{flex-shrink:0;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;transition:transform .12s ease}
+.hx-circle-btn{border:1.5px solid var(--t4);background:none;color:var(--t3)}
+.hx-arrow-btn{border:0;background:none;color:var(--t3)}
+.hx-circle-btn:active,.hx-arrow-btn:active{transform:scale(.9)}
+.hx-amt{min-width:0;font-family:var(--f-strong);font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--b-600);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hx-amt small{font-size:14px;font-weight:600;color:var(--t3);margin-right:2px}
+[data-theme=dark] .hx-amt{color:var(--b-400)}
+
+/* ═══ FEED: organização — descoberta primeiro, abas coladas ao feed ═══ */
+.feed-tabs-bar{position:sticky;top:var(--tb-h,64px);z-index:20;margin:0 0 var(--sp-3);background:var(--bg);border-bottom:1px solid var(--brd)}
+@media(max-width:640px){.feed-tabs-bar{margin:0 -14px var(--sp-3);padding:0 14px}}
+.feed-tabs-bar .card{border:0;box-shadow:none;background:none;padding:0 2px!important}
+.feed-tabs-bar .feed-tab-btn{padding:13px 2px}
+.home-section.home-social{padding-top:0}
+
+/* Entradas rápidas (Reels + convite): compactas e calmas — a Home é o feed, não estes cartões */
+.quick-row{display:flex;gap:var(--sp-3);align-items:stretch}
+.reels-quickcard{flex:1;min-width:0;height:76px;display:flex;align-items:center;gap:var(--sp-2);padding:0 var(--sp-3);border-radius:var(--radius-md);background:var(--surf);border:1px solid var(--brd);box-shadow:var(--shadow-sm);color:var(--text);text-decoration:none}
+.reels-quickcard-ico{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--g-reels);color:#fff;display:flex;align-items:center;justify-content:center}
+.reels-quickcard-ico svg{width:18px;height:18px}
+.reels-quickcard-text{min-width:0}
+.reels-quickcard-text b{display:block;font-family:var(--f-display);font-size:14px;font-weight:700;line-height:1.2}
+.reels-quickcard-text span{display:block;margin-top:2px;font-size:12px;color:var(--t4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+:root{--promo-tone:color-mix(in srgb,var(--b-500) 84%,#fff)}
+.promo-banner{--promo-color:var(--promo-tone);position:relative;flex:1;min-width:0;height:76px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:var(--sp-1);padding:0 var(--sp-3);border:1px solid transparent;border-radius:var(--radius-md);background:var(--promo-tone);color:#fff;text-decoration:none;overflow:hidden;text-shadow:0 1px 2px rgba(0,40,80,.28)}
+.promo-banner-text{position:relative;z-index:1;min-width:0;max-width:100%}
+.promo-banner b{display:block;font-family:var(--f-display);font-size:13px;font-weight:700;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .3s ease}
+.promo-banner .promo-sub{display:block;font-size:11px;line-height:1.3;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .3s ease}
+.promo-banner b.promo-txt-out,.promo-banner .promo-sub.promo-txt-out{opacity:0}
+.promo-banner em{position:relative;z-index:1;font-style:normal;background:#fff;color:var(--b-700);font-size:11px;font-weight:700;padding:3px 10px;border-radius:var(--pill);white-space:nowrap}
+.promo-img-frame{position:absolute;top:0;right:0;bottom:0;width:42%;overflow:hidden;background:var(--promo-color,var(--g-green))}
+.promo-img-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.35;transition:opacity .3s ease}
+.promo-img-frame img.promo-img-out{opacity:0}
+.promo-img-frame::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--promo-color,var(--g-green)) 0%,transparent 85%)}
+.promo-banner--full{flex:none;width:100%;height:auto;min-height:76px;flex-direction:row;align-items:center;justify-content:space-between;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4)}
+.promo-banner--full .promo-banner-text{flex:1}
+.promo-banner--full em{font-size:12px;padding:6px 14px}
+.promo-banner--full .promo-img-frame{width:36%}
+.promo-banner:focus-visible{outline-offset:2px}
+
+/* ═══════════════════════════════════════════════════════════════════
+   HOME — POLIMENTO (Out 2026). Camada final, só visual: não altera
+   lógica, IDs nem o feed. Mesma linguagem da nova Carteira/Dashboard
+   (cartão verde com anéis, botões em pílula, cantos 20–26px).
+   Interruptor antigo continua: localStorage.bz_ui_v1=1 → desenho v1.
+   ═══════════════════════════════════════════════════════════════════ */
+.home-wrap{padding-top:2px}
+.home-section--cozy{margin-bottom:var(--sp-5)}
+
+/* — Topo: mesmo layout compacto de antes (saudação + carteira lado a lado), carteira com fundo verde — */
+.hx-wallet-card{position:relative;overflow:hidden;isolation:isolate;border:0;color:#fff;
+  background:radial-gradient(120% 90% at 100% -10%,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 55%),var(--g-hero);
+  box-shadow:0 10px 22px -14px rgba(var(--ac-1-70-26-rgb),0.7),inset 0 1px 0 rgba(255,255,255,.2)}
+.hx-wallet-card::after{content:'';position:absolute;z-index:-1;right:-40px;bottom:-60px;width:130px;height:130px;border-radius:50%;border:1.5px solid rgba(255,255,255,.12);pointer-events:none}
+.hx-wallet-card .hx-wallet-label{color:rgba(255,255,255,.85)}
+.hx-wallet-card .hx-circle-btn{border-color:rgba(255,255,255,.7);color:#fff}
+.hx-wallet-card .hx-eye{color:rgba(255,255,255,.9)}
+.hx-wallet-card .hx-amt,[data-theme=dark] .hx-wallet-card .hx-amt{color:#fff}
+.hx-wallet-card .hx-amt small{color:rgba(255,255,255,.78)}
+.hx-wallet-card .hx-amt .spinner{border-color:rgba(255,255,255,.35);border-top-color:#fff}
+
+/* — Histórias — */
+#stories-bar>*{scroll-snap-align:start}
+
+/* — Compositor — */
+.fc-composer{border-radius:22px!important;box-shadow:var(--shadow-md)!important;padding:14px 16px!important}
+.fc-composer .tap-fx>div[style*="flex:1"]{min-height:42px;display:flex;align-items:center;font-size:var(--fs-sm,13.5px)!important;background:var(--surf2)!important;border-color:transparent!important}
+.fc-action{min-height:36px;padding:0 12px;border-radius:999px;background:var(--surf2);font-size:13px;gap:6px;transition:transform .12s ease,background .15s ease}
+.fc-action:active{transform:scale(.95);background:var(--surf3)}
+.fc-actions-scroll{gap:8px}
+.fc-publish-btn{min-height:38px;padding:0 20px;font-size:13px}
+
+/* — Reels + promoção — */
+.quick-row{gap:var(--sp-3)}
+.reels-quickcard{height:84px;border-radius:20px;box-shadow:var(--shadow-md)}
+.reels-quickcard-ico{width:42px;height:42px;box-shadow:0 8px 16px -8px rgba(0,0,0,.35)}
+.reels-quickcard-ico svg{width:20px;height:20px}
+.promo-banner{height:84px;border-radius:20px}
+.promo-banner--full{height:auto;min-height:84px;border-radius:22px}
+
+/* — Cabeçalhos de secção — */
+.home-wrap .sec-head{margin-bottom:var(--sp-3)}
+.home-wrap .sec-title{font-size:18px;letter-spacing:-.02em}
+.home-wrap .sec-link{min-height:34px;display:inline-flex;align-items:center;margin:0;padding:0 14px;border-radius:999px;border:1.5px solid var(--brd);background:var(--surf);color:var(--text);font-size:var(--fs-sm,13px)}
+.home-wrap .sec-link:active{transform:scale(.97)}
+
+/* — Cartões de produto nas faixas — */
+.reco-strip{gap:12px;padding:2px 2px 8px;scroll-snap-type:x proximity}
+.reco-strip .pc-compact{scroll-snap-align:start;border-radius:20px;box-shadow:var(--shadow-sm)}
+#trending-strip .pc-compact{border-radius:18px}
+
+/* — Comunidades — */
+.comm-chip{width:104px;padding:16px 8px 14px;border-radius:20px;box-shadow:var(--shadow-sm)}
+.comm-chip-ico{width:44px;height:44px;margin-bottom:10px}
+.comm-chip b{font-size:12px}
+.comm-chip span{font-size:11px}
+
+/* — Abas do feed — */
+.feed-tabs-bar{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}
+.feed-tabs-bar .chip-strip{gap:26px!important}
+.feed-tab-btn{font-size:14px;padding:14px 2px;border-bottom-width:3px;border-radius:0}
+.feed-tab-btn.active{border-bottom-color:var(--b-500)}
+
+/* — Feed: em mobile já vai de ponta a ponta com faixa entre publicações (css/style.css);
+     em ecrã largo, cartões arredondados. — */
+@media(min-width:641px){
+  #feed-list{gap:14px!important}
+  #feed-list .feed-card{border:1px solid var(--brd)!important;border-radius:22px!important;box-shadow:var(--shadow-sm);margin-bottom:0}
+}
+
+/* — Cartões nas faixas: nomes de loja nunca partem letra a letra — */
+.reco-strip .p-store-name,#trending-strip .p-store-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#trending-strip .p-body>div[style*="font-size:11px"]{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* — Promoção ao lado do Reels: só título (2 linhas) + botão; o subtítulo só cabe na versão larga — */
+.promo-banner{overflow:hidden}
+.quick-row .promo-banner:not(.promo-banner--full){gap:6px}
+.quick-row .promo-banner:not(.promo-banner--full) .promo-sub{display:none}
+.quick-row .promo-banner:not(.promo-banner--full) b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
+.quick-row .promo-banner:not(.promo-banner--full) em{padding:6px 14px}
+
+/* — Acessibilidade — */
+.hz-w-btn:focus-visible,.fc-action:focus-visible,.fc-publish-btn:focus-visible,.feed-tab-btn:focus-visible,.home-wrap .sec-link:focus-visible{outline:2px solid var(--b-500);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.hz{animation:none}.hz-wallet,.hz-w-btn,.fc-action{transition:none}}
+
+/* ─── Home v2 (protótipo): atalhos, selo, ícones de secção — tudo SVG ─── */
+.hp-wallet{flex-wrap:wrap;row-gap:6px}
+.hp-wallet-main{flex:1 1 auto;min-width:0}
+.hp-wallet-label{white-space:nowrap}
+.hp-secure{flex:1 0 100%;display:flex;align-items:center;justify-content:center;gap:5px;font-size:11px;font-weight:600;color:var(--grn,var(--b-700));border-top:1px dashed var(--brd);padding-top:6px;margin-top:2px}
+.hp-secure svg{flex:none}
+.qg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.qg.qg2{margin-top:0}
+.q{display:block;border-radius:16px;padding:9px 10px;color:var(--t4);text-decoration:none;min-width:0;border:1px solid transparent;transition:transform .15s}
+.q:active{transform:scale(.96)}
+.q s{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.75);text-decoration:none;margin-bottom:6px}
+.q s svg{width:16px;height:16px}
+.q b{display:block;font-family:var(--f-display);font-size:13px;font-weight:700;color:var(--text);line-height:1.2}
+.q span{display:block;font-size:11px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q1{background:var(--ac-223-245-231)}.q1 s{color:var(--ac-10-125-54)}
+.q2{background:#ece6fb}.q2 s{color:#6d4ccc}
+.q3{background:#dfeafb}.q3 s{color:#2563eb}
+.q4{background:#fdeadb}.q4 s{color:#c2570c}
+:root[data-theme="dark"] .q{background:#1b2a22;border-color:var(--brd)}
+:root[data-theme="dark"] .q s{background:rgba(255,255,255,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .q{background:#1b2a22;border-color:var(--brd)}:root:not([data-theme="light"]) .q s{background:rgba(255,255,255,.08)}}
+.qg2 .promo-banner{grid-column:span 2;height:auto;min-height:84px;border-radius:16px;padding:10px 12px}
+.qg2 .promo-banner .promo-sub{display:none}
+.qg2 .promo-banner b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
+.qg2 .promo-banner em{margin-top:6px}
+.sec-ico{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--g-green);color:#fff;margin-right:8px;vertical-align:-6px}
+.sec-ico svg{width:15px;height:15px}
+
+/* ─── Cartões de produto da Home (protótipo) ─── */
+.hpc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.hpc-strip{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;padding:1px 1px 4px}
+.hpc-strip::-webkit-scrollbar{display:none}
+.hpc{position:relative;min-width:0;background:var(--surf);border:1px solid var(--brd);border-radius:12px;padding:4px;box-shadow:var(--shadow-sm);cursor:pointer;transition:transform .15s;font-size:11px;color:var(--text)}
+.hpc:active{transform:scale(.96)}
+.hpc--s{flex:none;width:108px;padding:5px;font-size:11px;scroll-snap-align:start}
+.hpc-im{position:relative;height:60px;border-radius:8px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#e9f3ea,#9ccf9f);color:#4b6b45}
+.hpc--s .hpc-im{height:54px;background:linear-gradient(135deg,#eef0f2,#cfd5da);color:#6b7280}
+.hpc-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hpc-tag{position:absolute;left:3px;bottom:3px;background:var(--b-700);color:#fff;font-size:11px;line-height:1.3;border-radius:8px;padding:1px 4px;font-weight:700;white-space:nowrap}
+.hpc-tag--disc{background:#f59e0b}
+.hpc-fav{position:absolute;top:3px;right:3px;width:19px;height:19px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#777;display:grid;place-items:center;padding:0}
+.hpc-fav svg{width:11px;height:11px}
+.hpc-fav.on,.hpc-fav:has(svg[fill="currentColor"]){color:#e11d48}
+.hpc-m{color:var(--t4);display:flex;align-items:center;gap:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px;font-size:11px}
+.hpc-m span{overflow:hidden;text-overflow:ellipsis}
+.hpc-m svg{flex:none}
+.hpc-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11px;line-height:1.2;min-height:2.4em;margin-top:2px;font-weight:700}
+.hpc--s .hpc-name{font-size:11px;margin-top:6px}
+.hpc-p{font-size:12px;font-weight:800;color:var(--b-700,var(--ac-10-125-54));margin-top:1px}
+.hpc--s .hpc-p{font-size:12px}
+.hpc-rate{display:flex;align-items:center;gap:2px;color:var(--t4);margin-top:1px}
+.hpc-rate svg{color:#f59e0b;flex:none}
+:root[data-theme="dark"] .hpc-p{color:var(--ac-47-214-115)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hpc-p{color:var(--ac-47-214-115)}}
+
+/* ─── Cartões de atalho + banner (melhorados) ─── */
+.qg{gap:10px}
+.q{position:relative;overflow:hidden;min-height:96px;padding:12px 12px 11px;border-radius:20px;border:1px solid rgba(255,255,255,.7);box-shadow:0 6px 16px -10px rgba(var(--ac-16-35-26-rgb),0.35),inset 0 1px 0 rgba(255,255,255,.7);display:flex;flex-direction:column;justify-content:flex-end}
+.q s{position:absolute;top:10px;left:12px;width:38px;height:38px;border-radius:14px;margin:0;color:#fff;box-shadow:0 8px 14px -8px var(--qc,var(--ac-22-163-74))}
+.q s svg{width:18px;height:18px}
+.q b{font-size:14px;letter-spacing:-.01em;position:relative;z-index:1}
+.q span{position:relative;z-index:1;font-size:11px;color:var(--t4)}
+.q-go{position:absolute;top:12px;right:10px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:rgba(255,255,255,.7);color:var(--text)}
+.q-go svg{width:12px;height:12px}
+.q-wm{position:absolute;right:-10px;bottom:-14px;opacity:.1;pointer-events:none;color:var(--text);font-style:normal;transform:rotate(-10deg)}
+.q-wm svg{width:78px;height:78px}
+.q1{--qc:var(--ac-22-163-74);background:linear-gradient(150deg,var(--ac-234-250-240),var(--ac-205-238-219))}.q1 s{background:linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54))}
+.q2{--qc:#7c3aed;background:linear-gradient(150deg,#f1ecfd,#ddd1f8)}.q2 s{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
+.q3{--qc:#2563eb;background:linear-gradient(150deg,#e8f0fd,#cfdffa)}.q3 s{background:linear-gradient(135deg,#3b82f6,#1d4ed8)}
+.q4{--qc:#ea580c;background:linear-gradient(150deg,#fff0e2,#fcd9b8)}.q4 s{background:linear-gradient(135deg,#fb923c,#ea580c)}
+:root[data-theme="dark"] .q{border-color:var(--brd);box-shadow:none}
+:root[data-theme="dark"] .q1{background:linear-gradient(150deg,#16261d,#1c3427)}
+:root[data-theme="dark"] .q2{background:linear-gradient(150deg,#211c33,#2a2347)}
+:root[data-theme="dark"] .q3{background:linear-gradient(150deg,#172233,#1b2d4a)}
+:root[data-theme="dark"] .q4{background:linear-gradient(150deg,#2b2017,#3d2a18)}
+:root[data-theme="dark"] .q-go{background:rgba(255,255,255,.1)}
+:root[data-theme="dark"] .q-wm{opacity:.12;color:#fff}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .q{border-color:var(--brd);box-shadow:none}
+:root:not([data-theme="light"]) .q1{background:linear-gradient(150deg,#16261d,#1c3427)}
+:root:not([data-theme="light"]) .q2{background:linear-gradient(150deg,#211c33,#2a2347)}
+:root:not([data-theme="light"]) .q3{background:linear-gradient(150deg,#172233,#1b2d4a)}
+:root:not([data-theme="light"]) .q4{background:linear-gradient(150deg,#2b2017,#3d2a18)}
+:root:not([data-theme="light"]) .q-go{background:rgba(255,255,255,.1)}
+:root:not([data-theme="light"]) .q-wm{opacity:.12;color:#fff}}
+.qg2 .promo-banner{min-height:96px;border-radius:20px;padding:12px 14px;gap:6px;justify-content:center;box-shadow:0 10px 20px -12px rgba(var(--ac-10-125-54-rgb),0.7);background-color:var(--promo-color,var(--promo-tone));background-image:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,0) 55%)}
+.qg2 .promo-banner::before{content:'';position:absolute;left:-26px;bottom:-34px;width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.12);pointer-events:none}
+.pb-kicker{display:inline-flex!important;align-items:center;gap:4px;font-size:11px!important;font-weight:700;letter-spacing:.02em;text-transform:uppercase;background:rgba(255,255,255,.2);color:#fff;border-radius:999px;padding:2px 8px 2px 6px;margin-bottom:4px;width:max-content;opacity:1!important}
+.pb-kicker svg{width:11px;height:11px}
+.qg2 .promo-banner b{font-size:15px;line-height:1.2;letter-spacing:-.01em;-webkit-line-clamp:2}
+.qg2 .promo-banner em{display:inline-flex;align-items:center;gap:4px;margin-top:8px;padding:6px 8px 6px 13px;font-size:12px;font-weight:800;color:var(--b-700,var(--ac-10-125-54));box-shadow:0 6px 12px -6px rgba(0,0,0,.4)}
+.qg2 .promo-banner em::after{content:'';width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* ─── Compacto: 4 atalhos em cima, Mais + banner em baixo ─── */
+.qg4{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.qg2{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:7px}
+.q5{--qc:#e11d48;background:linear-gradient(150deg,#ffeef1,#fbcfd8)}.q5 s{background:linear-gradient(135deg,#fb7185,#e11d48)}
+:root[data-theme="dark"] .q5{background:linear-gradient(150deg,#2d1a1f,#431f2a)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .q5{background:linear-gradient(150deg,#2d1a1f,#431f2a)}}
+.qg4 .q,.qg2 .q{min-height:80px;padding:8px 7px 8px 8px;border-radius:16px;justify-content:flex-start}
+.qg4 .q s,.qg2 .q s{position:relative;top:auto;left:auto;width:30px;height:30px;border-radius:10px;margin-bottom:6px;flex:none}
+.qg4 .q s svg,.qg2 .q s svg{width:15px;height:15px}
+.qg4 .q b,.qg2 .q b{font-size:12px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qg4 .q span,.qg2 .q span{font-size:11px;margin-top:0}
+.qg4 .q-go,.qg2 .q-go{display:none}
+.qg4 .q-wm,.qg2 .q-wm{right:-8px;bottom:-10px}
+.qg4 .q-wm svg,.qg2 .q-wm svg{width:48px;height:48px}
+.qg2 .promo-banner{grid-column:auto;min-height:80px;padding:9px 12px;border-radius:16px;gap:4px}
+.qg2 .promo-banner .pb-kicker{display:none!important}
+.qg2 .promo-banner b{font-size:14px}
+.qg2 .promo-banner em{margin-top:5px;padding:5px 7px 5px 11px;font-size:12px}
+
+/* ─── Carteira + "O que estás a vender" no mesmo estilo dos cartões/banner ─── */
+.hp-wallet{position:relative;overflow:hidden;background-color:var(--ac-10-125-54);background-image:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%),linear-gradient(135deg,var(--ac-10-125-54),var(--ac-23-178-79));border:0;border-radius:20px;padding:14px 14px 10px 16px;box-shadow:0 10px 20px -12px rgba(var(--ac-10-125-54-rgb),0.7);color:#fff}
+.hp-wallet::before{content:'';position:absolute;right:-30px;top:-40px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.1);pointer-events:none}
+.hp-wallet>*{position:relative}
+.hp-wallet:active{background-color:var(--ac-10-125-54)}
+.hp-wallet-label{display:flex;align-items:center;gap:5px;color:rgba(255,255,255,.88);font-weight:600}
+.hp-wallet-label svg{flex:none}
+.hp-wallet-amt{color:#fff}
+.hp-wallet-amt small{color:rgba(255,255,255,.85)}
+.hp-eye{color:#fff;background:rgba(255,255,255,.16);width:38px;height:38px}
+.hp-eye:active{background:rgba(255,255,255,.28)}
+.hp-wallet-add{background:#fff;color:var(--ac-10-125-54);min-height:40px;font-weight:800;box-shadow:0 6px 12px -6px rgba(0,0,0,.4)}
+.hp-secure{color:#fff;border-top:1px dashed rgba(255,255,255,.35);opacity:.95}
+.hp-compose{overflow:visible;padding:10px;border-radius:20px;border:1px solid rgba(255,255,255,.7);background:linear-gradient(150deg,#f4f8f5,#e1ece5);box-shadow:0 6px 16px -10px rgba(var(--ac-16-35-26-rgb),0.35),inset 0 1px 0 rgba(255,255,255,.7);display:flex;flex-direction:column;gap:10px}
+.hp-compose-input{min-height:0;padding:0;gap:10px}
+.hp-compose-input span{background:#fff;box-shadow:0 2px 8px -4px rgba(var(--ac-16-35-26-rgb),0.3);padding:11px 14px}
+.hp-compose-acts{border-top:0;gap:8px}
+.hp-act{min-height:44px;border-radius:14px;gap:7px;font-size:13px;font-weight:700;padding:0 6px;color:var(--text);border:0}
+.hp-act+.hp-act{border-left:0}
+.hp-act svg{width:28px!important;height:28px!important;padding:6px;border-radius:10px;color:#fff!important;flex:none;box-shadow:0 6px 10px -6px rgba(0,0,0,.4)}
+.hp-act--foto{background:linear-gradient(150deg,#fff0e2,#fcd9b8)}.hp-act--foto svg{background:linear-gradient(135deg,#fb923c,#ea580c)}
+.hp-act--reel{background:linear-gradient(150deg,#ffeef1,#fbcfd8)}.hp-act--reel svg{background:linear-gradient(135deg,#fb7185,#e11d48)}
+.hp-act--prod{background:linear-gradient(150deg,var(--ac-234-250-240),var(--ac-205-238-219))}.hp-act--prod svg{background:linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54))}
+.hp-act:active{transform:scale(.97)}
+:root[data-theme="dark"] .hp-compose{border-color:var(--brd);box-shadow:none;background:linear-gradient(150deg,#16201a,#1c2a22)}
+:root[data-theme="dark"] .hp-compose-input span{background:#0d1511;box-shadow:none}
+:root[data-theme="dark"] .hp-act--foto{background:linear-gradient(150deg,#2b2017,#3d2a18)}
+:root[data-theme="dark"] .hp-act--reel{background:linear-gradient(150deg,#2d1a1f,#431f2a)}
+:root[data-theme="dark"] .hp-act--prod{background:linear-gradient(150deg,#16261d,#1c3427)}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .hp-compose{border-color:var(--brd);box-shadow:none;background:linear-gradient(150deg,#16201a,#1c2a22)}
+:root:not([data-theme="light"]) .hp-compose-input span{background:#0d1511;box-shadow:none}
+:root:not([data-theme="light"]) .hp-act--foto{background:linear-gradient(150deg,#2b2017,#3d2a18)}
+:root:not([data-theme="light"]) .hp-act--reel{background:linear-gradient(150deg,#2d1a1f,#431f2a)}
+:root:not([data-theme="light"]) .hp-act--prod{background:linear-gradient(150deg,#16261d,#1c3427)}}
+
+/* ─── Uma só cor (verde da marca) em todos os cartões da home ─── */
+.q1,.q2,.q3,.q4,.q5{--qc:var(--ac-22-163-74);background:linear-gradient(150deg,#eefaf2,var(--ac-213-239-223))}
+.q1 s,.q2 s,.q3 s,.q4 s,.q5 s{background:linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54))}
+.hp-act--foto,.hp-act--reel,.hp-act--prod{background:linear-gradient(150deg,#eefaf2,var(--ac-213-239-223))}
+.hp-act--foto svg,.hp-act--reel svg,.hp-act--prod svg{background:linear-gradient(135deg,var(--ac-34-197-94),var(--ac-10-125-54))}
+.hp-compose{background:linear-gradient(150deg,#f5faf7,#e3efe8)}
+:root[data-theme="dark"] .q1,:root[data-theme="dark"] .q2,:root[data-theme="dark"] .q3,:root[data-theme="dark"] .q4,:root[data-theme="dark"] .q5,
+:root[data-theme="dark"] .hp-act--foto,:root[data-theme="dark"] .hp-act--reel,:root[data-theme="dark"] .hp-act--prod{background:linear-gradient(150deg,#16261d,#1c3427)}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .q1,:root:not([data-theme="light"]) .q2,:root:not([data-theme="light"]) .q3,:root:not([data-theme="light"]) .q4,:root:not([data-theme="light"]) .q5,
+:root:not([data-theme="light"]) .hp-act--foto,:root:not([data-theme="light"]) .hp-act--reel,:root:not([data-theme="light"]) .hp-act--prod{background:linear-gradient(150deg,#16261d,#1c3427)}}
+
+/* ─── Sem verde: carteira violeta, atalhos brancos com ícones de cores diferentes (o banner "Venda mais" mantém o verde) ─── */
+.hp-wallet,.hp-wallet:active{background-color:#6d28d9;background-image:var(--hid-hero);box-shadow:var(--hid-hero-sh)}
+.hp-wallet-add{color:#5b21b6}
+.q1,.q2,.q3,.q4,.q5{background:#fff;border-color:#e8ebf0;box-shadow:0 4px 12px -8px rgba(17,24,39,.25)}
+.q1{--qc:#e11d48}.q1 s{background:var(--hid-rose)}
+.q2{--qc:#7c3aed}.q2 s{background:var(--hid-purple)}
+.q3{--qc:#2563eb}.q3 s{background:var(--hid-blue)}
+.q5{--qc:#ea580c}.q5 s{background:var(--hid-orange)}
+.q4{--qc:#0891b2}.q4 s{background:var(--hid-cyan)}
+:root[data-theme="dark"] .q1,:root[data-theme="dark"] .q2,:root[data-theme="dark"] .q3,:root[data-theme="dark"] .q4,:root[data-theme="dark"] .q5{background:var(--surf);border-color:var(--brd)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .q1,:root:not([data-theme="light"]) .q2,:root:not([data-theme="light"]) .q3,:root:not([data-theme="light"]) .q4,:root:not([data-theme="light"]) .q5{background:var(--surf);border-color:var(--brd)}}
+
+/* ─── Foto / Reel / Produto: brancos puros, iguais aos atalhos de baixo (Reels, Vantagens…) — só o ícone leva cor ─── */
+.hp-compose .hp-act,.hp-compose .hp-act--foto,.hp-compose .hp-act--reel,.hp-compose .hp-act--prod{background:#fff!important;border:1px solid #e8ebf0;box-shadow:0 4px 12px -8px rgba(17,24,39,.25)}
+.hp-compose .hp-act--foto svg{background:var(--hid-orange)!important}
+.hp-compose .hp-act--reel svg{background:var(--hid-rose)!important}
+.hp-compose .hp-act--prod svg{background:var(--hid-blue)!important}
+:root[data-theme="dark"] .hp-compose .hp-act{background:var(--surf)!important;border-color:var(--brd);box-shadow:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hp-compose .hp-act{background:var(--surf)!important;border-color:var(--brd);box-shadow:none}}
+
+/* ─── Polish (Out 2026): legibilidade e ritmo ─── */
+.hpc{padding:5px;border-radius:14px}
+.hpc-im{height:70px;border-radius:10px}
+.hpc--s{width:124px}
+.hpc--s .hpc-im{height:68px}
+.hpc-m{font-size:11px;margin-top:5px}
+.hpc-name{font-size:11px;line-height:1.25;min-height:2.5em;margin-top:3px;overflow-wrap:normal;word-break:normal;hyphens:none}
+.hpc--s .hpc-name{font-size:12px}
+.hpc-p{font-size:13px;margin-top:2px}
+.hpc--s .hpc-p{font-size:13px}
+/* Ordem do texto = a dos cartões grandes: loja → nome → avaliação → local → preço (ao fundo) */
+.hpc{display:flex;flex-direction:column}
+.hpc-p{margin-top:auto;padding-top:5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hpc-rate{margin-top:3px;font-size:11px;white-space:nowrap}
+.hpc-rate b{font-weight:600;color:var(--t2)}
+.hpc-loc{margin-top:2px;white-space:normal;align-items:flex-start;text-overflow:clip}
+.hpc-loc span{min-width:0;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+.hpc-loc svg{margin-top:1px}
+.hpc-store{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word;font-weight:600;color:var(--t3)}
+.hpc-tag{font-size:11px;padding:2px 4px;left:3px;bottom:3px;letter-spacing:-.01em;max-width:calc(100% - 6px);overflow:hidden;text-overflow:ellipsis}
+.hpc-fav{width:22px;height:22px}.hpc-fav svg{width:12px;height:12px}
+.hpc-strip{gap:7px}
+.hpc:active,.q:active{transition:transform .12s ease}
+.hp-sub,.hh-sub{text-wrap:pretty}
+
+/* ═══ V16 — um só cabeçalho no feed ═══ ao descer, o topbar sai e só ficam as abas (Para si/Seguindo/Lojas/Reels); no topo da página volta */
+#topbar{transition:transform .22s ease,opacity .22s ease}
+html.bz-feed-solo #topbar{transform:translateY(-110%);opacity:0;pointer-events:none}
+.feed-tabs-bar{transition:top .22s ease}
+html.bz-feed-solo .feed-tabs-bar{top:0}
+.hp-top{margin-bottom:var(--sp-3,12px)}
 </style>
 </head>
 
@@ -286,13 +624,31 @@ body{background:var(--bg)}
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
 <main id="main"><div id="view" class="pg-body"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);(window.requestIdleCallback||setTimeout)(()=>{const other=location.pathname.endsWith('notifications.html')?'/home.html':'/notifications.html';BazaresRouter.prefetch(other);});</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);(window.requestIdleCallback||setTimeout)(()=>{const other=location.pathname.endsWith('notifications.html')?'/home.html':'/notifications.html';BazaresRouter.prefetch(other);});</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
+const _SHIELD = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>';
+// Saudação da home: ícone SVG do período do dia + subtítulo que muda com a hora e o perfil
+function homeGreetIcon(){
+  const h = new Date().getHours();
+  const night = h < 5 || h >= 18;
+  const svg = night
+    ? '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="var(--b-600)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+    : '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  return '<span class="hp-greet-ico" aria-hidden="true" style="display:inline-flex;vertical-align:-3px;margin-left:6px">' + svg + '</span>';
+}
+function homeGreetSub(user, canPost){
+  const h = new Date().getHours();
+  if (canPost) return h < 12 ? 'Vamos fazer boas vendas hoje' : h < 18 ? 'Como vão as suas vendas hoje?' : 'Fecha o dia com uma nova publicação';
+  if (h < 5)  return 'Ainda acordado? Vê as novidades';
+  if (h < 12) return 'Encontra hoje as melhores ofertas';
+  if (h < 18) return 'Já viste as novidades de hoje?';
+  return 'Descobre algo especial para ti';
+}
 initPage({ active:'home.html', requireAuth:true, onReady: async(user) => {
-  if(user.role==='ADMIN'){ window.location.replace('admin.html'); return; }
+  if(user.role==='ADMIN'){ go('admin.html'); return; }
   let unread = 0;
   try{ unread = (await api.get('/chat/unread-count'))?.data?.count || 0; }catch{}
   mountBottomNav('home', user.role, unread);
@@ -300,7 +656,7 @@ initPage({ active:'home.html', requireAuth:true, onReady: async(user) => {
   // Qualquer vendedor com bazar pode publicar Posts e Histórias —
   // não é uma funcionalidade Premium.
   let myBazar = null;
-  if(user.role==='SELLER'){
+  {
     try{ myBazar = (await api.get('/bazars/me'))?.data?.bazar || null; }catch{ myBazar = null; }
   }
   const canPost = !!myBazar;
@@ -318,89 +674,93 @@ initPage({ active:'home.html', requireAuth:true, onReady: async(user) => {
 
   const firstName = esc((user.name||'').split(' ')[0]);
 
+  const _uiV2 = () => localStorage.getItem('bz_ui_v1') !== '1'; // interruptor: bz_ui_v1=1 volta ao desenho antigo
+  const heroV1 = `<div class="card home-hero">
+      <div class="home-hero-user">
+        <div class="hh-avatar-wrap" ${canPost?`onclick="go('historia.html')" style="cursor:pointer"`:''}>
+          <div class="store-ring-inner">${avatar(user.name, 36, userPhoto(user))}</div>
+          ${canPost?`<span class="hh-avatar-add">${icon('plus',10,3)}</span>`:`<span class="online-dot is-online"></span>`}
+        </div>
+        <div style="min-width:0">
+          <div class="hh-sub">O que procuras hoje em Moçambique?</div>
+        </div>
+      </div>
+
+
+      <div class="home-hero-wallet press" onclick="go('wallet.html')">
+        <span class="home-hero-wallet-label">${icon('wallet',14)} Minha carteira <button class="hh-wallet-eye" onclick="event.stopPropagation();toggleWalletVisibility()" title="Mostrar/ocultar saldo" aria-label="Mostrar ou ocultar saldo" id="hh-wallet-eye-btn">${icon('eye',14)}</button></span>
+        <div class="home-hero-wallet-right">
+          <div class="hh-wallet-amt" id="hh-wallet-amt"><small>MT</small> <span class="spinner spinner-dark" style="width:14px;height:14px"></span></div>
+          <button type="button" class="home-hero-wallet-add" onclick="event.stopPropagation();go('wallet.html')" title="Adicionar saldo" aria-label="Adicionar saldo">${icon('plus',14,2.6)}</button>
+        </div>
+      </div>
+    </div>`;
+  const heroV2 = `<div class="hx-top">
+      <div class="hx-card hx-greet-card">
+        <div class="hh-avatar-wrap" ${canPost?`onclick="go('historia.html')" style="cursor:pointer"`:''}>
+          <div class="store-ring-inner">${avatar(user.name, 35, userPhoto(user))}</div>
+          ${canPost?`<span class="hh-avatar-add">${icon('plus',10,3)}</span>`:`<span class="online-dot is-online"></span>`}
+        </div>
+        <div class="hx-greet-text">
+          <div class="hh-sub">O que procuras hoje em Moçambique?</div>
+        </div>
+      </div>
+      <div class="hx-card hx-wallet-card press" onclick="go('wallet.html')">
+        <div class="hx-wallet-row">
+          <span class="hx-wallet-label">${icon('wallet',14)}<span>Carteira</span></span>
+          <button type="button" class="hx-circle-btn" onclick="event.stopPropagation();go('wallet.html')" title="Adicionar saldo" aria-label="Adicionar saldo">${icon('plus',14,2.4)}</button>
+        </div>
+        <div class="hx-wallet-row hx-wallet-row--bottom">
+          <div class="hh-wallet-amt hx-amt" id="hh-wallet-amt"><small>MT</small> <span class="spinner spinner-dark" style="width:14px;height:14px"></span></div>
+          <button type="button" class="hh-wallet-eye hx-eye" onclick="event.stopPropagation();toggleWalletVisibility()" aria-label="Mostrar ou ocultar saldo" id="hh-wallet-eye-btn">${icon('eye',16)}</button>
+        </div>
+      </div>
+    </div>`;
   const view = document.getElementById('view');
   view.innerHTML = `
   <div class="home-wrap">
 
-    <div class="home-section hh-row" style="margin-bottom:16px">
-    <div class="card hh-card">
-      <div class="hh-top">
-        <div class="hh-user">
-          <div class="hh-avatar-wrap" ${canPost?`onclick="go('historia.html')" style="cursor:pointer"`:''}>
-            <div class="store-ring-inner">${avatar(user.name, 36, userPhoto(user))}</div>
-            ${canPost?`<span class="hh-avatar-add">${icon('plus',10,3)}</span>`:`<span class="online-dot"></span>`}
-          </div>
-          <div style="min-width:0">
-            <div class="hh-greet">${greeting()}, ${firstName}</div>
-            <div class="hh-sub">O que procuras hoje em Moçambique?</div>
-          </div>
+    <section class="hp-top">
+      <div class="hp-wallet press" onclick="go('wallet.html')" role="link" tabindex="0" aria-label="Abrir carteira">
+        <div class="hp-wallet-main">
+          <span class="hp-wallet-label">${icon('wallet',14,2.2)}Saldo da carteira</span>
+          <div class="hh-wallet-amt hp-wallet-amt" id="hh-wallet-amt"><small>MT</small> <span class="spinner spinner-dark" style="width:14px;height:14px"></span></div>
         </div>
-        <div id="hh-level"></div>
+        <button type="button" class="hp-eye" onclick="event.stopPropagation();toggleWalletVisibility()" aria-label="Mostrar ou ocultar saldo" id="hh-wallet-eye-btn">${icon('eye',18)}</button>
+        <button type="button" class="hp-wallet-add" onclick="event.stopPropagation();go('wallet.html')">${icon('plus',14,2.6)}<span>Carregar</span></button>
+        <span class="hp-secure">${_SHIELD}<span>Seguro e confiável</span></span>
       </div>
+    </section>
 
-      ${canPost?'':`
-      <div class="hh-search" onclick="go('products.html')">${icon('compass',16)} O que procuras hoje?</div>
-      `}
+    <div class="home-section home-section--cozy">
+      <div id="stories-bar" class="chip-strip" style="display:flex;gap:12px;overflow-x:auto;padding:2px;${Session.user?'min-height:133px;':''}">${Session.user?'<div class="sc-skel"></div><div class="sc-skel"></div><div class="sc-skel"></div>':''}</div>
     </div>
 
-    <div class="card hh-wallet-card" onclick="go('wallet.html')">
-      <button class="hh-wallet-add" onclick="event.stopPropagation();go('wallet.html')" title="Adicionar saldo">${icon('plus',10,3)}</button>
-      <div class="hh-wallet-label">${icon('wallet',13)} Minha carteira <button class="hh-wallet-eye" onclick="event.stopPropagation();toggleWalletVisibility()" title="Mostrar/ocultar saldo" id="hh-wallet-eye-btn">${icon('eye',13)}</button></div>
-      <div class="hh-wallet-bottom">
-        <div class="hh-wallet-amt" id="hh-wallet-amt"><small>MT</small> <span class="spinner spinner-dark" style="width:14px;height:14px"></span></div>
-        <span class="hh-wallet-chev">${icon('arrowRight',13,2.4)}</span>
-      </div>
-    </div>
-    </div>
-
-    <div class="home-section" style="margin-bottom:14px">
-      <div id="stories-bar" class="chip-strip" style="display:flex;gap:14px;overflow-x:auto;padding:3px"></div>
-    </div>
-
-    <div class="home-section" style="margin-bottom:12px">
-      <div class="card" style="padding:4px 12px">
-        <div class="chip-strip" style="display:flex;gap:22px;overflow-x:auto;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%)">
-          <button class="feed-tab-btn active" id="tab-foryou" onclick="switchFeedTab('foryou')">Para si</button>
-          <button class="feed-tab-btn" id="tab-following" onclick="switchFeedTab('following')">Seguindo</button>
-          <button class="feed-tab-btn" id="tab-friends" onclick="switchFeedTab('friends')">Amigos</button>
-          <button class="feed-tab-btn" id="tab-stores" onclick="go('bazars.html')">Lojas</button>
-          <button class="feed-tab-btn" id="tab-reels" onclick="go('reels.html')" style="display:flex;align-items:center;gap:4px">${icon('video',13)}Reels</button>
-          <button class="feed-tab-btn" id="tab-news" onclick="go('notifications.html')">Novidades<span id="news-dot" class="tab-dot" style="display:none"></span></button>
-        </div>
-      </div>
-    </div>
-
-    <div class="home-section" style="display:flex;flex-direction:column;gap:12px;margin-bottom:14px">
+    <div class="home-section" style="display:flex;flex-direction:column;gap:12px">
       ${canPost?`
-      <div class="card fc-composer" style="padding:11px 13px;display:flex;flex-direction:column;justify-content:center;gap:11px">
-        <div class="tap-fx" style="display:flex;align-items:center;gap:9px;cursor:pointer" onclick="openCreateSheet()">
-          ${avatar(user.name, 34, userPhoto(user))}
-          <div style="flex:1;min-width:0;background:var(--bg);border:1px solid var(--brd);border-radius:var(--pill);padding:8px 14px;color:var(--t4);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">O que estás a vender hoje, ${firstName}?</div>
-        </div>
-        <div class="fc-actions">
-          <div class="fc-actions-scroll">
-            <span class="fc-action" style="color:var(--a-700)" onclick="openCreateSheet()">${icon('camera',15)} Foto</span>
-            <span class="fc-action" style="color:var(--red)" onclick="go('newreels.html')">${icon('video',15)} Reel</span>
-            <span class="fc-action" style="color:var(--c-500)" onclick="go('novoproduto.html')">${icon('box',15)} Produto</span>
-            <span class="fc-action" style="color:var(--blu)" onclick="toast('Enquetes a caminho — em breve!','info')">${icon('bars',15)} Enquete</span>
-          </div>
-          <button class="fc-publish-btn" onclick="pulseSuccess(this);openCreateSheet()">Publicar</button>
+      <div class="hp-compose">
+        <button type="button" class="hp-compose-input" onclick="openCreateSheet()">
+          ${avatar(user.name, 36, userPhoto(user))}
+          <span>O que está a vender hoje, ${firstName}?</span>
+        </button>
+        <div class="hp-compose-acts">
+          <button type="button" class="hp-act hp-act--foto" onclick="openCreateSheet()">${icon('camera',18)}<span>Foto</span></button>
+          <button type="button" class="hp-act hp-act--reel" onclick="go('newreels.html')">${icon('video',18)}<span>Reel</span></button>
+          <button type="button" class="hp-act hp-act--prod" onclick="go('novoproduto.html')">${icon('box',18)}<span>Produto</span></button>
         </div>
       </div>`:''}
-      <div style="display:flex;gap:12px;align-items:stretch">
-        ${canPost?`
-        <a class="reels-quickcard" href="reels.html" style="flex:1;min-width:0">
-          <span class="reels-quickcard-ico">${icon('video',18)}</span>
-          <div class="reels-quickcard-text">
-            <b>Reels</b>
-            <span>Descobre vídeos em destaque</span>
-          </div>
-          <span class="reels-quickcard-cta">Ver reels</span>
-        </a>`:''}
+      <div class="qg qg4">
+        <a class="q q1 press" href="reels.html"><s>${icon('video',18,2.2)}</s><b>Reels</b><span>Vídeos</span><em class="q-go">${icon('chevronRight',12,2.8)}</em><i class="q-wm" aria-hidden="true">${icon('video',78,1.4)}</i></a>
+        <a class="q q2 press" href="premium.html"><s>${icon('megaphone',18,2.2)}</s><b>Vantagens</b><span>Ofertas</span><em class="q-go">${icon('chevronRight',12,2.8)}</em><i class="q-wm" aria-hidden="true">${icon('megaphone',78,1.4)}</i></a>
+        <a class="q q3 press" href="explorar.html"><s>${icon('star',18,2.2)}</s><b>Descobrir</b><span>Novidades</span><em class="q-go">${icon('chevronRight',12,2.8)}</em><i class="q-wm" aria-hidden="true">${icon('star',78,1.4)}</i></a>
+        <a class="q q5 press" href="bazars.html"><s>${icon('store',18,2.2)}</s><b>Lojas</b><span>Seguir</span><em class="q-go">${icon('chevronRight',12,2.8)}</em><i class="q-wm" aria-hidden="true">${icon('store',78,1.4)}</i></a>
+      </div>
+      <div class="qg qg2">
+        <a class="q q4 press" href="mais.html"><s>${icon('grid',18,2.2)}</s><b>Mais</b><span>Outras opções</span><em class="q-go">${icon('chevronRight',12,2.8)}</em><i class="q-wm" aria-hidden="true">${icon('grid',78,1.4)}</i></a>
         ${promoTarget?`
-        <a class="promo-banner ${canPost?'':'promo-banner--full'}" id="promo-banner" href="${promoTarget.href}" style="flex:1;min-width:0">
+        <a class="promo-banner press" id="promo-banner" href="${promoTarget.href}">
           <div class="promo-img-frame"><img decoding="async" id="promo-img" src="${PROMO_ADVANTAGES[0].imagem}" alt=""></div>
-          <div class="promo-banner-text">
+          <div class="promo-banner-text"><small class="pb-kicker">${icon('sparkle',11,2.2)}Vantagens</small>
             <b id="promo-titulo">${PROMO_ADVANTAGES[0].texto}</b>
             <span class="promo-sub" id="promo-subtitulo">${PROMO_ADVANTAGES[0].subtitulo}</span>
           </div>
@@ -410,25 +770,43 @@ initPage({ active:'home.html', requireAuth:true, onReady: async(user) => {
     </div>
 
 
-    <div class="home-section" id="reco-products-section" style="display:none">
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:0 2px 10px 10px">
-        <div class="home-section-title" style="margin-bottom:0">Produtos para ti</div>
-        <span class="tap-fx" style="font-size:12.5px;font-weight:700;color:var(--b-600);cursor:pointer" onclick="go('products.html')">Ver tudo</span>
+    <div class="home-section" id="trending-section">
+      <div class="sec-head">
+        <div class="sec-head-text"><h2 class="sec-title"><span class="sec-ico sec-ico--orange">${icon('flame',16,2)}</span>Tendências</h2><p class="sec-sub">Anúncios completos e mais vendidos</p></div>
+        <button type="button" class="sec-link press" onclick="go('products.html',{sort:'sales'})">Ver tudo</button>
       </div>
-      <div id="reco-products-strip" class="reco-strip"></div>
+      <div id="trending-strip" class="hpc-grid hpc-reserve skel" style="min-height:150px" aria-busy="true"></div>
     </div>
 
-    <div class="home-section" id="gami-section" style="display:none">
-      <div class="home-section-title">Nível e desafios</div>
-      <div class="mission-card" id="mission-card"></div>
+    <div class="home-section home-section--cozy" id="hoje-section" style="display:none"></div>
+
+    <div class="home-section" id="reco-products-section">
+      <div class="sec-head">
+        <div class="sec-head-text"><h2 class="sec-title"><span class="sec-ico">${icon('star',16,2)}</span>Produtos para si</h2><p class="sec-sub">Com base nos seus favoritos e compras</p></div>
+        <button type="button" class="sec-link press" onclick="go('products.html')">Ver tudo</button>
+      </div>
+      <div id="reco-products-strip" class="hpc-strip hpc-reserve skel" style="min-height:140px" aria-busy="true"></div>
     </div>
 
     <div class="home-section" id="communities-section" style="display:none">
-      <div class="home-section-title">Comunidades para ti</div>
+      <div class="sec-head"><div class="sec-head-text"><h2 class="sec-title"><span class="sec-ico sec-ico--blue">${icon('users',16,2)}</span>Comunidades</h2><p class="sec-sub">Categorias com mais produtos agora</p></div></div>
       <div id="communities-strip" class="chip-strip" style="display:flex;gap:10px;overflow-x:auto;padding:2px"></div>
     </div>
 
-    <div class="home-section" style="margin-bottom:0">
+    <div id="feed-tabs-anchor" style="height:0;margin:0;padding:0" aria-hidden="true"></div>
+    <div class="feed-tabs-bar">
+      <div class="card" style="padding:4px 16px">
+        <div class="chip-strip" style="display:flex;gap:22px;overflow-x:auto;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%);mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent 100%)">
+          <button class="feed-tab-btn active" id="tab-foryou" onclick="switchFeedTab('foryou')">Para si</button>
+          <button class="feed-tab-btn" id="tab-following" onclick="switchFeedTab('following')">Seguindo</button>
+          <button class="feed-tab-btn" id="tab-friends" onclick="switchFeedTab('friends')">Amigos</button>
+          <button class="feed-tab-btn" id="tab-stores" onclick="go('bazars.html')">Lojas</button>
+          <button class="feed-tab-btn" id="tab-reels" onclick="go('reels.html')" style="display:flex;align-items:center;gap:4px">${icon('video',13)}Reels</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-section home-social" style="margin-bottom:0">
       <div id="feed-list" style="display:flex;flex-direction:column;gap:16px"></div>
       <div id="feed-sentinel" style="text-align:center;padding:20px;min-height:1px"></div>
     </div>
@@ -444,22 +822,53 @@ initPage({ active:'home.html', requireAuth:true, onReady: async(user) => {
   if (getParam('action') === 'story' && canPost) { go('historia.html'); return; }
   if (getParam('action') === 'announce' && canPost) { go('anuncio.html'); return; }
 
+  _setupToTop();
   loadStories('stories-bar');
   loadHomeWallet();
-  loadGamification();
   loadCommunities();
+  loadHoje(myBazar);
   loadRecoProducts();
+  loadTrendingProducts();
   loadNewsDot();
   if (promoTarget) startPromoTicker(!myBazar);
   if (window.VirtualFeed) VirtualFeed.attach(document.getElementById('feed-list'), { itemSelector: '.feed-card' });
 
-  const savedHome = getListState('home');
-  if (savedHome && savedHome.scope && savedHome.scope !== 'foryou') await switchFeedTab(savedHome.scope);
+  // O feed é aleatório e muda a cada abertura: não se repõem páginas/scroll de uma ordem antiga (iria
+  // mostrar outra lista). Voltar atrás continua a repor a página tal como estava (cache do router).
+  // Depois de publicar (?novo=1) abre sempre no "Para si", onde a publicação aparece no topo.
+  const _justPublished = new URLSearchParams(location.search).get('novo');
+  const savedHome = _justPublished ? null : getListState('home');
+  // Vindo do separador "Seguindo" do Explorar (?tab=following)
+  const _wantTab = new URLSearchParams(location.search).get('tab');
+  if (_wantTab === 'following') await switchFeedTab('following');
+  else if (savedHome && savedHome.scope && savedHome.scope !== 'foryou') await switchFeedTab(savedHome.scope);
   else await loadFeed(1);
-  if (savedHome && savedHome.page > 1) {
-    for (let p = 2; p <= savedHome.page && _feedHasMore; p++) await loadFeed(p);
-  }
-  if (savedHome) restoreScrollY(savedHome.scrollY);
+  _homeActive = true; _hiddenAt = 0;
+  document.addEventListener('visibilitychange', _onFeedVisibility);
+  window.addEventListener('pagehide', _flushSeen);
+  // `_promoTimer` (setInterval do carrossel de promoções) e `_feedIO`
+  // (scroll infinito do feed) ficavam a correr/presos em memória para
+  // sempre depois de sair desta página via SPA — só eram limpos de
+  // forma defensiva antes de recriar, nunca ao sair.
+  // V16: um só cabeçalho no feed — a lógica vive em js/app.js (bzFeedSolo), sempre activa,
+  // porque ao voltar atrás o router repõe o DOM sem reexecutar este script.
+  if (window.bzFeedSoloUpdate) window.bzFeedSoloUpdate();
+  document.addEventListener('bz:spa-leave', () => {
+    if (_promoTimer) clearInterval(_promoTimer);
+    if (_feedIO) _feedIO.disconnect();
+    if (typeof _feedReelIO !== 'undefined' && _feedReelIO) _feedReelIO.disconnect();
+    if (_seenIO) { _seenIO.disconnect(); _seenIO = null; }
+    _flushSeen();
+    _homeActive = false;
+    document.removeEventListener('visibilitychange', _onFeedVisibility);
+    window.removeEventListener('pagehide', _flushSeen);
+    // Ronda 162 — voltar da cache NÃO volta a correr este script: PageLife religa observers, tickers e
+    // listeners, mas as flags locais têm de ser repostas aqui (e a escuta sai sozinha depois de usada).
+    const _homeThaw = (e) => {
+      if (e.detail && e.detail.file === 'home.html') { _homeActive = true; _hiddenAt = 0; document.removeEventListener('bz:page-thaw', _homeThaw); }
+    };
+    document.addEventListener('bz:page-thaw', _homeThaw);
+  }, { once:true });
 }});
 
 // ─── Memória de listagem (voltar sem perder separador/página/scroll) ──
@@ -470,11 +879,11 @@ function _saveHomeFeedState(){
 // ─── Rotação de "vantagens" no banner verde — troca título, subtítulo,
 // foto e cor de fundo a cada 5s, com um fade suave entre trocas. ────
 const PROMO_ADVANTAGES = [
-  { texto: 'Vende mais', subtitulo: 'Uma loja online completa para impulsionar as tuas vendas.', imagem: 'images/vantagens/01_vende_mais.png', cor: 'var(--grn)', cta: 'Começar a vender', href: 'my-bazar.html' },
-  { texto: 'Compra com confiança', subtitulo: 'Compras seguras com proteção ao comprador e garantia.', imagem: 'images/vantagens/02_compra_confianca.png', cor: '#2E6DE0', cta: 'Comprar agora', href: 'products.html' },
-  { texto: 'Segue as lojas', subtitulo: 'Segue as tuas lojas favoritas e recebe novidades em primeiro.', imagem: 'images/vantagens/03_segue_lojas.png', cor: '#E24C4C', cta: 'Ver lojas', href: 'bazars.html' },
-  { texto: 'Descobre novidades', subtitulo: 'Novos produtos, tendências e promoções todos os dias.', imagem: 'images/vantagens/04_descobre_novidades.png', cor: '#E0A62E', cta: 'Descobrir', href: 'explorar.html' },
-  { texto: 'Marketplace + Rede social', subtitulo: 'Compra, vende e interage com uma comunidade ativa.', imagem: 'images/vantagens/05_marketplace_social.png', cor: '#7C5CE0', cta: 'Explorar', href: 'explorar.html' }
+  { texto: 'Venda mais', subtitulo: 'Uma loja online completa para impulsionar as suas vendas.', imagem: 'images/vantagens/01_vende_mais.png', cor: 'var(--promo-tone)', cta: 'Começar a vender', href: 'my-bazar.html' },
+  { texto: 'Compre com confiança', subtitulo: 'Compras seguras com proteção ao comprador e garantia.', imagem: 'images/vantagens/02_compra_confianca.png', cor: 'var(--promo-tone)', cta: 'Comprar agora', href: 'products.html' },
+  { texto: 'Siga as lojas', subtitulo: 'Siga as suas lojas favoritas e receba novidades em primeiro.', imagem: 'images/vantagens/03_segue_lojas.png', cor: 'var(--promo-tone)', cta: 'Ver lojas', href: 'bazars.html' },
+  { texto: 'Descubra novidades', subtitulo: 'Novos produtos, tendências e promoções todos os dias.', imagem: 'images/vantagens/04_descobre_novidades.png', cor: 'var(--promo-tone)', cta: 'Descobrir', href: 'explorar.html' },
+  { texto: 'Marketplace + Rede social', subtitulo: 'Compre, vende e interage com uma comunidade ativa.', imagem: 'images/vantagens/05_marketplace_social.png', cor: 'var(--promo-tone)', cta: 'Explorar', href: 'explorar.html' }
 ];
 let _promoIdx = 0;
 let _promoTimer = null;
@@ -517,17 +926,17 @@ function startPromoTicker(dynamicCta){
 // por ler para acender o pontinho verde na tab "Novidades". ─────────
 async function loadNewsDot(){
   try{
-    const r = await api.get('/notifications', { unreadOnly: 'true', limit: 1 });
-    const unread = r?.data?.unreadCount || 0;
+    if (typeof refreshNotifDot === 'function') await refreshNotifDot();
+    const unread = Number(Bazares.State.get('unreadNotif')) || 0;
     const dot = document.getElementById('news-dot');
     if(dot) dot.style.display = unread > 0 ? 'inline-block' : 'none';
   }catch(e){}
 }
 
 // ─── Mini-cartão "Minha carteira" — reaproveita /wallet/me (o mesmo
-// endpoint da página wallet.html), mostra só o saldo actual. Saldo
+// endpoint da página da carteira.html), mostra só o saldo actual. Saldo
 // pode ser ocultado (toque no ícone de olho) por privacidade. ────────
-let _walletAmtFormatted = '0,00';
+let _walletAmtFormatted = '0';
 let _walletHidden = false;
 async function loadHomeWallet(){
   const el = document.getElementById('hh-wallet-amt');
@@ -535,26 +944,128 @@ async function loadHomeWallet(){
   try{
     const r = await api.get('/wallet/me', { limit: 1 });
     const balance = r?.data?.balance ?? 0;
-    _walletAmtFormatted = Number(balance).toLocaleString('pt-MZ', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    _walletAmtFormatted = fmtMT(balance).replace(/\u00A0?MT$/, '');
   }catch(e){
-    _walletAmtFormatted = '0,00';
+    _walletAmtFormatted = '0';
   }
   renderWalletAmt();
 }
 function renderWalletAmt(){
   const el = document.getElementById('hh-wallet-amt');
   if(!el) return;
-  el.innerHTML = `<small>MT</small> ${_walletHidden ? '••••' : _walletAmtFormatted}`;
+  el.innerHTML = `${_walletHidden ? '••••' : _walletAmtFormatted} <small>MT</small>`;
 }
 function toggleWalletVisibility(){
   _walletHidden = !_walletHidden;
   renderWalletAmt();
   const btn = document.getElementById('hh-wallet-eye-btn');
-  if(btn) btn.innerHTML = icon(_walletHidden ? 'eyeOff' : 'eye', 13);
+  if(btn) btn.innerHTML = icon(_walletHidden ? 'eyeOff' : 'eye', 18);
+}
+
+// ─── "Tendências" — faixa de produtos mais vendidos das últimas
+// semanas (sort=sales já existe no backend p/ products.html/explorar.html;
+// "mais vendido" é a definição mais honesta de tendência que temos —
+// não inventa um número de "visualizações" ou "em alta" que o backend
+// não calcula). Mesmo cartão compacto da faixa "Produtos para ti". ──
+// Cartão compacto da Home (desenho do protótipo): foto com etiqueta + coração,
+// loja, nome (2 linhas), preço em destaque e localização. Tudo SVG.
+function homeProductCard(p, small){
+  const imgUrl = cldImg(p.images?.[0]?.url || '', 300);
+  const oldPrice = p.originalPrice || p.oldPrice || p.comparePrice || 0;
+  const disc = oldPrice > p.price ? Math.round((1 - p.price / oldPrice) * 100) : 0;
+  const tag = small ? '' : (disc ? `<span class="hpc-tag hpc-tag--disc">-${disc}%</span>` : '<span class="hpc-tag">Mais vendido</span>');
+  const fav = p.isFavorite;
+  const heart = `<svg viewBox="0 0 24 24" fill="${fav ? 'currentColor' : 'none'}" ${fav ? 'stroke="none"' : 'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'}><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`;
+  const star = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="11" height="11"><path d="M12 2.5l2.9 6.6 7.1.7-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7-5.4-4.7 7.1-.7z"/></svg>';
+  const pin = '<svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
+  return `<div class="hpc${small ? ' hpc--s' : ''} anim-item" id="pcard-${p.id}" role="link" tabindex="0" onclick="go('product.html',{id:'${escJsAttr(p.slug || p.id)}'})">
+    <div class="hpc-im">
+      ${imgUrl ? `<img decoding="async" src="${esc(imgUrl)}" alt="${esc(p.name)}" loading="lazy" onerror="imgFallback(this)">` : icon('box', small ? 22 : 28, 1.6)}
+      ${tag}
+      <button type="button" class="hpc-fav${fav ? ' on' : ''}" aria-label="Guardar nos favoritos" onclick="event.stopPropagation();toggleFavorite('${p.id}',this)">${heart}</button>
+    </div>
+    ${small ? '' : `<div class="hpc-m hpc-store">${esc(p.bazar?.name || '')}</div>`}
+    <b class="hpc-name" title="${esc(p.name)}">${esc(p.name)}</b>
+    ${p.ratingCount ? `<div class="hpc-rate">${star}<span><b>${Number(p.rating || 0).toFixed(1)}</b> (${p.ratingCount})</span></div>` : ''}
+    ${p.location ? `<div class="hpc-m hpc-loc">${pin}<span>${esc(shortLocation(p.location))}</span></div>` : ''}
+    <div class="hpc-p">${fmtMT(p.price)}</div>
+  </div>`;
+}
+
+async function loadTrendingProducts(){
+  const section = document.getElementById('trending-section');
+  const strip = document.getElementById('trending-strip');
+  try{
+    // Pede um lote maior (mais vendidos) para ter de onde escolher: só 6 entram
+    // em Tendências, e entram primeiro os anúncios 100% preenchidos.
+    const r = await api.get('/products', { limit: 40, sort: 'sales' }).catch(()=>null);
+    const products = r?.data?.products || [];
+    if(!products.length){ section.style.display = 'none'; return; }
+    try{ if(window.Mente) products = Mente.recomendar(products,{diversificar:2}).map(x=>x.item); }catch(_){}
+    strip.classList.remove('skel','hpc-reserve'); strip.style.minHeight = ''; strip.removeAttribute('aria-busy');
+    strip.innerHTML = pickTrending(products, 4).map(p => homeProductCard(p, false)).join('');
+    animateItems(strip);
+  }catch(e){ section.style.display = 'none'; /* widget secundário: some em vez de ficar a carregar */ }
+}
+
+// Qualidade do anúncio de 0 a 1 — MESMA pontuação do formulário "Publicar produto"
+// (window.bzQuality em novoproduto.html): 3+ fotos 25, nome 15+ car. 10, descrição
+// 150+ car. 20, categoria 5, marca 5, cor/tamanho 5, prazo de entrega 10, formas
+// de pagamento 10, garantia/devoluções 10. 1 = 100%.
+function productCompleteness(p){
+  const t = (v) => String(v == null ? '' : v).trim();
+  const photos = (p.images || []).filter(i => i && i.url).length || (t(p.image || p.coverUrl) ? 1 : 0);
+  const name = t(p.name).length, desc = t(p.description).length;
+  const score =
+    (photos >= 3 ? 25 : photos >= 1 ? 12 : 0) +
+    (name >= 15 ? 10 : name > 0 ? 5 : 0) +
+    (desc >= 150 ? 20 : desc >= 20 ? 10 : 0) +
+    (t(p.category) ? 5 : 0) + (t(p.brand) ? 5 : 0) +
+    ((t(p.color) || t(p.size)) ? 5 : 0) +
+    (t(p.deliveryTime) ? 10 : 0) + (t(p.paymentMethods) ? 10 : 0) +
+    ((t(p.warranty) || t(p.returnPolicy)) ? 10 : 0);
+  return score / 100;
+}
+
+// Escolhe os `n` produtos de Tendências: primeiro os 100% preenchidos (mantendo
+// a ordem de vendas do backend), de lojas diferentes sempre que possível; se não
+// houver n completos, completa com os mais preenchidos a seguir.
+function pickTrending(products, n = 6){
+  const scored = products.map((p, i) => ({ p, i, c: productCompleteness(p) }));
+  scored.sort((a, b) => (b.c - a.c) || (a.i - b.i)); // mais completo primeiro; empate → mais vendido
+  const ordered = diversifyByStore(scored.map(x => x.p), n);
+  return ordered.slice(0, n);
 }
 
 // ─── "Produtos para ti" — faixa horizontal de recomendações, mesmo
 // cartão de produto (.p-card) usado em products.html/explorar.html. ──
+
+// "O que fazer agora" — a Mente junta encomendas, produtos, loja, perfil e sugestões e mostra o mais importante.
+async function loadHoje(myBazar){
+  const box=document.getElementById('hoje-section'); if(!box||!Session.user||!window.Mente) return;
+  try{
+    const [rec,mine,prods,unread]=await Promise.allSettled([
+      myBazar?api.get('/orders/received',{limit:20}):Promise.resolve(null),
+      api.get('/orders/mine',{limit:10}),
+      myBazar?api.get('/products/mine',{limit:24}):Promise.resolve(null),
+      api.get('/chat/unread-count')
+    ]);
+    const v=(r,k)=>r.status==='fulfilled'?(r.value?.data?.[k]||[]):[];
+    const encomendas=v(rec,'orders').concat(v(mine,'orders'));
+    const produtos=v(prods,'products');
+    const uid=Session.user.id;
+    const lista=Mente.hoje({
+      encomendas, produtos, bazar:myBazar||null, user:Session.user,
+      mediana:Mente.util.mediana(produtos.map(p=>p.price)),
+      papelDe:o=>Mente.encomenda.papel(o,uid,'BUYER'),
+      numeros:{ mensagensNaoLidas: unread.status==='fulfilled'?(unread.value?.data?.count||0):0, produtosPublicados: myBazar?produtos.length:undefined }
+    },{max:3});
+    if(!lista.length) return;
+    const cor={urgente:'var(--red)',aviso:'var(--amb)',info:'var(--b-500)'};
+    box.innerHTML=`<div class="card" style="padding:12px 14px"><div style="font-weight:800;font-size:15px;margin-bottom:6px">O que fazer agora</div>${lista.map(x=>`<button type="button" ${x.accao?`onclick="go('${x.accao.pagina}',${esc(JSON.stringify(x.accao.params||{}))})"`:''} style="display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--brd);padding:9px 0;font:inherit;color:inherit;cursor:pointer"><span style="width:9px;height:9px;border-radius:50%;background:${cor[x.nivel]||cor.info};margin-top:6px;flex:none"></span><span style="min-width:0"><span style="display:block;font-size:14px;font-weight:600;overflow-wrap:anywhere">${esc(x.texto)}</span>${x.porque?`<span class="u-caption" style="display:block">${esc(x.porque)}</span>`:''}</span></button>`).join('')}</div>`;
+    box.style.display='';
+  }catch(_){ /* o Início nunca pode partir por causa disto */ }
+}
 async function loadRecoProducts(){
   const section = document.getElementById('reco-products-section');
   const strip = document.getElementById('reco-products-strip');
@@ -567,11 +1078,11 @@ async function loadRecoProducts(){
       r = await api.get('/products', { limit: 20, sort: 'new' }).catch(()=>null);
       products = r?.data?.products || [];
     }
-    if(!products.length) return;
-    section.style.display = '';
-    strip.innerHTML = diversifyByStore(products, 3).map(productCardCompact).join('');
+    if(!products.length){ section.style.display = 'none'; return; }
+    strip.classList.remove('skel','hpc-reserve'); strip.style.minHeight = ''; strip.removeAttribute('aria-busy');
+    strip.innerHTML = diversifyByStore(products, 3).slice(0, 10).map(p => homeProductCard(p, true)).join('');
     animateItems(strip);
-  }catch(e){ /* widget silencioso */ }
+  }catch(e){ section.style.display = 'none'; /* widget secundário: some em vez de ficar a carregar */ }
 }
 
 // Garante que, sempre que possível, os 3 primeiros produtos da faixa
@@ -597,14 +1108,42 @@ function diversifyByStore(products, frontCount = 3){
 
 let _feedPage = 1;
 let _feedHasMore = true;
+// Cursor devolvido pelo backend (não um número de página) — a API do
+// feed passou a paginar por cursor porque junta duas fontes (produtos
+// em destaque + anúncios) e um simples "page/skip" saltava/duplicava
+// itens sempre que algo novo era publicado a meio de uma sessão de
+// scroll. `_feedPage` continua a existir só para saber quantas levas
+// já foram carregadas (usado ao restaurar o scroll ao voltar atrás).
+let _feedCursor = null;
 let _feedScope = 'foryou';
 
+function setFeedFilter(t, btn){
+  const l=document.getElementById('feed-list'); if(!l) return;
+  if(t) l.setAttribute('data-filter',t); else l.removeAttribute('data-filter');
+  document.querySelectorAll('.feed-filter .chip').forEach(b=>b.classList.toggle('active', b===btn));
+  window.scrollTo({top:0});
+}
+function _setupToTop(){
+  document.getElementById('bz-totop')?.remove();
+  const b=document.createElement('button');
+  b.id='bz-totop'; b.type='button'; b.setAttribute('aria-label','Voltar ao topo');
+  b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  b.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+  document.body.appendChild(b);
+  // Só mexe no DOM quando o estado muda e no máximo 1x por fotograma (antes: classList.toggle em cada evento de scroll)
+  let shown=false, tk=false;
+  const upd=()=>{ tk=false; const s=window.scrollY>900; if(s!==shown){ shown=s; b.classList.toggle('show', s); } };
+  const on=()=>{ if(!tk){ tk=true; requestAnimationFrame(upd); } };
+  window.addEventListener('scroll',on,{passive:true}); upd();
+  document.addEventListener('bz:spa-leave',()=>{ window.removeEventListener('scroll',on); b.remove(); },{once:true});
+}
 function switchFeedTab(scope){
   if(_feedScope===scope) return;
   _feedScope = scope;
   document.getElementById('tab-foryou')?.classList.toggle('active', scope==='foryou');
   document.getElementById('tab-following')?.classList.toggle('active', scope==='following');
   document.getElementById('tab-friends')?.classList.toggle('active', scope==='friends');
+  try{ document.querySelector('.feed-tab-btn.active')?.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'}); }catch(_){}
   return loadFeed(1);
 }
 
@@ -622,11 +1161,75 @@ function _setupFeedInfiniteScroll(){
   _feedIO.observe(sentinel);
 }
 let _feedLoading = false;
+
+// ─── "Já vi" — o feed mostra só novidades ───────────────────────────
+// Quando um cartão fica à vista ~1s, guarda-se (neste telemóvel) os últimos 8 caracteres do id. No
+// próximo pedido de página 1 envia-se essa lista (`seen`) e o servidor põe o que já viste no fim da
+// fila. O instantâneo fica congelado durante a sessão para a paginação não mudar a meio do scroll.
+const SEEN_KEY = 'bz_feed_seen_v1', SEEN_MAX = 400, SEEN_TTL = 14 * 24 * 3600 * 1000;
+function _loadSeen(){
+  try { const now = Date.now(); return JSON.parse(localStorage.getItem(SEEN_KEY) || '[]').filter(x => x && x.k && now - x.t < SEEN_TTL); }
+  catch(_) { return []; }
+}
+let _seenList = _loadSeen(), _seenSet = new Set(_seenList.map(x => x.k)), _seenDirty = false, _seenTimer = null, _seenSnap = '';
+function _flushSeen(){
+  if(!_seenDirty) return;
+  _seenDirty = false;
+  try { localStorage.setItem(SEEN_KEY, JSON.stringify(_seenList)); } catch(_) {}
+}
+function _markSeen(id){
+  const k = String(id).slice(-8);
+  if(_seenSet.has(k)) return;
+  _seenSet.add(k); _seenList.push({ k, t: Date.now() });
+  if(_seenList.length > SEEN_MAX) _seenList.splice(0, _seenList.length - SEEN_MAX).forEach(x => _seenSet.delete(x.k));
+  _seenDirty = true;
+  clearTimeout(_seenTimer); _seenTimer = setTimeout(_flushSeen, 1500);
+}
+let _seenIO = null; const _seenTimers = new WeakMap();
+function _observeSeen(list){
+  if(!list || !('IntersectionObserver' in window)) return;
+  if(!_seenIO) _seenIO = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      const el = en.target;
+      if(en.isIntersecting){
+        if(!_seenTimers.has(el)) _seenTimers.set(el, setTimeout(() => { _markSeen(el.dataset.feedId); _seenIO?.unobserve(el); _seenTimers.delete(el); }, 900));
+      } else { const t = _seenTimers.get(el); if(t){ clearTimeout(t); _seenTimers.delete(el); } }
+    });
+  }, { threshold: 0.35 });
+  list.querySelectorAll('.feed-card[id^="feed-"]:not([data-seen-obs])').forEach(el => {
+    el.dataset.seenObs = '1';
+    el.dataset.feedId = el.id.split('-').slice(2).join('-'); // feed-<TIPO>-<uuid> → uuid
+    _seenIO.observe(el);
+  });
+}
+// Ao voltar à app depois de uns minutos fora, o feed refresca sozinho (como o Facebook) — traz
+// novidades e deixa para trás o que já viste.
+let _homeActive = false, _hiddenAt = 0;
+function _onFeedVisibility(){
+  if(document.hidden){ _hiddenAt = Date.now(); _flushSeen(); return; }
+  if(_homeActive && _hiddenAt && Date.now() - _hiddenAt > 5 * 60 * 1000 && !_feedLoading){
+    _hiddenAt = 0;
+    window.scrollTo(0, 0);
+    loadFeed(1);
+  }
+}
+// Mesma ideia do search.html: sem isto, trocar de separador (Para si/
+// Seguidos/Amigos) enquanto o anterior ainda estava a carregar deixava
+// o botão activo a indicar o separador novo mas o feed no ecrã a
+// mostrar o do separador anterior — a página 1 de um separador supera
+// sempre a de outro em curso, em vez de ficar bloqueada por ele.
+let _feedGen = 0;
 async function loadFeed(page){
-  if (_feedLoading) return;
+  if (page === 1) {
+    // decisão do utilizador (trocar de separador / recarregar) — avança
+    // sempre, mesmo com outro carregamento em curso
+  } else if (_feedLoading) {
+    return;
+  }
+  const myGen = ++_feedGen;
   _feedLoading = true;
   const list = document.getElementById('feed-list');
-  if(page===1) list.innerHTML = `<div style="text-align:center;padding:40px"><span class="spinner spinner-dark"></span></div>`;
+  if(page===1) skeletonFeedCards(list, 3);
   else _feedSentinelLoading();
   try{
     // "Amigos" ainda não tem um scope dedicado no backend — tentamos
@@ -635,30 +1238,35 @@ async function loadFeed(page){
     // Só a 1ª página do feed "Para si" usa a cache offline (é a que
     // interessa mostrar logo ao abrir a app sem rede; páginas
     // seguintes do scroll infinito continuam a exigir rede).
-    const fetchFeed = () => api.get('/feed', { page, limit: 10, scope: _feedScope });
+    // page===1 reinicia do topo (sem cursor); qualquer página seguinte
+    // continua a partir do cursor devolvido pelo pedido anterior.
+    if (page === 1) { _flushSeen(); _seenSnap = _seenList.slice(-150).map(x => x.k).join(','); }
+    const fetchFeed = () => api.get('/feed', { cursor: page === 1 ? undefined : _feedCursor, limit: 10, scope: _feedScope, seen: _seenSnap || undefined });
     const r = (page === 1 && _feedScope === 'foryou' && window.OfflineStore)
       ? (await OfflineStore.getWithFallback('home-feed-p1', fetchFeed, { maxAgeMs: 24 * 60 * 60 * 1000 })).data
       : await fetchFeed();
+    if (myGen !== _feedGen) return; // já há um pedido mais recente — este chegou tarde de mais
     const items = r?.data?.items || [];
     const meta = r?.data?.meta || {};
-    _feedHasMore = meta.page < meta.totalPages;
+    _feedHasMore = !!meta.hasMore;
+    _feedCursor = meta.nextCursor || null;
     if(page===1) { list.innerHTML = ''; if (window.VirtualFeed) VirtualFeed.reset(list); }
     if(page===1 && items.length===0){
-      list.innerHTML = _feedScope==='following' ? `<div class="empty">
+      list.innerHTML = _feedScope==='friends' ? `<div class="empty">
+        <div class="empty-ico">${icon('users',28,1.6)}</div>
+        <h3>Ainda sem publicações de amigos</h3>
+        <p>Adicione amigos para ver aqui o que eles publicam.</p>
+        <button class="btn btn-primary btn-sm u-mt-16" onclick="go('amigos.html',{tab:'descobrir'})">Encontrar amigos</button>
+      </div>` : _feedScope==='following' ? `<div class="empty">
         <div class="empty-ico">${icon('store',28,1.6)}</div>
-        <h3>Ainda não segues nenhuma loja</h3>
-        <p>Explora e segue as tuas lojas favoritas para veres as novidades aqui.</p>
-        <button class="btn btn-primary btn-sm" style="margin-top:16px" onclick="go('bazars.html')">Explorar lojas</button>
-      </div>` : _feedScope==='friends' ? `<div class="empty">
-        <div class="empty-ico">${icon('clock',28,1.6)}</div>
-        <h3>O feed de Amigos está a caminho</h3>
-        <p>Ainda não há novidades aqui.</p>
-        <button class="btn btn-ghost btn-sm" style="margin-top:16px" onclick="switchFeedTab('foryou')">Ver Para si</button>
+        <h3>Ainda não segue nenhuma loja</h3>
+        <p>Explore e siga as suas lojas favoritas para ver as novidades aqui.</p>
+        <button class="btn btn-primary btn-sm u-mt-16" onclick="go('bazars.html')">Explorar lojas</button>
       </div>` : `<div class="empty">
         <div class="empty-ico">${icon('box',28,1.6)}</div>
         <h3>Ainda sem novidades no feed</h3>
-        <p>Volta mais tarde para veres o que há de novo.</p>
-        <button class="btn btn-primary btn-sm" style="margin-top:16px" onclick="go('products.html')">Explorar produtos</button>
+        <p>Volta mais tarde para ver o que há de novo.</p>
+        <button class="btn btn-primary btn-sm u-mt-16" onclick="go('products.html')">Explorar produtos</button>
       </div>`;
       _feedPage = page;
       _feedSentinelIdle();
@@ -671,67 +1279,28 @@ async function loadFeed(page){
     _setupFeedInfiniteScroll();
     loadCommentPreviews(items);
     hydrateFeedAvatars(items);
+    hydrateFeedPresence(items);
+    _observeSeen(list);
     if (window.VirtualFeed) VirtualFeed.prune(list);
   }catch(e){
-    if(page===1 && _feedScope==='friends'){
-      list.innerHTML = `<div class="empty">
-        <div class="empty-ico">${icon('clock',28,1.6)}</div>
-        <h3>O feed de Amigos ainda não está disponível</h3>
-        <button class="btn btn-ghost btn-sm" style="margin-top:16px" onclick="switchFeedTab('foryou')">Ver Para si</button>
-      </div>`;
-    } else if(page===1) {
-      list.innerHTML = `<div class="empty">
-        <div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-        <h3>Não foi possível carregar o feed</h3>
-        <button class="btn btn-ghost btn-sm" style="margin-top:16px" onclick="loadFeed(1)">Tentar de novo</button>
-      </div>`;
+    if (myGen !== _feedGen) return;
+    if(page===1) {
+      // Mostra a CAUSA real (antes ficava escondida): código HTTP, ou o nome do erro de JS se foi
+      // ao desenhar os cartões. Também vai para a consola e para o Sentry.
+      let why = '';
+      try {
+        console.error('[feed] falhou:', e);
+        why = e && e.status ? ('Erro ' + e.status + (e.code ? ' · ' + e.code : '')) : (e && e.networkError ? 'Sem resposta do servidor' : (e && e.name ? (e.name + ': ' + (e.message || '')) : ''));
+        if (window.Sentry && Sentry.captureException && !(e && e.networkError)) Sentry.captureException(e instanceof Error ? e : new Error('feed: ' + JSON.stringify(e)));
+      } catch (_) {}
+      list.innerHTML = errorStateHtml('Não foi possível carregar o feed.', 'loadFeed(1)')
+        + (why ? '<p style="text-align:center;font-size:11px;color:var(--t4);margin:6px 16px 0;word-break:break-word">Detalhe: ' + esc(why) + '</p>' : '');
     } else {
       _feedSentinelError(page);
     }
   } finally {
-    _feedLoading = false;
+    if (myGen === _feedGen) _feedLoading = false;
   }
-}
-
-// ─── Gamificação: badge de nível + cartão "Nível e desafios" com
-// anel de progresso SVG (em vez de barra horizontal). ───────────────
-async function loadGamification(){
-  const badge = document.getElementById('hh-level');
-  const section = document.getElementById('gami-section');
-  const card = document.getElementById('mission-card');
-  try{
-    const g = (await api.get('/gamification/me'))?.data;
-    if(!g){ return; }
-    section.style.display = '';
-
-    badge.innerHTML = `
-      <div class="hh-level" onclick="document.getElementById('gami-section')?.scrollIntoView({behavior:'smooth',block:'center'})">
-        ${icon('star',13,2)} Nível ${g.level}
-      </div>`;
-
-    const pct = Math.max(0, Math.min(100, Math.round((g.pointsIntoLevel / g.pointsForNextLevel) * 100)));
-    const R = 27, C = 2 * Math.PI * R;
-    const dash = (pct/100) * C;
-
-    card.style.display = 'flex';
-    card.innerHTML = `
-      <div class="mission-ring">
-        <svg width="64" height="64" viewBox="0 0 64 64">
-          <circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--surf2)" stroke-width="6"/>
-          <circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--a-500)" stroke-width="6"
-            stroke-linecap="round" stroke-dasharray="${dash} ${C}"/>
-        </svg>
-        <div class="mission-ring-num"><b>${g.level}</b><span>nível</span></div>
-      </div>
-      <div class="mission-list">
-        ${g.challenges.map(c=>`
-          <div class="mission-row ${c.completed?'done':''}">
-            <div class="mission-check">${c.completed?icon('check',10,3):''}</div>
-            <b>${esc(c.label)}</b>
-            <em>+${c.points}</em>
-          </div>`).join('')}
-      </div>`;
-  }catch(e){ section.style.display='none'; }
 }
 
 // ─── Comunidades por categoria (produtos activos agrupados) ────────
@@ -761,9 +1330,12 @@ async function loadCommunities(){
 // js/app.js — partilhadas com anuncios.html (mesmo carrossel/legenda).
 
 function feedCardHtml(it){
+  if (typeof bzFeedIsHidden === 'function' && bzFeedIsHidden(it.targetType, it.targetId)) return '';
+  if (it.targetType === 'REEL') return feedReelCardHtml(it);
   const isProduct = it.targetType === 'PRODUCT';
   const content = isProduct ? it.product : it.announcement;
   const bazar = content.bazar;
+  if (typeof bzIsMuted === 'function' && bzIsMuted(bazar && bazar.id)) return '';
   const sellerAvatar = bazarLogo(bazar);
   const isPremiumSeller = !!content.seller?.isPremium;
   const images = isProduct
@@ -781,25 +1353,23 @@ function feedCardHtml(it){
   return `
   <div class="card feed-card anim-item" id="${cardId}" style="padding:0;overflow:hidden">
     <div class="fc-post-header" style="display:flex;align-items:center;gap:10px;padding:12px 14px">
-      <span data-fc-avatar="${bazar.id}" data-fc-size="38" class="tap-fx" style="cursor:pointer;display:flex;position:relative" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${storeAvatar(bazar.name, 38, sellerAvatar)}<span class="online-dot"></span></span>
-      <div style="flex:1;min-width:0">
+      <span data-fc-avatar="${bazar.id}" data-fc-size="38" class="tap-fx" style="cursor:pointer;display:flex;position:relative" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${storeAvatar(bazar.name, 38, sellerAvatar, false, bazarOwner(bazar, content.seller))}<span class="online-dot" data-online-user="${content.seller?.id||''}"></span></span>
+      <div class="u-flex1-min0">
         <div style="display:flex;align-items:center;gap:5px">
-          <strong style="font-size:13.5px;cursor:pointer" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${esc(bazar.name)}</strong>
+          <strong class="fc-name" style="cursor:pointer" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${esc(bazar.name)}</strong>
           ${isPremiumSeller?`<span class="fc-verified" title="Loja Premium"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="14" height="14"><path d="M12 2l2.4 1.2 2.6-.6 1.4 2.3 2.5.9-.2 2.7 1.7 2.1-1.7 2.1.2 2.7-2.5.9-1.4 2.3-2.6-.6L12 22l-2.4-1.2-2.6.6-1.4-2.3-2.5-.9.2-2.7L1.6 13.6l1.7-2.1-.2-2.7 2.5-.9 1.4-2.3 2.6.6z"/><path d="M9 12.5l2 2 4-4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}
         </div>
         <div style="font-size:11px;color:var(--t4);display:flex;align-items:center;gap:6px;margin-top:2px">
-          <span class="fc-type-tag ${isProduct?'fc-type-tag--product':'fc-type-tag--post'}">${isProduct?'Produto novo':'Post'}</span>
-          <span>${timeAgo(it.createdAt)}</span>
+          ${isProduct?`<span class="fc-type-tag fc-type-tag--product">Produto</span><span class="fc-dot">·</span>`:''}<span>${timeAgo(it.createdAt)}</span>
         </div>
       </div>
-      ${it.sharedByMe?`<span style="font-size:10.5px;color:var(--b-600);font-weight:700;display:flex;align-items:center;gap:3px;margin-right:4px">${icon('share',12,2)} Partilhaste</span>`:''}
+      ${it.sharedByMe?`<span style="font-size:11px;color:var(--b-600);font-weight:700;display:flex;align-items:center;gap:3px;margin-right:4px">${icon('share',12,2)} Partilhaste</span>`:''}
       ${isOwn ? feedKebabBtnHtml(it.targetType, it.targetId, bazar.id) : `<div style="display:flex;align-items:center;gap:4px">${feedFollowBtnHtml(bazar.id, !!bazar.isFollowing)}${feedMoreBtnHtml(it.targetType, it.targetId, bazar.id, content.seller?.id||'', !!bazar.isFollowing)}</div>`}
     </div>
     ${!isProduct ? quickTagBadgesHtml(parsedAnn.tags) : ''}
 
-    ${images.length?`<div class="fc-carousel" data-heart-host="${cardId}" style="position:relative" ondblclick="doubleTapLike(this,'${it.targetType}','${it.targetId}',${liked})">${carouselHtml(images, clickThrough, isProduct ? null : images, isProduct ? null : cardId)}
-      ${isProduct?`<span class="fc-avail-badge">${icon('cart',12,2.4)} Produto disponível</span>`:''}
-      <button class="feed-quick-like" title="Gostei" onclick="event.stopPropagation();doubleTapLike(this.parentElement,'${it.targetType}','${it.targetId}',${liked})">${icon('plus',18,2.6)}</button>
+    ${images.length?`<div class="fc-carousel u-relative" data-heart-host="${cardId}" ondblclick="doubleTapLike(this,'${it.targetType}','${it.targetId}',${liked})">${carouselHtml(images, clickThrough, isProduct ? null : images, isProduct ? null : cardId)}
+            <button class="feed-quick-like" title="Gostei" onclick="event.stopPropagation();doubleTapLike(this.parentElement,'${it.targetType}','${it.targetId}',${liked})">${icon('plus',18,2.6)}</button>
       ${isProduct?`<div class="fc-shop-card" onclick="event.stopPropagation();${clickThrough}">
         <div class="fc-shop-thumb"><img loading="lazy" decoding="async" src="${esc(thumbUrl)}" alt="${esc(content.name)}"></div>
         <div class="fc-shop-info"><b>${esc(content.name)}</b><span>${esc(bazar.name)}</span></div>
@@ -808,20 +1378,93 @@ function feedCardHtml(it){
         <span class="fc-buy-price">${fmtMT(content.product.price)}</span>
         <button type="button" class="fc-buy-btn" onclick="event.stopPropagation();go('product.html',{id:'${escJsAttr(content.product.slug || content.product.id)}'})">${icon('cart',20,2.4)}<span>Comprar</span></button>
       </div>`:'')}
-    </div>`:''}
+    </div>`:(!isProduct && content.backgroundId?`<div class="u-relative" data-heart-host="${cardId}" ondblclick="doubleTapLike(this,'${it.targetType}','${it.targetId}',${liked})">${postBgCardHtml(content.backgroundId, parsedAnn.text)}
+      <button class="feed-quick-like" title="Gostei" onclick="event.stopPropagation();doubleTapLike(this.parentElement,'${it.targetType}','${it.targetId}',${liked})">${icon('plus',18,2.6)}</button>
+    </div>`:(!isProduct && content.poll?pollHtml(content.poll, cardId):''))}
 
-    <div class="fc-caption-block" style="padding:12px 14px 2px">
+    ${(!isProduct && !images.length && content.product) ? buyBarUnderHtml(content.product) : ''}
+
+    ${feedReactionBar(cardId, it.targetType, it.targetId, it.myReaction, it.likeCount, it.shareCount, it.commentCount, isOwn, isProduct, content.isFavorite)}
+
+    <div class="fc-caption-block" style="padding:2px 14px 2px">
       ${isProduct?'':`
-        ${(!images.length && content.product)?`<div class="fc-buy-bar fc-buy-bar--inline">
-          <span class="fc-buy-price">${fmtMT(content.product.price)}</span>
-          <button type="button" class="fc-buy-btn" onclick="go('product.html',{id:'${escJsAttr(content.product.slug || content.product.id)}'})">${icon('cart',20,2.4)}<span>Comprar</span></button>
-        </div>`:''}
-        <p id="${cardId}-caption" class="fc-caption${captionLong?' truncated':''}" style="font-size:13.5px;color:var(--t2);white-space:pre-wrap;margin:0">${caption}</p>
-        ${captionLong?`<button class="fc-caption-more" onclick="toggleCaption(this)">Ver mais</button>`:''}
+        ${(!images.length && content.backgroundId)?'':`
+        <p id="${cardId}-caption" class="fc-caption${captionLong?' truncated':''}" style="font-size:14px;color:var(--t2);white-space:pre-wrap;margin:0">${caption}</p>
+        ${captionLong?`<button class="fc-caption-more" onclick="toggleCaption(this)">Ver mais</button>`:''}`}
       `}
     </div>
 
-    ${feedReactionBar(cardId, it.targetType, it.targetId, it.myReaction, it.likeCount, it.shareCount, it.commentCount, isOwn, isProduct, content.isFavorite)}
+    <div id="${cardId}-preview" style="padding:6px 14px 4px;display:flex;flex-direction:column;gap:3px"></div>
+  </div>`;
+}
+
+// Reel dentro do feed misto (estilo Facebook: aparece entre posts e
+// produtos, com pré-visualização automática sem som). Mesma estrutura
+// de cabeçalho/reacções que feedCardHtml, mas mídia + toque são
+// diferentes (vertical, abre reels.html em ecrã inteiro).
+function feedReelCardHtml(it){
+  const r = it.reel;
+  const bazar = r.bazar;
+  if (typeof bzIsMuted === 'function' && bzIsMuted(bazar && bazar.id)) return '';
+  const sellerAvatar = bazarLogo(bazar);
+  const isPremiumSeller = !!r.seller?.isPremium;
+  const cardId = `feed-REEL-${it.targetId}`;
+  const liked = it.myReaction===1;
+  const parsedAnn = parseQuickTags(r.text||'');
+  const caption = escWithMentions(parsedAnn.text);
+  const captionLong = caption.length > 140;
+  const isOwn = bazar.id === window._myBazarId;
+  const openReel = `go('reels.html',{reel:'${escJsAttr(r.id)}',bazar:'${escJsAttr(bazar.id)}'})`;
+  const reelImgs = r.images?.length ? r.images.map(im=>im.url) : (r.imageUrl ? [r.imageUrl] : []);
+  const posterUrl = r.videoUrl ? cldVideoPoster(r.videoUrl,480) : (reelImgs[0] ? cldUrl(reelImgs[0],'w_480,dpr_auto,q_auto:best,f_auto,c_fill') : '');
+
+  // Ronda 72 — cartão de Reel no feed deixou de se auto-reproduzir
+  // (pedido do Darwin: um Reel não deve ser um vídeo que se reproduz
+  // sozinho dentro do feed misto). Passa a um "cartão-anúncio" fixo,
+  // ao estilo Facebook: uma imagem/poster estática de proporção 9/16
+  // mas com altura limitada (não ocupa o ecrã todo como antes), selo
+  // "Reel" + botão de reproduzir grande a deixar claro que é só uma
+  // pré-visualização — tocar em qualquer parte do cartão leva para
+  // reels.html (ecrã inteiro, com som, onde o vídeo de facto toca).
+  const mediaHtml = posterUrl
+    ? `<div class="fc-reel-teaser" onclick="${openReel}">
+        <img decoding="async" src="${esc(posterUrl)}" alt="${esc(r.text||'')}" loading="lazy">
+        <div class="fc-reel-teaser-scrim"></div>
+        <span class="fc-reel-teaser-play"><svg width="22" height="22" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" fill="#fff" stroke="none"/></svg></span>
+        <span class="fc-reel-teaser-badge">${icon('video',13,2.6)} Reel</span>
+        ${(!r.videoUrl && reelImgs.length>1)?`<span class="fc-reel-teaser-count">${reelImgs.length} fotos</span>`:''}
+        <span class="fc-reel-teaser-cta">Toque para assistir</span>
+      </div>`
+    : '';
+
+  return `
+  <div class="card feed-card anim-item" id="${cardId}" style="padding:0;overflow:hidden">
+    <div class="fc-post-header" style="display:flex;align-items:center;gap:10px;padding:12px 14px">
+      <span data-fc-avatar="${bazar.id}" data-fc-size="38" class="tap-fx" style="cursor:pointer;display:flex;position:relative" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${storeAvatar(bazar.name, 38, sellerAvatar, false, bazarOwner(bazar, r.seller))}<span class="online-dot" data-online-user="${r.seller?.id||''}"></span></span>
+      <div class="u-flex1-min0">
+        <div style="display:flex;align-items:center;gap:5px">
+          <strong style="font-size:14px;cursor:pointer" onclick="go('bazar.html',{id:'${escJsAttr(bazar.slug||bazar.id)}'})">${esc(bazar.name)}</strong>
+          ${isPremiumSeller?`<span class="fc-verified" title="Loja Premium"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="14" height="14"><path d="M12 2l2.4 1.2 2.6-.6 1.4 2.3 2.5.9-.2 2.7 1.7 2.1-1.7 2.1.2 2.7-2.5.9-1.4 2.3-2.6-.6L12 22l-2.4-1.2-2.6.6-1.4-2.3-2.5-.9.2-2.7L1.6 13.6l1.7-2.1-.2-2.7 2.5-.9 1.4-2.3 2.6.6z"/><path d="M9 12.5l2 2 4-4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}
+        </div>
+        <div style="font-size:11px;color:var(--t4);display:flex;align-items:center;gap:6px;margin-top:2px">
+          <span class="fc-type-tag fc-type-tag--post">Reel</span>
+          <span class="fc-dot">·</span><span>${timeAgo(it.createdAt)}</span>
+        </div>
+      </div>
+      ${isOwn ? feedKebabBtnHtml('REEL', r.id, bazar.id) : `<div style="display:flex;align-items:center;gap:4px">${feedFollowBtnHtml(bazar.id, !!bazar.isFollowing)}${feedMoreBtnHtml('REEL', r.id, bazar.id, r.seller?.id||'', !!bazar.isFollowing)}</div>`}
+    </div>
+    ${quickTagBadgesHtml(parsedAnn.tags)}
+
+    ${mediaHtml}
+
+    ${buyBarUnderHtml(r.product)}
+
+    ${feedReactionBar(cardId, 'REEL', r.id, it.myReaction, it.likeCount, it.shareCount, it.commentCount, isOwn, false, false, r.allowComments===false)}
+
+    <div class="fc-caption-block" style="padding:2px 14px 2px">
+      <p id="${cardId}-caption" class="fc-caption${captionLong?' truncated':''}" style="font-size:14px;color:var(--t2);white-space:pre-wrap;margin:0">${caption}</p>
+      ${captionLong?`<button class="fc-caption-more" onclick="toggleCaption(this)">Ver mais</button>`:''}
+    </div>
 
     <div id="${cardId}-preview" style="padding:6px 14px 4px;display:flex;flex-direction:column;gap:3px"></div>
   </div>`;

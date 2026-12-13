@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Comparar produtos — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Compare preços e características de até 3 produtos lado a lado.">
+<link rel="canonical" href="https://bazares.pages.dev/comparar.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Comparar produtos — Sokofy">
+<meta property="og:description" content="Compare preços e características de até 3 produtos lado a lado.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/comparar.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comparar produtos — Sokofy">
+<meta name="twitter:description" content="Compare preços e características de até 3 produtos lado a lado.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+.cp-wrap{overflow-x:auto;margin:0 -16px;padding:0 16px 8px;-webkit-overflow-scrolling:touch}
+.cp-grid{display:grid;gap:0;min-width:max-content;border:1px solid var(--brd);border-radius:20px;background:var(--surf);overflow:hidden}
+.cp-c{padding:10px 12px;border-bottom:1px solid var(--brd);font-size:13px;color:var(--text);min-width:148px;max-width:190px;overflow-wrap:anywhere}
+.cp-l{position:sticky;left:0;z-index:1;background:var(--surf2,var(--surf));min-width:104px;max-width:104px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--t3);display:flex;align-items:center}
+.cp-row--same .cp-c:not(.cp-l){color:var(--t4)}
+.cp-row--diff .cp-c:not(.cp-l){background:rgba(var(--ac-0-184-55-rgb),0.05)}
+.cp-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;background:var(--n-100);display:block}
+.cp-name{font:700 13px/1.3 var(--f-display);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cp-price{font:800 15px var(--f-display);color:var(--text)}
+.cp-best{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:999px;background:var(--grn-bg);color:var(--b-700);font-size:11px;font-weight:800}
+.cp-x{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(10,18,14,.55);color:#fff;display:grid;place-items:center;cursor:pointer}
+.cp-imgw{position:relative}
+.cp-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 12px;font-size:13px;font-weight:600;color:var(--t2)}
+</style>
+</head>
+<body>
+<header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
+<div id="modal-root"></div><div id="toast-root"></div>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/compare.js?v=1"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","comparar.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/image-editor.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script>
+const CP_ROWS = [
+  ['Estado', p => p.condition], ['Marca', p => p.brand], ['Tamanho', p => p.size], ['Cor', p => p.color],
+  ['Localização', p => p.location], ['Entrega', p => p.deliveryMethod], ['Prazo', p => p.deliveryTime],
+  ['Garantia', p => p.warranty], ['Devolução', p => p.returnPolicy], ['Pagamento', p => p.paymentMethods],
+  ['Stock', p => p.stock == null ? '' : (p.stock > 0 ? p.stock + ' disponíveis' : 'Esgotado')], ['Loja', p => p.bazar && p.bazar.name]
+];
+let _cpProducts = [], _cpOnlyDiff = false;
+const _cpTxt = (v) => Array.isArray(v) ? v.join(', ') : String(v == null ? '' : v).trim();
+initPage({ active: 'comparar.html', requireAuth: false, onReady: async () => {
+  const view = document.getElementById('view');
+  view.innerHTML = '<header class="hm-head"><h1>Comparar produtos</h1><p>Veja preços e características lado a lado.</p></header><div id="cp-body"></div>';
+  const ids = BzCompare.ids();
+  if (!ids.length) return cpEmpty();
+  document.getElementById('cp-body').innerHTML = '<div class="skel" style="height:320px;border-radius:20px"></div>';
+  const res = await Promise.allSettled(ids.map(id => api.get('/products/' + id)));
+  _cpProducts = [];
+  res.forEach((r, i) => { const p = r.status === 'fulfilled' ? r.value?.data?.product : null; if (p) _cpProducts.push(p); else if (r.status === 'rejected' && r.reason?.status === 404) BzCompare.remove(ids[i]); });
+  cpRender();
+} });
+function cpEmpty() {
+  document.getElementById('cp-body').innerHTML = `<div class="empty"><div class="empty-ico">${icon('box',28,1.6)}</div><h3>Ainda não escolheu produtos.</h3><p>Abra um produto e toque em "Comparar este produto". Pode comparar até 3.</p><button class="btn btn-primary" onclick="go('explorar.html')">Explorar produtos</button></div>`;
+}
+function cpRemove(id) { BzCompare.remove(id); _cpProducts = _cpProducts.filter(p => String(p.id) !== String(id)); _cpProducts.length ? cpRender() : cpEmpty(); }
+function cpToggleDiff(on) { _cpOnlyDiff = on; cpRender(); }
+function cpRender() {
+  const P = _cpProducts, n = P.length, body = document.getElementById('cp-body');
+  if (!n) return cpEmpty();
+  const minPrice = Math.min(...P.map(p => Number(p.price) || Infinity));
+  const cols = `104px repeat(${n}, minmax(148px, 190px))`;
+  const cell = (c, cls = '') => `<div class="cp-c ${cls}">${c}</div>`;
+  let h = `<div class="cp-grid" style="grid-template-columns:${cols}">`;
+  h += cell('', 'cp-l') + P.map(p => {
+    const img = cldImg(p.images?.[0]?.url || '', 300);
+    return cell(`<div class="cp-imgw">${img ? `<img class="cp-img" src="${esc(img)}" alt="${esc(p.name)}" loading="lazy">` : '<div class="cp-img"></div>'}<button class="cp-x" onclick="cpRemove('${escJsAttr(p.id)}')" aria-label="Remover">${icon('close',14,2.4)}</button></div><div class="cp-name">${esc(p.name)}</div>`);
+  }).join('');
+  h += cell('Preço', 'cp-l') + P.map(p => cell(`<div class="cp-price">${fmtMT(p.price)}</div>${n > 1 && Number(p.price) === minPrice ? '<span class="cp-best">Mais barato</span>' : ''}`)).join('');
+  CP_ROWS.forEach(([label, fn]) => {
+    const vals = P.map(p => _cpTxt(fn(p)));
+    if (!vals.some(Boolean)) return;
+    const same = vals.every(v => v === vals[0]);
+    if (_cpOnlyDiff && same) return;
+    const cls = same ? 'cp-row--same' : 'cp-row--diff';
+    h += `<div style="display:contents" class="${cls}">` + cell(esc(label), 'cp-l') + vals.map(v => cell(v ? esc(v) : '<span style="color:var(--t4)">—</span>', cls)).join('') + '</div>';
+  });
+  h += cell('', 'cp-l') + P.map(p => cell(`<button class="btn btn-primary btn-sm btn-block" onclick="go('product.html',{id:'${escJsAttr(p.id)}'})">Ver produto</button>`)).join('');
+  h += '</div>';
+  body.innerHTML = `<div class="cp-tools"><label style="display:flex;align-items:center;gap:8px;cursor:pointer"><span class="switch"><input type="checkbox" ${_cpOnlyDiff ? 'checked' : ''} onchange="cpToggleDiff(this.checked)"><span class="switch__track"></span><span class="switch__thumb"></span></span> Só diferenças</label><button class="btn btn-ghost btn-sm" onclick="BzCompare.clear();_cpProducts=[];cpEmpty()">Limpar</button></div><div class="cp-wrap">${h}</div>`;
+}
+</script></body></html>

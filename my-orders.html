@@ -2,52 +2,37 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Encomendas — Bazares</title>
+<title>Encomendas — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Encomendas no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Encomendas no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/my-orders.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Encomendas — Bazares">
-<meta property="og:description" content="Encomendas no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Encomendas — Sokofy">
+<meta property="og:description" content="Encomendas no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/my-orders.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Encomendas — Bazares">
-<meta name="twitter:description" content="Encomendas no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Encomendas — Sokofy">
+<meta name="twitter:description" content="Encomendas no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 <style>
 /* Os separadores de filtro fazem scroll horizontal, mas sem qualquer
    pista visual disso o último botão parece só "cortado" a meio —
@@ -64,17 +49,30 @@
 </head>
 <body data-require-auth="1">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/qr-local.js?v=1799100004"></script><script src="/js/compra-segura.js?v=1800200064"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 const ORDER_TRANSITIONS = {
-  SELLER:{ PENDENTE:['ACEITE','CANCELADA'], ACEITE:['EM_PREPARACAO'], EM_PREPARACAO:['EM_ENTREGA'], EM_ENTREGA:['ENTREGUE'] },
-  BUYER:{ PENDENTE:['CANCELADA'] }
+  // Espelha utils/orderStateMachine.js: o vendedor avança, cancela e marca a entrega;
+  // o comprador cancela antes de sair para entrega e confirma que recebeu.
+  SELLER:{ PENDENTE:['ACEITE','CANCELADA'], ACEITE:['EM_PREPARACAO','CANCELADA'], EM_PREPARACAO:['EM_ENTREGA','CANCELADA'], EM_ENTREGA:['ENTREGUE','CANCELADA'] },
+  BUYER:{ PENDENTE:['CANCELADA'], ACEITE:['CANCELADA'], EM_PREPARACAO:['CANCELADA'], EM_ENTREGA:['ENTREGUE'] }
 };
+// A fonte única destas regras é js/mente.js (Mente.encomenda). A tabela acima fica só como
+// reserva, caso o mente.js não carregue.
+const _proximos = (o, role) => (window.Mente && Mente.encomenda)
+  ? Mente.encomenda.proximos(o, role)
+  : ((ORDER_TRANSITIONS[role]||{})[o.status] || []).filter(ns => !(role==='SELLER' && !!(o.installmentPlan && Number(o.installmentPlan.paidAmount) > 0) && ns==='ENTREGUE'));
+const orderActionLabel = (ns, role) => (role==='BUYER' && ns==='ENTREGUE') ? 'Recebi a encomenda' : (ACTION_LABEL[ns]||STATUS_LABEL[ns]);
+async function confirmOrderAction(ns, role){
+  if (ns==='CANCELADA') return confirmDialog('Cancelar esta encomenda? Esta acção não pode ser desfeita.', { title:'Cancelar encomenda', confirmLabel:'Cancelar encomenda' });
+  if (ns==='ENTREGUE') return confirmDialog(role==='BUYER' ? 'Confirmas que já recebeste a encomenda?' : 'Confirmas que a encomenda foi entregue?', { title:'Confirmar entrega', confirmLabel:'Confirmar' });
+  return true;
+}
 
 const ORDER_FLOW = ['PENDENTE','ACEITE','EM_PREPARACAO','EM_ENTREGA','ENTREGUE'];
 
@@ -88,28 +86,55 @@ const ACTION_LABEL = {
   CANCELADA: '<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Cancelar'
 };
 
+let _ordUser = null, _ordMode = 'sell', _ordRtBound = false;
 initPage({ active:'my-orders.html', requireAuth:true, onReady: async(user)=>{
-  const isSeller = user.role==='SELLER';
+  _ordUser = user;
+  // Conta única: o vendedor também compra → duas vistas (Vendas | Compras).
+  _ordMode = (getParam('view')!=='compras') ? 'sell' : 'buy';
+  await mountOrders();
+
+  if (!_ordRtBound && window.Bazares && Bazares.Realtime) {
+    _ordRtBound = true;
+    let _rt = null;
+    Bazares.Realtime.on('order:updated', () => {
+      clearTimeout(_rt);
+      _rt = setTimeout(async () => {
+        try {
+          const res = await api.get(_ordMode==='sell' ? '/orders/received' : '/orders/mine', { limit: 100 });
+          _allOrders = res?.data?.orders || _allOrders;
+          renderStats(_allOrders); renderCounts(_allOrders); renderOrders(_allOrders, _userRole);
+        } catch (e) {}
+      }, 400);
+    });
+  }
+}});
+
+function _ordViewRole(){
+  return _ordMode==='sell' ? 'SELLER' : 'BUYER'; // conta única: sempre duas vistas
+}
+
+async function mountOrders(){
+  const user=_ordUser, isSeller=_ordMode==='sell', dual=true;
   document.getElementById('view').innerHTML=`
-    <div class="pg-hero pg-hero--compact">
-      <div class="pg-hero-content">
-        <div class="section-pill">${isSeller?'<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg> Recebidas':'<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> Compras'}</div>
-        <h1>${isSeller?'Encomendas recebidas':'As minhas encomendas'}</h1>
-        <p>${isSeller?'Gira cada encomenda dos teus clientes, do pedido à entrega.':'Acompanha o percurso das tuas compras em tempo real.'}</p>
-      </div>
-    </div>
-    <div id="orders-stats" class="stats-row reveal" style="margin-bottom:20px"></div>
-    <div class="filter-scroll-wrap">
-    <div class="filter-scroll reveal" style="display:flex;gap:8px;margin-bottom:18px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px">
+    <header class="hm-head">
+      <h1>${isSeller?'Encomendas recebidas':'As minhas compras'}</h1>
+      <p>${isSeller?'Do pedido à entrega, uma encomenda de cada vez.':'Acompanhe as suas compras até à entrega.'}</p>
+    </header>
+    ${dual?`<div class="hm-tabs" role="tablist" style="margin-bottom:8px">
+      <button class="hm-tab ${isSeller?'on':''}" role="tab" onclick="setOrdersMode('sell')">Vendas</button>
+      <button class="hm-tab ${!isSeller?'on':''}" role="tab" onclick="setOrdersMode('buy')">Compras</button>
+    </div>`:''}
+    <p id="orders-stats" class="hm-summary"></p>
+    <div class="hm-tabs" role="tablist">
       ${['','PENDENTE','ACEITE','EM_PREPARACAO','EM_ENTREGA','ENTREGUE','CANCELADA'].map(s=>
-        `<button class="btn btn-xs ${s===''?'btn-primary':'btn-soft'}" id="ftb-${s||'ALL'}" style="white-space:nowrap" onclick="filterOrders('${s}')">${s?STATUS_LABEL[s]:'Todas'} <span id="ftc-${s||'ALL'}" style="opacity:.65"></span></button>`
+        `<button class="hm-tab ${s===''?'on':''}" role="tab" id="ftb-${s||'ALL'}" onclick="filterOrders('${s}')">${s?STATUS_LABEL[s]:'Todas'}<small id="ftc-${s||'ALL'}"></small></button>`
       ).join('')}
     </div>
-    </div>
-    <div id="orders-list" style="display:flex;flex-direction:column;gap:12px"></div>`;
-
-  await loadOrders(isSeller, user.role);
-}});
+    <div id="orders-list" class="hm-orders"></div>`;
+  if (window.Bazares && Bazares.Escrow) Bazares.Escrow.onChange(() => loadOrders(_ordMode==='sell', _ordViewRole()));
+  await loadOrders(isSeller, _ordViewRole());
+}
+function setOrdersMode(m){ if(m===_ordMode) return; _ordMode=m; mountOrders(); }
 
 let _allOrders=[], _userRole='';
 async function loadOrders(isSeller, role){
@@ -123,20 +148,22 @@ async function loadOrders(isSeller, role){
     renderStats(_allOrders);
     renderCounts(_allOrders);
     renderOrders(_allOrders, role);
-  }catch(e){ list.innerHTML=`<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>${esc(apiErrorMessage(e))}</h3></div>`; }
+  }catch(e){ window._retryOrders=()=>loadOrders(isSeller,role); list.innerHTML=errorStateHtml(apiErrorMessage(e), '_retryOrders()'); }
 }
 
 function renderStats(orders){
   const el=document.getElementById('orders-stats');
   if(!el) return;
+  if(!orders.length){ el.textContent=''; return; }
   const pending = orders.filter(o=>['PENDENTE','ACEITE','EM_PREPARACAO','EM_ENTREGA'].includes(o.status)).length;
   const delivered = orders.filter(o=>o.status==='ENTREGUE');
   const total = delivered.reduce((s,o)=>s+(o.total||0),0);
-  el.innerHTML=`
-    <div class="stat"><div class="val">${orders.length}</div><div class="lbl">Total</div></div>
-    <div class="stat"><div class="val">${pending}</div><div class="lbl">Em curso</div></div>
-    <div class="stat"><div class="val">${delivered.length}</div><div class="lbl">Entregues</div></div>
-    <div class="stat"><div class="val">${fmtMT(total)}</div><div class="lbl">${_userRole==='SELLER'?'Vendido':'Gasto'}</div></div>`;
+  const parts = [];
+  if(pending) parts.push(`<b>${pending}</b> em curso`);
+  if(delivered.length) parts.push(`<b>${delivered.length}</b> ${delivered.length===1?'entregue':'entregues'}`);
+  let txt = parts.join(', ');
+  if(total) txt += `${txt?'. ':''}${_userRole==='SELLER'?'Vendeu':'Gastou'} <b>${fmtMT(total)}</b>.`;
+  el.innerHTML = txt;
 }
 
 function renderCounts(orders){
@@ -145,27 +172,27 @@ function renderCounts(orders){
     const el=document.getElementById(`ftc-${s||'ALL'}`);
     if(!el) return;
     const n = s ? orders.filter(o=>o.status===s).length : orders.length;
-    el.textContent = n?`(${n})`:'';
+    el.textContent = n?String(n):'';
   });
 }
 
 function filterOrders(status){
-  document.querySelectorAll('[id^="ftb-"]').forEach(b=>{b.className='btn btn-xs btn-soft';});
+  document.querySelectorAll('[id^="ftb-"]').forEach(b=>{b.className='hm-tab';});
   const key=status||'ALL';
-  document.getElementById(`ftb-${key}`).className='btn btn-xs btn-primary';
+  document.getElementById(`ftb-${key}`).className='hm-tab on';
   const filtered = status ? _allOrders.filter(o=>o.status===status) : _allOrders;
   renderOrders(filtered, _userRole);
 }
 
 function renderOrders(orders, role){
   const list=document.getElementById('orders-list');
-  if(!orders.length){ list.innerHTML=`<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></div><h3>Sem encomendas por aqui</h3><p>${role==='SELLER'?'Assim que alguém encomendar na tua loja, aparece aqui.':'As tuas próximas compras vão aparecer aqui.'}</p></div>`; return; }
+  if(!orders.length){ list.innerHTML=`<div class="empty"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></div><h3>Sem encomendas por aqui</h3><p>${role==='SELLER'?'Assim que alguém encomendar na sua loja, aparece aqui.':'As suas próximas compras vão aparecer aqui.'}</p></div>`; return; }
   list.innerHTML=orders.map(o=>orderCard(o,role)).join('');
   animateItems(list);
 }
 
 function orderProgress(status){
-  if(status==='CANCELADA') return `<div style="display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--red);font-weight:700"><span><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span> Encomenda cancelada</div>`;
+  if(status==='CANCELADA') return `<div style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--red);font-weight:700"><span><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span> Encomenda cancelada</div>`;
   const idx = ORDER_FLOW.indexOf(status);
   return `<div class="order-steps">
     ${ORDER_FLOW.map((s,i)=>`<div class="order-step ${i<=idx?'done':''}" title="${STATUS_LABEL[s]}"></div>`).join('')}
@@ -173,49 +200,73 @@ function orderProgress(status){
 }
 
 function orderCard(o, role){
-  const transitions=(ORDER_TRANSITIONS[role]||{})[o.status]||[];
-  const actionBtns = transitions.map(ns=>`<button class="btn btn-sm ${ns==='CANCELADA'?'btn-danger':ns==='ENTREGUE'?'btn-success':'btn-primary'}" onclick="updateStatus('${o.id}','${ns}')">${ACTION_LABEL[ns]||STATUS_LABEL[ns]}</button>`).join('');
+  // Paga pela carteira: só o comprador (ou a confirmação automática) marca ENTREGUE.
+  const paidInApp = !!(o.installmentPlan && Number(o.installmentPlan.paidAmount) > 0);
+  // Compra segura com código: estado, progresso e botões vêm de Bazares.Escrow.
+  const secure = !!(window.Bazares && Bazares.Escrow && Bazares.Escrow.isSecure(o));
+  const transitions = secure ? [] : _proximos(o,role);
+  const actionBtns = secure ? Bazares.Escrow.actionsHtml(o, role) : transitions.map(ns=>`<button class="btn btn-sm ${ns==='CANCELADA'?'btn-danger':ns==='ENTREGUE'?'btn-success':'btn-primary'}" onclick="updateStatus('${o.id}','${ns}')">${orderActionLabel(ns,role)}</button>`).join('');
   const canReview = role==='BUYER' && o.status==='ENTREGUE' && !o.reviewed;
+  // Conclusão da Mente sobre esta encomenda (a mais grave), com o porquê no título.
+  const _al = (!secure && window.Mente && Mente.analisar) ? Mente.analisar.maisGrave(Mente.analisar.encomenda(o, { papel: role })) : null;
+  const _alHtml = _al ? `<div role="note" title="${esc(_al.porque||'')}" style="margin-top:10px;font-size:13px;line-height:1.4;font-weight:600;color:${_al.nivel==='urgente'?'var(--red)':_al.nivel==='aviso'?'var(--amb)':'var(--t2)'}">${esc(_al.texto)}</div>` : '';
   const itemCount = (o.items||[]).reduce((s,it)=>s+(it.qty||1),0);
-  return `<div class="order-card">
-    <div class="order-head">
+  setTimeout(()=>bzHydrateOrderThumbs(),0);   // completa as fotos que a encomenda não trouxe
+  return `<article class="hm-order">
+    <div class="hm-order-hd">
       <div>
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px">
-          <div style="font-weight:700;font-size:14px">Nº #${o.id.slice(0,8).toUpperCase()}</div>
-          <span class="badge b-gray">${itemCount} ${itemCount===1?'item':'itens'}</span>
-        </div>
-        <div style="font-size:12px;color:var(--t4)">${fmtDate(o.createdAt)} · ${fmtTime(o.createdAt)}</div>
-        ${o.address?`<div style="font-size:12px;color:var(--t3);margin-top:3px"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ${esc(o.address)}</div>`:''}
+        <div class="hm-order-id">Encomenda #${o.id.slice(0,8).toUpperCase()}</div>
+        <div class="hm-order-when">${fmtDateTime(o.createdAt)} · ${plural(itemCount,'artigo')}</div>
       </div>
-      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px">
-        ${stBadge(o.status)}
-        <span style="font-family:'Inter',sans-serif;font-weight:800;font-size:16px;color:var(--b-600)">${fmtMT(o.total)}</span>
+      ${secure ? Bazares.Escrow.badge(o) : stBadge(o.status)}
+    </div>
+    <div class="hm-order-bd">
+      ${o.address?`<div class="hm-order-addr" style="margin-top:10px">Entrega: ${esc(o.address)}</div>`:''}
+      ${secure && o.status!=='CANCELADA' ? `<div class="order-steps">${Bazares.Escrow.steps.map((st,i)=>`<div class="order-step ${i<=Bazares.Escrow.stepIndex(o)?'done':''}" title="${st.label}"></div>`).join('')}</div><div class="u-caption" style="margin-top:6px">${esc(Bazares.Escrow.stage(o).sub)}</div>` : orderProgress(o.status)}
+      ${_alHtml}
+      <div class="hm-lines">
+        ${(o.items||[]).map(it=>`
+          <div class="hm-line">
+            ${bzOrderThumbHtml(it)}
+            <div class="hm-line-main">
+              <div class="hm-line-name">${esc(it.name||it.product?.name||'Produto')}</div>
+              <div class="hm-line-meta">${it.qty} × ${fmtMT(it.price||0)}</div>
+            </div>
+            <div class="hm-line-sum">${fmtMT((it.qty||1)*(it.price||0))}</div>
+          </div>`).join('')}
       </div>
     </div>
-    <div style="margin-bottom:14px">${orderProgress(o.status)}</div>
-    <div style="display:flex;flex-direction:column;gap:8px">
-      ${(o.items||[]).map(it=>`
-        <div style="display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--surf3);border-radius:var(--r);border:1px solid var(--brd)">
-          ${it.image?`<img loading="lazy" decoding="async" src="${esc(it.image)}" alt="${esc(it.name||'')}" style="width:44px;height:44px;border-radius:8px;object-fit:cover;flex-shrink:0">`:`<div style="width:44px;height:44px;border-radius:8px;background:var(--surf3);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--t3)">${icon('box',18)}</div>`}
-          <div style="flex:1;min-width:0">
-            <div style="font-weight:600;font-size:13px">${esc(it.name||it.product?.name||'Produto')}</div>
-            <div style="font-size:11px;color:var(--t4)">Qtd: ${it.qty} · ${fmtMT(it.price||0)}/un.</div>
-          </div>
-          <div style="font-weight:700;color:var(--b-600);font-family:'Inter',sans-serif;font-weight:800">${fmtMT((it.qty||1)*(it.price||0))}</div>
-        </div>`).join('')}
+    <div class="hm-order-ft">
+      <div class="hm-order-total"><span>Total</span><b>${fmtMT(o.total)}</b></div>
+      <div class="order-actions">
+        <button class="btn btn-ghost btn-sm" onclick="go('order-detail.html',{id:'${o.id}'})">Ver detalhes</button>
+        ${actionBtns}
+        ${canReview?`<button class="btn btn-soft btn-sm" onclick="openReview('${o.id}','${o.items?.[0]?.productId||''}')">Avaliar</button>`:''}
+        ${role==='BUYER'&&o.status!=='CANCELADA'?`<button class="btn btn-soft btn-sm" onclick="openChat('${o.sellerId}')">Falar com o vendedor</button>`:''}
+      </div>
     </div>
-    <div class="order-actions">
-      <button class="btn btn-ghost btn-sm" onclick="go('order-detail.html',{id:'${o.id}'})"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg> Ver detalhes</button>
-      ${actionBtns}
-      ${canReview?`<button class="btn btn-soft btn-sm" onclick="openReview('${o.id}','${o.items?.[0]?.productId||''}')"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Avaliar</button>`:''}
-      ${role==='BUYER'&&o.status!=='CANCELADA'?`<button class="btn btn-soft btn-sm" onclick="openChat('${o.sellerId}')"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> Falar com vendedor</button>`:''}
-    </div>
-  </div>`;
+  </article>`;
 }
 
+let _statusBusy = false;
 async function updateStatus(orderId, newStatus){
-  try{await api.patch(`/orders/${orderId}/status`,{status:newStatus});toast('Estado actualizado!');await loadOrders(_userRole==='SELLER',_userRole);}
+  if(_statusBusy) return; // evita duplo clique (o 2º pedido apanhava a encomenda já noutro estado)
+  if(!await confirmOrderAction(newStatus,_userRole)) return;
+  _statusBusy = true;
+  try{
+    const o=_allOrders.find(x=>x.id===orderId);
+    if(window.Mente && Mente.encomenda && o){
+      // Confirma o estado real no servidor antes de enviar (evita "Estado inválido" por dados desactualizados).
+      const r=await Mente.encomenda.alterarComPergunta(o,newStatus,{papel:_userRole});
+      if(!r.ok){ toast(r.razao||'Não foi possível alterar o estado.','err'); await loadOrders(_userRole==='SELLER',_userRole); return; }
+      toast(r.ja?'A encomenda já estava neste estado.':'Estado actualizado.');
+    } else {
+      await api.patch(`/orders/${orderId}/status`,{status:newStatus});toast('Estado actualizado.');
+    }
+    await loadOrders(_userRole==='SELLER',_userRole);
+  }
   catch(e){toast(apiErrorMessage(e),'err');}
+  finally{ _statusBusy = false; }
 }
 async function openChat(sid){
   try{const r=await api.get(`/chat/with/${sid}`);go('chat.html',{chatId:r?.data?.chat?.id||''});}
@@ -231,8 +282,8 @@ function openReview(orderId, productId){
       </div>
     </div>
     <div class="fg"><label>Comentário (opcional)</label><textarea id="rv-comment" rows="3" placeholder="Como foi a sua experiência?"></textarea></div>
-    <div style="display:flex;gap:9px">
-      <button class="btn btn-primary" style="flex:1" onclick="submitReview('${orderId}','${productId}')">Enviar avaliação</button>
+    <div class="u-flex-g9">
+      <button class="btn btn-primary u-flex1" onclick="submitReview('${orderId}','${productId}')">Enviar avaliação</button>
       <button class="btn btn-ghost" onclick="closeModal()">Cancelar</button>
     </div>`);
   starPicker('star-pick');
@@ -248,7 +299,7 @@ async function submitReview(orderId,productId){
   const thumbBtn=document.querySelector('#rv-thumb-pick .thumb-btn.on-up, #rv-thumb-pick .thumb-btn.on-down');
   const recommend=thumbBtn ? thumbBtn.dataset.val==='up' : undefined;
   if(!r){toast('Seleccione uma classificação.','warn');return;}
-  try{await api.post('/reviews',{orderId,productId,rating:r,comment,recommend});closeModal();toast('Avaliação enviada! <svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>');await loadOrders(_userRole==='SELLER',_userRole);}
+  try{await api.post('/reviews',{orderId,productId,rating:r,comment,recommend});closeModal();toast('Avaliação enviada. <svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>');await loadOrders(_userRole==='SELLER',_userRole);}
   catch(e){toast(apiErrorMessage(e),'err');}
 }
 </script></body></html>

@@ -2,258 +2,468 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Wallet — Bazares</title>
+<title>Carteira — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Wallet no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/wallet.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wallet — Bazares">
-<meta property="og:description" content="Wallet no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Carteira — Sokofy">
+<meta property="og:description" content="Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/wallet.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wallet — Bazares">
-<meta name="twitter:description" content="Wallet no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Carteira — Sokofy">
+<meta name="twitter:description" content="Carteira no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+<style>
+/* Estilos da página — sem definições duplicadas. */
+.wx{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:22px;padding-bottom:8px}
+.wx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wx-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 2px 10px}
+.wx-h h2{font-family:'Sora','Inter',sans-serif;font-size:var(--fs-lg,17px);font-weight:700;letter-spacing:-.01em;margin:0}
+.wx-link{min-height:36px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1.5px solid var(--brd);background:var(--surf);color:var(--text);font-size:var(--fs-sm,13px);font-weight:600;text-decoration:none}
+.wx-link:active{transform:scale(.97)}
+.wx-card::before,.wx-card::after{content:'';position:absolute;z-index:-1;border-radius:50%;border:1.5px solid rgba(255,255,255,.1);pointer-events:none}
+.wx-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wx-label{font-size:var(--fs-sm,13px);font-weight:600;color:rgba(255,255,255,.82)}
+.wx-eye:active{background:rgba(255,255,255,.14)}
+.wx-cur{font-size:clamp(15px,4.2vw,18px);font-weight:700;letter-spacing:0;color:rgba(255,255,255,.75)}
+.wx-flow{margin-top:22px}
+.wx-bar i{display:block;height:100%;border-radius:99px;transform-origin:left center;animation:wx-grow .8s cubic-bezier(.2,.8,.2,1) both}
+.wx-bar .wx-b-in{background:#fff}
+.wx-bar .wx-b-out{background:rgba(255,255,255,.4);animation-delay:.08s}
+@keyframes wx-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.wx-nums{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:12px}
+.wx-nums small{display:flex;align-items:center;gap:6px;font-size:var(--fs-meta,12px);color:rgba(255,255,255,.75)}
+.wx-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.wx-dot.in{background:#fff}
+.wx-dot.out{background:rgba(255,255,255,.4)}
+.wx-acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.wx-act{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px 12px;min-height:88px;border-radius:20px;border:1px solid var(--brd);background:var(--surf);color:var(--text);font:inherit;font-size:var(--fs-sm,13px);font-weight:600;cursor:pointer;transition:transform .15s ease,background .15s ease;line-height:1.2}
+.wx-act:active{transform:scale(.96);background:var(--surf3)}
+.wx-act-i{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--grn-bg);color:var(--b-700)}
+.wx-act.main .wx-act-i{background:var(--g-green);color:var(--ac-20-48-30);box-shadow:0 8px 16px -8px rgba(var(--ac-1-146-47-rgb),0.7)}
+.wx-stack{display:flex;flex-direction:column;gap:10px}
+button.wx-note{cursor:pointer}
+button.wx-note:active{background:var(--surf3)}
+.wx-note-i{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(245,158,11,.14);color:var(--a-600)}
+.wx-note.warn{border-color:rgba(245,158,11,.35)}
+.wx-opt{display:flex;align-items:center;gap:12px;width:100%;padding:14px;border-radius:18px;border:1.5px solid var(--brd);background:var(--surf);color:var(--text);font:inherit;text-align:left;cursor:pointer;min-height:64px}
+.wx-opt:active{background:var(--surf3)}
+.wx-opt.main{border-color:var(--b-400);background:var(--grn-bg)}
+.wx-opt .wx-note-i{background:var(--grn-bg);color:var(--b-700)}
+.wx-opt.main .wx-note-i{background:var(--g-green);color:var(--ac-20-48-30)}
+.wx-note-t{flex:1;min-width:0}
+.wx-note-t b{display:block;font-size:var(--fs-body-sm,14px);font-weight:600;line-height:1.3}
+.wx-note-t span{display:block;margin-top:2px;font-size:var(--fs-meta,12px);color:var(--t3);line-height:1.4}
+.wx-chev{color:var(--t4);display:flex;flex-shrink:0}
+.wx-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:16px;background:var(--surf3);margin-bottom:14px}
+.wx-seg button{min-height:40px;border:0;border-radius:12px;background:transparent;color:var(--t3);font:inherit;font-size:var(--fs-sm,13px);font-weight:600;cursor:pointer;transition:background .15s,color .15s}
+.wx-seg button.on{background:var(--surf);color:var(--text);box-shadow:var(--sh1)}
+.wx-day+.wx-day{margin-top:16px}
+.wx-day h3{margin:0 4px 8px;font-size:var(--fs-sm,13px);font-weight:600;color:var(--t3)}
+.wx-box .wl-row{padding:13px 0;min-height:64px}
+.wx-box .wl-row:active{background:transparent;opacity:.7}
+.wx-empty{text-align:center;padding:30px 20px 24px;border-radius:20px;border:1px dashed var(--brd2,var(--brd));background:var(--surf)}
+.wx-empty-i{width:52px;height:52px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--grn-bg);color:var(--b-700)}
+.wx-empty p{margin:0 0 14px;font-size:var(--fs-body-sm,14px);color:var(--t3);line-height:1.5}
+.wx-box.more{padding:0 14px}
+.wx-box.more .wl-row{min-height:60px}
+.wx-nums{gap:10px}
+.wx-act{box-shadow:var(--sh1);-webkit-tap-highlight-color:transparent}
+.wx-act.main{border-color:var(--b-300);background:var(--grn-bg);box-shadow:0 10px 20px -12px rgba(var(--ac-1-146-47-rgb),0.75)}
+.wx-act:focus-visible,.wx-note:focus-visible,.wx-opt:focus-visible,.wx-eye:focus-visible,.wx-seg button:focus-visible,.wl-row:focus-visible{outline:2.5px solid var(--b-500,var(--ac-0-201-60));outline-offset:2px}
+.wx-note{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:18px;border:1px solid rgba(37,99,235,.22);background:rgba(37,99,235,.08);color:var(--text);font:inherit;text-align:left;box-shadow:none}
+.wx-note .wx-note-i{background:rgba(37,99,235,.15);color:#2563EB}
+.wx-note.warn{border-color:rgba(234,88,12,.28);background:rgba(234,88,12,.09)}
+.wx-note.warn .wx-note-i{background:rgba(234,88,12,.16);color:#EA580C}
+.wx-note .wx-note-i.bare,.wx-note.warn .wx-note-i.bare{background:none;border-radius:0;width:24px;height:24px}
+.wx-note.err{border-color:rgba(239,68,68,.3);background:rgba(239,68,68,.09)}
+.wx-note.err .wx-note-i{background:rgba(239,68,68,.16);color:var(--r-500,#ef4444)}
+.wx-note.info{border-color:rgba(var(--ac-0-201-60-rgb),0.28);background:rgba(var(--ac-0-201-60-rgb),0.08)}
+.wx-note.info .wx-note-i{background:var(--grn-bg);color:var(--b-700)}
+.wx-pill{flex-shrink:0;display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:99px;background:#2563EB;color:#fff;font-size:var(--fs-sm,13px);font-weight:700}
+.wx-note.warn .wx-pill{background:#EA580C}
+.wx-panel{border-radius:20px;border:1px solid var(--brd);background:var(--surf);padding:14px;box-shadow:var(--sh1)}
+.wx-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end;height:84px}
+.wx-wd{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%;min-width:0}
+.wx-wbars{display:flex;align-items:flex-end;gap:2px;height:62px;width:100%;justify-content:center}
+.wx-wbars i{display:block;width:7px;min-height:3px;border-radius:4px 4px 2px 2px}
+.wx-wbars .in{background:var(--b-500,var(--ac-0-201-60))}
+.wx-wbars .out{background:#EA580C;opacity:.85}
+.wx-wd span{font-size:var(--fs-meta);color:var(--t3);font-weight:600}
+.wx-wd.today span{color:var(--text);font-weight:800}
+.wx-kpis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:12px}
+.wx-kpis>div{padding:9px 11px;border-radius:14px;background:var(--surf3);min-width:0}
+.wx-kpis small{display:block;font-size:var(--fs-meta);color:var(--t3)}
+.wx-kpis b{display:block;margin-top:1px;font-size:var(--fs-body);font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wx-meter{height:8px;border-radius:99px;background:var(--surf3);overflow:hidden;margin-top:8px}
+.wx-meter i{display:block;height:100%;border-radius:99px;background:var(--g-green,var(--ac-0-201-60));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.wx-meter.warn i{background:#EA580C}
+.wx-mrow{display:flex;justify-content:space-between;gap:10px;font-size:var(--fs-sm);color:var(--t3);margin-top:6px}
+.wx-mrow b{color:var(--text);font-weight:700;font-variant-numeric:tabular-nums}
+.wx-lim-row+.wx-lim-row{margin-top:14px}
+.wx-lim-row>div:first-child{display:flex;justify-content:space-between;gap:10px;font-size:var(--fs-body-sm);font-weight:600}
+.wx-goal-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wx-goal-h b{font-size:var(--fs-body)}
+.wx-sm{min-height:34px;padding:0 12px;white-space:nowrap;flex:none;border-radius:99px;border:1.5px solid var(--brd);background:var(--surf);color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:700;cursor:pointer}
+.wx-box{border-radius:20px;border:1px solid var(--brd);background:var(--surf);padding:2px 14px;overflow:hidden;box-shadow:var(--sh1)}
+.wx-all{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:12px;min-height:46px;border-radius:99px;border:1.5px solid var(--brd);background:var(--surf);color:var(--text);font-size:var(--fs-sm,13px);font-weight:700;text-decoration:none}
+.wx-all:active{background:var(--surf3)}
+.wx-box.more .wl-row:last-child{border-bottom:0}
+body .hm .wx-acts{gap:10px;border:0;border-radius:0;overflow:visible;background:none}
+body .hm .wx-act{border:1px solid var(--brd);border-radius:20px;background:var(--surf);min-height:92px;padding:14px 4px 12px;gap:8px;box-shadow:var(--sh1)}
+body .hm .wx-act + .wx-act{border-left:1px solid var(--brd)}
+body .hm .wx-act-i{width:46px;height:46px;border-radius:50%;background:var(--grn-bg);color:var(--b-700)}
+body .hm .wx-act.main{border-color:var(--b-300);background:var(--grn-bg);box-shadow:0 10px 20px -12px rgba(var(--ac-1-146-47-rgb),0.75)}
+body .hm .wx-act.main .wx-act-i{width:46px;height:46px;border-radius:50%;background:var(--g-green);color:var(--ac-20-48-30);box-shadow:0 8px 16px -8px rgba(var(--ac-1-146-47-rgb),0.7)}
+body .hm .wx-note{border-radius:18px}
+body .hm .wx-note-i{width:40px;height:40px;border-radius:14px}
+body .hm .wx-box{border-radius:20px}
+body .hm .wx-opt{border-radius:18px}
+.wx-sk{border-radius:20px;background:linear-gradient(100deg,var(--surf3) 30%,var(--surf2) 50%,var(--surf3) 70%);background-size:220% 100%;animation:wx-sh 1.3s linear infinite}
+@keyframes wx-sh{to{background-position:-120% 0}}
+@media (min-width:900px){
+  .wx{max-width:720px}
+}
+@media (max-width:360px){
+  .wx-act{font-size:var(--fs-meta,12px)}
+  .wx-act-i{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wx-bar i,.wx-sk{animation:none}
+  .wx-act{transition:none}
+}
+.wx-card{position:relative;overflow:hidden;isolation:isolate;border-radius:18px;padding:14px 16px 12px;color:#fff;background:linear-gradient(135deg,var(--ac-6-107-44) 0%,var(--ac-10-138-58) 55%,var(--ac-16-163-70) 100%);box-shadow:0 10px 22px -16px rgba(var(--ac-1-70-26-rgb),0.6);padding-bottom:16px}
+.wx-card::before{width:160px;height:160px;right:-60px;bottom:-90px}
+.wx-card::after{width:340px;height:340px;right:-130px;bottom:-190px;display:none}
+.wx-label{font-size:var(--fs-sm);letter-spacing:.02em}
+.wx-eye{width:36px;height:36px;margin:-6px -6px -6px 0;border:0;border-radius:50%;background:transparent;color:rgba(255,255,255,.85);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.wx-bal{margin-top:2px;display:flex;align-items:baseline;gap:8px;font-family:'Sora','Inter',sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.05;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wx-bal-n{font-size:clamp(26px,7.6vw,34px)}
+.wx-cur{font-size:var(--fs-body)}
+.wx-flow{margin-top:12px}
+.wx-bar{display:flex;gap:3px;height:5px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.wx-nums{gap:8px;margin-top:8px}
+.wx-nums>div{min-width:0;padding:7px 10px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)}
+.wx-nums small{font-size:var(--fs-meta)}
+.wx-nums b{display:block;margin-top:2px;font-size:var(--fs-body);font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wx-act{min-height:72px;padding:10px 4px 9px;gap:6px;border-radius:14px}
+.wx-act-i{width:38px;height:38px}
+.wx-act-i svg{width:18px;height:18px}
+body .hm .wx-act{min-height:72px;padding:10px 4px 9px;gap:6px;border-radius:14px;box-shadow:none}
+body .hm .wx-act-i,body .hm .wx-act.main .wx-act-i{width:38px;height:38px}
+body .hm .wx-act.main{background:var(--surf);border-color:var(--brd);box-shadow:none}
+body .hm .wx-act.main .wx-act-i{box-shadow:none}
+/* Ronda 134 — Carteira: identidade Sokofy (ganha aos blocos acima) */
+body .hm .wx-card{position:relative;overflow:hidden;isolation:isolate;border-radius:24px;padding:18px 18px 16px;background:var(--bz-grad)}
+body .hm .wx-card::before{content:'';position:absolute;inset:0;z-index:-1;width:auto;height:auto;border:0;border-radius:0;background-image:var(--cap-w);background-size:56px 56px;opacity:.1;-webkit-mask-image:linear-gradient(115deg,transparent 30%,#000);mask-image:linear-gradient(115deg,transparent 30%,#000)}
+body .hm .wx-card::after{display:none}
+body .hm .wx-nums{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+body .hm .wx-nums>div{padding:9px 10px;border-radius:14px}
+body .hm .wx-nums small{font-size:12px}
+.wx-dot.held{background:#fff;opacity:.55}
+body .hm .wx-act{min-height:84px;border-radius:18px;padding:12px 4px 10px}
+body .hm .wx-act-i,body .hm .wx-act.main .wx-act-i{width:42px;height:42px;border-radius:14px;background:var(--grn-bg);color:var(--b-700);box-shadow:none}
+:root[data-theme="dark"] body .hm .wx-act-i{color:var(--b-400)}
+body .hm .wx-act.main{background:var(--b-600);border-color:var(--b-600);color:#fff;box-shadow:none}
+body .hm .wx-act.main .wx-act-i{background:rgba(255,255,255,.2);color:#fff}
+</style>
 </head>
 <body data-require-auth="1">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div id="view" class="pg-body"></div></main>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/wallet.js?v=1800200061"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
 let _walletUser = null;
-let _walletBazar = null;
+let _wDir = '';
 
 initPage({ active:'wallet.html', requireAuth:true, onReady: async (user) => {
   _walletUser = user;
+  Wallet.user = user;
+  Wallet.onChange = () => loadWallet(true);
   await loadWallet();
-  // Vem do botão "Pagar comissão" do dashboard — abre o modal direto,
-  // sem o vendedor precisar procurar onde pagar.
-  if (getParam('action') === 'pay') openPayCommissionStk();
+  // Atalhos: ?action=pay (comissão, vindo do dashboard), deposit, withdraw, send, request
+  const a = getParam('action');
+  if (a === 'deposit') Wallet.openDeposit();
+  else if (a === 'withdraw') Wallet.openWithdraw();
+  else if (a === 'send') Wallet.openTransfer();
+  else if (a === 'request') Wallet.openRequestMoney();
 }});
 
-async function loadWallet() {
-  const view = document.getElementById('view');
-  view.innerHTML = `<div style="text-align:center;padding:60px"><span class="spinner spinner-dark"></span></div>`;
+const _hide = () => { try { return localStorage.getItem('bz_wl_hide') === '1'; } catch { return false; } };
+function _applyHide() {
+  const hide = _hide();
+  document.querySelectorAll('#wx-card [data-v], .wx-panel [data-v]').forEach(el => { el.textContent = hide ? '••••' : el.dataset.v; });
+  const eye = document.getElementById('wx-eye');
+  if (eye) { eye.innerHTML = icon(hide ? 'eyeOff' : 'eye', 20, 1.9); eye.setAttribute('aria-pressed', hide ? 'true' : 'false'); }
+}
+function toggleBal() {
+  try { localStorage.setItem('bz_wl_hide', _hide() ? '0' : '1'); } catch {}
+  _applyHide();
+}
 
-  let statement = { balance: 0, transactions: [] };
-  try { statement = (await api.get('/wallet/me', { limit: 30 }))?.data || statement; } catch (e) { toast(apiErrorMessage(e), 'err'); }
-
-  let bazar = null;
-  if (_walletUser.role === 'SELLER') {
-    try { bazar = (await api.get('/bazars/me'))?.data?.bazar || null; } catch {}
+// "Hoje", "Ontem" ou data por extenso — agrupa os movimentos por dia.
+function _dayKey(iso) { const d = new Date(iso); return isNaN(d) ? 'x' : `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`; }
+function _dayLabel(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return 'Sem data';
+  const k = x => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const now = new Date();
+  const diff = Math.round((k(now) - k(d)) / 864e5);
+  if (diff === 0) return 'Hoje';
+  if (diff === 1) return 'Ontem';
+  const opt = { weekday: 'long', day: 'numeric', month: 'long' };
+  if (d.getFullYear() !== now.getFullYear()) opt.year = 'numeric';
+  const t = d.toLocaleDateString('pt-MZ', opt);
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+function txGroups(txs, emptyMsg, withCta) {
+  if (!txs || !txs.length) {
+    return `<div class="wx-empty"><div class="wx-empty-i">${icon('wallet', 24, 1.8)}</div><p>${esc(emptyMsg)}</p>${withCta ? `<button class="btn btn-primary" onclick="Wallet.openDeposit()">${icon('plus', 16, 2.2)} Carregar carteira</button>` : ''}</div>`;
   }
-  _walletBazar = bazar;
+  const groups = [];
+  txs.forEach(t => {
+    const k = _dayKey(t.createdAt);
+    const g = groups[groups.length - 1];
+    if (g && g.k === k) g.items.push(t); else groups.push({ k, label: _dayLabel(t.createdAt), items: [t] });
+  });
+  return groups.map(g => { const net = g.items.reduce((a, t) => a + (t.status === 'PENDENTE' || t.status === 'REJEITADA' ? 0 : (t.direction === 'out' || Number(t.amount) < 0 ? -Math.abs(Number(t.amount)) : Math.abs(Number(t.amount)))), 0); return `<section class="wx-day"><h3>${esc(g.label)}${net ? `<em data-v="${net > 0 ? '+' : '−'}${esc(fmtMT(Math.abs(net)))}">${net > 0 ? '+' : '−'}${esc(fmtMT(Math.abs(net)))}</em>` : ''}</h3><div class="wx-box"><div class="wl-list">${g.items.map(Wallet.txRow).join('')}</div></div></section>`; }).join('');
+}
 
-  const pf = bazar?.pendingFees || 0;
-  const FEE = 150;
+function walletSkeleton() {
+  return `<div class="wx" aria-busy="true" aria-label="A carregar a carteira">
+    <div class="wx-sk" style="height:206px;border-radius:24px"></div>
+    <div class="wx-acts">${'<div class="wx-sk" style="height:88px"></div>'.repeat(4)}</div>
+    <div class="wx-sk" style="height:44px"></div>
+    <div class="wx-sk" style="height:220px"></div>
+  </div>`;
+}
+
+async function loadWallet(silent) {
+  const view = document.getElementById('view');
+  if (!silent) view.innerHTML = walletSkeleton();
+
+  let sum = null, statement = { balance: 0, transactions: [] }, recent = [];
+  // Sem filtro, uma só chamada serve a lista (15 mais recentes) e os resumos (60); com filtro,
+  // a lista filtrada é um pedido e os resumos — que ignoram o filtro — outro, tolerante a falha.
+  const jobs = [api.get('/wallet/summary').then(r => { sum = r.data; })];
+  let recentJob = Promise.resolve();
+  if (_wDir) {
+    jobs.push(api.get('/wallet/me', { limit: 15, direction: _wDir }).then(r => { statement = r.data || statement; }));
+    recentJob = api.get('/wallet/me', { limit: 60 }).then(r => { recent = r?.data?.transactions || []; }).catch(() => {});
+  } else {
+    jobs.push(api.get('/wallet/me', { limit: 60 }).then(r => {
+      const d = r.data || statement;
+      recent = d.transactions || [];
+      statement = { ...d, transactions: recent.slice(0, 15) };
+    }));
+  }
+  let recips = [];
+  const recipJob = api.get('/wallet/recipients/recent').then(r => { recips = (r?.data?.users || []).slice(0, 8); }).catch(() => {});
+  const results = await Promise.allSettled(jobs);
+  await recentJob; await recipJob;
+  window._wxRecips = recips;
+  if (results[0].status === 'rejected' || results[1].status === 'rejected') {
+    const err = (results[0].reason || results[1].reason);
+    if (!sum && !statement.transactions.length) { view.innerHTML = errorStateHtml(apiErrorMessage(err), 'loadWallet()'); return; }
+    toast(apiErrorMessage(err), 'err');
+  }
+
+  const s = sum || { balance: statement.balance, hasPin: true, pinLockedMinutes: 0, month: { in: 0, out: 0 }, pending: {}, limits: {}, gatewayAvailable: false };
+  const L = s.limits || {};
+  const P = s.pending || {};
+  const A = Wallet.ARROW;
+
+  // Valores sem a unidade — a unidade "MT" é composta à parte no cartão.
+  const noUnit = v => fmtMT(v).replace(/\u00A0?MT$/, '');
+  // Saldo que se pode usar já; o resto são vendas pagas pela carteira, retidas até à entrega.
+  const heldN = Number(s.held || 0);
+  const balN = noUnit(s.available ?? s.balance ?? statement.balance);
+  const heldHtml = heldN > 0
+    ? `<div style="margin-top:6px;font-size:var(--fs-sm);color:rgba(255,255,255,.88);line-height:1.4">+ <b style="color:#fff" data-v="${esc(noUnit(heldN))} MT">${esc(noUnit(heldN))} MT</b> retidos até à entrega das suas vendas</div>`
+    : '';
+  // Compra segura com código: dinheiro que pagaste e está retido (já saiu do saldo) e o que vais receber com o código.
+  const esc_ = s.escrow || {};
+  const escHtml = (Number(esc_.held) > 0 || Number(esc_.toRelease) > 0)
+    ? `<div style="margin-top:8px;font-size:var(--fs-sm);color:rgba(255,255,255,.9);line-height:1.5">${Number(esc_.held) > 0 ? `<div>${icon('lock',13)} <b style="color:#fff">${esc(noUnit(esc_.held))} MT</b> retidos nas suas compras (${esc_.heldCount})</div>` : ''}${Number(esc_.toRelease) > 0 ? `<div>${icon('clock',13)} <b style="color:#fff">${esc(noUnit(esc_.toRelease))} MT</b> a libertar nas suas vendas (${esc_.toReleaseCount}) — chegam quando o comprador der o código</div>` : ''}</div>`
+    : '';
+  const mIn = Number(s.month?.in || 0), mOut = Number(s.month?.out || 0);
+  const mTot = mIn + mOut;
+
+  const flowBar = mTot > 0
+    ? `<div class="wx-bar" role="img" aria-label="Entrou ${esc(fmtMT(mIn))}, saiu ${esc(fmtMT(mOut))} este mês">${mIn > 0 ? `<i class="wx-b-in" style="flex:${mIn}"></i>` : ''}${mOut > 0 ? `<i class="wx-b-out" style="flex:${mOut}"></i>` : ''}</div>`
+    : '';
+
+  // Pendentes: cada um é o seu cartão
+  const pend = [];
+  if (P.moneyRequestsToPay > 0) pend.push(`<button class="wx-note info" onclick="Wallet.openList('requests')"><span class="wx-note-i">${icon('users', 18)}</span><span class="wx-note-t"><b>${P.moneyRequestsToPay} pedido${P.moneyRequestsToPay > 1 ? 's' : ''} de dinheiro para pagar</b><span>Toque para ver e pagar</span></span><span class="wx-chev">${icon('chevronRight', 18, 2)}</span></button>`);
+  if (P.withdrawals > 0) pend.push(`<button class="wx-note info" onclick="Wallet.openList('withdrawals')"><span class="wx-note-i">${icon('clock', 18)}</span><span class="wx-note-t"><b>${P.withdrawals} levantamento${P.withdrawals > 1 ? 's' : ''} à espera (${fmtMT(P.withdrawalsAmount)})</b><span>Valor retido até ser pago</span></span><span class="wx-chev">${icon('chevronRight', 18, 2)}</span></button>`);
+  if (P.deposits > 0) pend.push(`<button class="wx-note info" onclick="Wallet.openList('deposits')"><span class="wx-note-i">${icon('clock', 18)}</span><span class="wx-note-t"><b>${P.deposits} depósito${P.deposits > 1 ? 's' : ''} a processar</b><span>Ainda não creditado${P.deposits > 1 ? 's' : ''}</span></span><span class="wx-chev">${icon('chevronRight', 18, 2)}</span></button>`);
+
+  let pinHtml = '';
+  if (s.pinLockedMinutes > 0) {
+    pinHtml = `<div class="wx-note err"><span class="wx-note-i">${icon('lock', 18)}</span><span class="wx-note-t"><b>PIN bloqueado</b><span>Demasiadas tentativas falhadas. Tente de novo daqui a ${s.pinLockedMinutes} min.</span></span></div>`;
+  } else if (!s.hasPin) {
+    pinHtml = `<div class="wx-note warn"><span class="wx-note-i">${icon('lock', 18)}</span><span class="wx-note-t"><b>Defina o PIN da carteira</b><span>É necessário para levantar, enviar e pagar pedidos.</span></span><button class="btn btn-primary btn-sm" onclick="Wallet.openPin()">Definir PIN</button></div>`;
+  }
+
+  const attention = [pinHtml, ...pend].filter(Boolean);
+
+  // ── Limites de hoje (barras) ──
+  const limRow = (label, limit, remaining) => {
+    limit = Number(limit); remaining = Number(remaining);
+    if (!(limit > 0) || !Number.isFinite(remaining)) return '';
+    const used = Math.max(0, limit - remaining), pct = Math.min(100, Math.round(used / limit * 100));
+    return `<div class="wx-lim-row"><div><span>${label}</span><span data-v="${esc(fmtMT(used))} de ${esc(fmtMT(limit))}">${esc(fmtMT(used))} de ${esc(fmtMT(limit))}</span></div><div class="wx-meter ${pct >= 80 ? 'warn' : ''}" role="img" aria-label="${label}: ${pct}% usado"><i style="width:${pct}%"></i></div></div>`;
+  };
+  const limPanel = [limRow('Levantar hoje', L.dailyWithdraw, L.withdrawRemainingToday), limRow('Enviar hoje', L.dailyTransfer ?? L.dailySend, L.transferRemainingToday)].join('');
+  const limHtml = limPanel ? `<section><div class="wx-h"><h2>Limites de hoje</h2></div><div class="wx-panel">${limPanel}</div></section>` : '';
+
+  // ── Resumo dos últimos 7 dias (a partir dos movimentos recentes) ──
+  const okTx = (recent || []).filter(t => t.status !== 'REJEITADA' && t.status !== 'REVERTIDA' && (t.direction === 'IN' || t.direction === 'OUT'));
+  const days = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (6 - i)); return { d, k: _dayKey(d), in: 0, out: 0 }; });
+  okTx.forEach(t => { const dd = days.find(x => x.k === _dayKey(t.createdAt)); if (dd) dd[t.direction === 'IN' ? 'in' : 'out'] += Number(t.amount) || 0; });
+  const wMax = Math.max(1, ...days.map(x => Math.max(x.in, x.out)));
+  const wIn = days.reduce((a, x) => a + x.in, 0), wOut = days.reduce((a, x) => a + x.out, 0);
+  const wBiggest = okTx.filter(t => t.direction === 'OUT').reduce((m, t) => Math.max(m, Number(t.amount) || 0), 0);
+  const hasWeek = days.some(x => x.in || x.out);
+  const weekHtml = hasWeek ? `<section><div class="wx-h"><h2>Últimos 7 dias</h2></div><div class="wx-panel">
+      <div class="wx-week">${days.map((x, i) => `<div class="wx-wd ${i === 6 ? 'today' : ''}"><div class="wx-wbars" title="${esc(_dayLabel(x.d))}"><i class="in" style="height:${Math.max(3, Math.round(x.in / wMax * 100))}%"></i><i class="out" style="height:${Math.max(3, Math.round(x.out / wMax * 100))}%"></i></div><span>${['D','S','T','Q','Q','S','S'][x.d.getDay()]}</span></div>`).join('')}</div>
+      <div class="wx-kpis"><div><small>Entrou</small><b data-v="+${esc(fmtMT(wIn))}">+${esc(fmtMT(wIn))}</b></div><div><small>Saiu</small><b data-v="−${esc(fmtMT(wOut))}">−${esc(fmtMT(wOut))}</b></div><div><small>Média de saídas / dia</small><b data-v="${esc(fmtMT(Math.round(wOut / 7)))}">${esc(fmtMT(Math.round(wOut / 7)))}</b></div><div><small>Maior saída</small><b data-v="${esc(fmtMT(wBiggest))}">${esc(fmtMT(wBiggest))}</b></div></div>
+    </div></section>` : '';
+
+  // ── Meta de poupança (guardada neste dispositivo) ──
+  const goal = _getGoal(), bal = Number(s.balance ?? statement.balance) || 0;
+  const goalPct = goal > 0 ? Math.min(100, Math.round(bal / goal * 100)) : 0;
+  const goalHtml = `<section><div class="wx-h"><h2>Meta de poupança</h2></div><div class="wx-panel">${goal > 0
+    ? `<div class="wx-goal-h"><b data-v="${esc(fmtMT(bal))} de ${esc(fmtMT(goal))}">${esc(fmtMT(bal))} de ${esc(fmtMT(goal))}</b><button class="wx-sm" onclick="openGoalSheet()">Editar</button></div><div class="wx-meter" role="img" aria-label="Meta: ${goalPct}% atingida"><i style="width:${goalPct}%"></i></div><div class="wx-mrow"><span>${goalPct >= 100 ? 'Meta atingida' : 'Faltam <b>' + esc(fmtMT(goal - bal)) + '</b>'}</span><b>${goalPct}%</b></div>`
+    : `<div class="wx-goal-h"><span style="font-size:var(--fs-body-sm);color:var(--t3);line-height:1.45">Defina um valor e acompanhe o saldo até lá.</span><button class="wx-sm" onclick="openGoalSheet()">Definir meta</button></div>`}</div></section>`;
+
+  const recipHtml = recips.length ? `<section><div class="wx-h"><h2>Enviar a</h2></div><div class="wl-recents" role="list">${recips.map((u, i) => `<button type="button" role="listitem" onclick="wxSendTo(${i})" aria-label="Enviar dinheiro a ${esc(u.name)}">${avatar(u.name, 48, u.avatarUrl)}<small>${esc(String(u.name || '').split(' ')[0])}</small></button>`).join('')}</div></section>` : '';
+
+  const chev = `<span class="wx-chev">${icon('chevronRight', 18, 2)}</span>`;
+  const moreRows = [
+    ['Wallet.openList(\'requests\')', 'neu', icon('users', 18), 'Pedidos de dinheiro', 'Os que recebeu e os que fez'],
+    ['Wallet.openList(\'deposits\')', 'in', A.IN, 'Os meus depósitos', 'Estado de cada carregamento'],
+    ['Wallet.openList(\'withdrawals\')', 'out', A.OUT, 'Os meus levantamentos', 'Acompanhe e cancele pendentes'],
+    ['Wallet.openPin()', 'neu', icon('lock', 18), s.hasPin ? 'Alterar PIN' : 'Definir PIN', 'Protege levantamentos e envios'],
+    ['Wallet.exportCsv({})', 'neu', icon('clipboard', 18), 'Exportar extracto (CSV)', 'Todos os movimentos']
+  ].map(([fn, k, ic, t, sub]) => `<button class="wx-tile" onclick="${fn}"><span class="st-ic${k === 'out' ? ' st-ic--red' : ''}">${ic}</span><span style="min-width:0"><b>${t}</b><small>${sub}</small></span></button>`).join('');
 
   view.innerHTML = `
-    <div class="pg-hero pg-hero--compact">
-      <div class="pg-hero-content">
-        <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Wallet</div>
-        <h1>A minha Wallet</h1>
-        <p>Saldo e contribuição de plataforma</p>
-      </div>
-    </div>
+  <div class="wx">
+    <h1 class="wx-sr">A minha Carteira</h1>
 
-    <div class="wallet-card reveal">
-      <div class="wallet-card-top">
-        <div>
-          <div class="wallet-label"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2"/><circle cx="12" cy="13.5" r="2.5"/></svg> Saldo disponível</div>
-          <div class="wallet-figs">
-            <div class="wallet-fig"><div class="v">${fmtMT(statement.balance)}</div><div class="l">Saldo actual</div></div>
-          </div>
+    <section class="wx-card" id="wx-card" aria-label="Saldo">
+      <div class="wx-top">
+        <span class="wx-brand"><i>${icon('wallet', 15, 2)}</i>Carteira Sokofy</span>
+        <span style="display:flex;align-items:center;gap:8px">${s.hasPin ? `<span class="wx-chip">${icon('lock', 12, 2.2)}Protegida</span>` : ''}<button class="wx-eye" id="wx-eye" onclick="toggleBal()" aria-label="Mostrar ou esconder valores"></button></span>
+      </div>
+      <span class="wx-label">Saldo disponível</span>
+      <div class="wx-bal"><span class="wx-bal-n" data-v="${esc(balN)}">${esc(balN)}</span><span class="wx-cur">MT</span></div>
+      ${escHtml}
+      <div class="wx-flow">
+        ${flowBar}
+        <div class="wx-nums">
+          <div><small><span class="wx-dot held"></span>Retido</small><b data-v="${esc(noUnit(heldN + Number(esc_.held || 0)))} MT">${esc(noUnit(heldN + Number(esc_.held || 0)))} MT</b></div>
+          <div><small><span class="wx-dot in"></span>Entrou</small><b data-v="${mIn > 0 ? '+' : ''}${esc(noUnit(mIn))} MT">${mIn > 0 ? '+' : ''}${esc(noUnit(mIn))} MT</b></div>
+          <div><small><span class="wx-dot out"></span>Saiu</small><b data-v="${mOut > 0 ? '−' : ''}${esc(noUnit(mOut))} MT">${mOut > 0 ? '−' : ''}${esc(noUnit(mOut))} MT</b></div>
         </div>
-        <div class="wallet-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
       </div>
-      ${_walletUser.role === 'SELLER' && pf > 0 ? `<div class="wallet-warn"><span>${pf >= FEE ? '<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>' : '<svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>'}</span><div>Contribuição de plataforma pendente: <strong>${fmtMT(pf)}</strong>${pf >= FEE ? ' — pague agora para continuar a vender.' : '.'}</div></div>` : ''}
+    </section>
+
+    <div class="wx-acts">
+      <button class="wx-act main" onclick="Wallet.openDeposit()"><span class="wx-act-i">${icon('plus', 21, 2.2)}</span>Carregar</button>
+      <button class="wx-act" onclick="Wallet.openWithdraw()"><span class="wx-act-i">${A.OUT}</span>Levantar</button>
+      <button class="wx-act" onclick="Wallet.openTransfer()"><span class="wx-act-i">${icon('send', 21, 2)}</span>Enviar</button>
+      <button class="wx-act" onclick="Wallet.openRequestMoney()"><span class="wx-act-i">${A.IN}</span>Pedir</button>
     </div>
 
-    ${_walletUser.role === 'SELLER' && pf > 0 ? `
-    <div class="card" style="margin-top:16px;border:1.5px solid var(--a-300)">
-      <h4 style="margin-bottom:6px"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V10"/><path d="M12 10C7 10 4 7 4 3c5 0 8 3 8 7z"/><path d="M12 14c4 0 7-2 7-6-4 0-7 2-7 6z"/></svg> Mantenha a sua loja sempre activa</h4>
-      <p style="font-size:13px;color:var(--t3);line-height:1.7;margin-bottom:14px">A cada 150 MT em vendas, contribui com uma pequena parte para mantermos a Bazares rápida, segura e sempre a melhorar para si. Neste momento deve <strong style="color:var(--a-600)">${fmtMT(pf)}</strong> — regularize agora e continue a vender sem interrupções.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button class="btn btn-primary btn-sm" onclick="payCommissionWallet()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Pagar com saldo da wallet</button>
-        <button class="btn btn-terra btn-sm" onclick="openPayCommissionStk()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> Pagar com M-Pesa ou e-Mola</button>
+    ${attention.length ? `<section><div class="wx-h"><h2>Requer atenção</h2></div><div class="wx-stack">${attention.join('')}</div></section>` : ''}
+
+
+    ${recipHtml}
+
+    <section>
+      <div class="wx-h"><h2>Movimentos</h2><a class="wx-link" href="wallet-history.html">Ver tudo</a></div>
+      <div class="wx-seg" id="wl-chips" role="group" aria-label="Filtrar movimentos">
+        ${[['', 'Tudo'], ['IN', 'Entradas'], ['OUT', 'Saídas']].map(([d, l]) => `<button class="${_wDir === d ? 'on' : ''}" aria-pressed="${_wDir === d}" onclick="setDir('${d}')">${l}</button>`).join('')}
       </div>
-    </div>` : ''}
+      <div id="wl-tx">${txGroups(statement.transactions, _wDir ? 'Sem movimentos neste filtro.' : 'Ainda não tem movimentos. Carregue a carteira para começar.', !_wDir)}</div>
+      <a class="wx-all" href="wallet-history.html">Ver todos os movimentos ${icon('chevronRight', 16, 2.2)}</a>
+    </section>
 
-    <div class="qa-grid reveal" style="margin-top:20px">
-      <div class="qa-tile" onclick="go('wallet-history.html')"><div class="qa-tile-ico" style="background:var(--a-500)"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><span>Histórico</span></div>
-    </div>
+    ${weekHtml}
+    ${limHtml}
+    ${goalHtml}
 
-    <div class="sh-row reveal" style="margin-top:24px"><h2>Movimentos recentes</h2></div>
-    <div class="tbl-wrap reveal">
-      <table>
-        <thead><tr><th>Data</th><th>Descrição</th><th>Tipo</th><th>Valor</th><th>Saldo após</th></tr></thead>
-        <tbody>
-          ${statement.transactions.length ? statement.transactions.map(t => `<tr>
-            <td style="color:var(--t3);font-size:12px">${fmtDate(t.createdAt)}</td>
-            <td>${esc(t.description)}</td>
-            <td>${txTypeBadge(t.type)}</td>
-            <td style="font-weight:700;color:${isCreditType(t.type) ? 'var(--grn)' : 'var(--red)'}">${isCreditType(t.type) ? '+' : '−'}${fmtMT(t.amount)}</td>
-            <td style="color:var(--t3)">${fmtMT(t.balanceAfter)}</td>
-          </tr>`).join('') : `<tr><td colspan="5" style="text-align:center;color:var(--t4);padding:32px">Sem movimentos ainda</td></tr>`}
-        </tbody>
-      </table>
-    </div>`;
+    <section>
+      <div class="wx-h"><h2>Mais</h2></div>
+      <div class="wx-grid">${moreRows}</div>
+    </section>
+  </div>`;
+  _applyHide();
 }
 
-function isCreditType(type) {
-  return ['CREDITO_DEPOSITO', 'TRANSFERENCIA_RECEBIDA', 'CREDITO_COMISSAO', 'AJUSTE_ADMIN'].includes(type);
-}
+function wxSendTo(i) { const u = (window._wxRecips || [])[i]; if (u) Wallet.openTransfer(u); }
 
-function txTypeBadge(type) {
-  const map = {
-    CREDITO_DEPOSITO: ['Depósito', 'b-grn'],
-    DEBITO_LEVANTAMENTO: ['Levantamento', 'b-red'],
-    TRANSFERENCIA_ENVIADA: ['Transferência enviada', 'b-blu'],
-    TRANSFERENCIA_RECEBIDA: ['Transferência recebida', 'b-grn'],
-    DEBITO_COMISSAO: ['Comissão paga', 'b-red'],
-    CREDITO_COMISSAO: ['Comissão recebida', 'b-grn'],
-    AJUSTE_ADMIN: ['Ajuste admin', 'b-gld']
-  };
-  const [label, cls] = map[type] || [type, 'b-blu'];
-  return `<span class="badge ${cls}">${label}</span>`;
-}
-
-// ─── COMMISSION PAYMENT ──────────────────────────────────────────
-async function payCommissionWallet() {
-  if (!await confirmDialog(`Confirmar pagamento de ${fmtMT(_walletBazar?.pendingFees || 0)} a partir do saldo da sua wallet?`, { title:'Confirmar pagamento', confirmLabel:'Pagar' })) return;
-  try {
-    await api.post('/wallet/commission/pay', { method: 'WALLET' });
-    toast('Contribuição paga com sucesso!');
-    await loadWallet();
-  } catch (e) { toast(apiErrorMessage(e), 'err'); }
-}
-
-function openPayCommissionStk() {
+// ─── Meta de poupança (localStorage — só neste dispositivo) ───
+function _getGoal() { try { return Number(localStorage.getItem('bz_wl_goal')) || 0; } catch { return 0; } }
+function openGoalSheet() {
+  const g = _getGoal();
   openModal(`
-    <div class="modal-hd">
-      <div style="display:flex;align-items:center;gap:12px">
-        <div style="width:44px;height:44px;border-radius:12px;background:var(--g-green);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
-        <div>
-          <h3 style="margin-bottom:2px">Pagamento por M-Pesa ou e-Mola</h3>
-          <p style="font-size:11.5px;color:var(--t3);margin:0">Rápido e seguro, sem sair da Bazares</p>
-        </div>
-      </div>
-      <button class="modal-x" onclick="closeModal()" aria-label="Fechar"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-    </div>
-    <p style="font-size:13px;color:var(--t2);line-height:1.75;margin-bottom:16px">Confirme o seu número abaixo e enviamos um pedido de pagamento directamente para o seu telemóvel — tal como numa compra normal por M-Pesa ou e-Mola. Basta introduzir o seu PIN pessoal para concluir, em menos de um minuto.</p>
-    <div style="background:var(--b-50);border:1px solid var(--b-100);border-radius:var(--rl);padding:14px 16px;margin-bottom:18px;font-size:12.5px;color:var(--t2);line-height:2">
-      <div><strong>1.</strong> Confirme o número de telefone</div>
-      <div><strong>2.</strong> Receberá um pedido de pagamento no telemóvel</div>
-      <div><strong>3.</strong> Introduza o seu PIN para confirmar</div>
-    </div>
-    <div class="fg"><label>Número de telefone *</label><input id="comm-msisdn" placeholder="84xxxxxxx ou 86xxxxxxx"></div>
-    <button class="btn btn-terra btn-block" onclick="submitPayCommissionStk()"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Confirmar e enviar pedido</button>
-    <p style="font-size:11px;color:var(--t4);text-align:center;margin-top:10px">Pagamento processado com segurança. A Bazares nunca vê nem guarda o seu PIN.</p>
-  `);
+    <div class="modal-hd"><h3>Meta de poupança</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar">${icon('close', 18)}</button></div>
+    <p style="font-size:var(--fs-body-sm);color:var(--t3);line-height:1.6;margin:0 0 14px">Quanto quer ter na carteira? Guardamos isto só neste telemóvel.</p>
+    <div class="fg"><label for="wg-amt">Valor da meta (MT)</label><input id="wg-amt" inputmode="numeric" placeholder="Ex.: 5000" value="${g || ''}"></div>
+    <button class="btn btn-primary btn-block u-mb-8" onclick="saveGoal()">Guardar meta</button>
+    ${g ? '<button class="btn btn-ghost btn-block" onclick="clearGoal()">Remover meta</button>' : ''}`);
 }
-
-async function submitPayCommissionStk() {
-  const msisdn = document.getElementById('comm-msisdn').value.trim();
-  if (!msisdn) { toast('Indique o número de telefone.', 'warn'); return; }
-
-  try {
-    await api.post('/wallet/commission/pay', { method: 'ZUMBOPAY', msisdn });
-    closeModal();
-    toast('Pedido enviado! Verifique o seu telemóvel e introduza o PIN para confirmar.', 'info', 6000);
-    pollCommissionConfirmation();
-  } catch (e) {
-    // Se o backend indicar que há um pagamento anterior preso (ex: o
-    // utilizador nunca confirmou o PIN e o webhook nunca chegou),
-    // oferece um botão para cancelar esse pagamento e liberta o
-    // caminho para uma nova tentativa, em vez de deixar o vendedor
-    // bloqueado sem saber o que fazer.
-    const pendingId = e?.errors?.pendingPaymentId;
-    if (pendingId) {
-      openModal(`
-        <div class="modal-hd"><h3>Pagamento anterior pendente</h3><button class="modal-x" onclick="closeModal()" aria-label="Fechar"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
-        <p style="font-size:12.5px;color:var(--t3);margin-bottom:14px">${esc(apiErrorMessage(e))}</p>
-        <button class="btn btn-danger btn-block" style="margin-bottom:8px" onclick="cancelStuckCommissionPayment('${pendingId}')">Cancelar pagamento anterior e tentar de novo</button>
-        <button class="btn btn-ghost btn-block" onclick="closeModal()">Fechar</button>
-      `);
-    } else {
-      toast(apiErrorMessage(e), 'err');
-    }
-  }
+function saveGoal() {
+  const v = Number(String(document.getElementById('wg-amt')?.value || '').replace(/\s/g, '').replace(',', '.'));
+  if (!Number.isFinite(v) || v <= 0) { toast('Indica um valor maior que zero.', 'warn'); return; }
+  try { localStorage.setItem('bz_wl_goal', String(Math.round(v))); } catch {}
+  closeModal(); loadWallet(true);
 }
+function clearGoal() { try { localStorage.removeItem('bz_wl_goal'); } catch {} closeModal(); loadWallet(true); }
 
-async function cancelStuckCommissionPayment(paymentId) {
+async function setDir(d) {
+  _wDir = d;
+  document.querySelectorAll('#wl-chips button').forEach((b, i) => {
+    const on = ['', 'IN', 'OUT'][i] === d;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  const box = document.getElementById('wl-tx');
+  box.style.opacity = '.5';
   try {
-    await api.post(`/wallet/commission/${paymentId}/cancel`);
-    toast('Pagamento anterior cancelado. Pode tentar novamente.', 'info');
-    closeModal();
-    openPayCommissionStk();
+    const r = await api.get('/wallet/me', { limit: 15, direction: d || undefined });
+    box.innerHTML = txGroups(r.data.transactions, d ? 'Sem movimentos neste filtro.' : 'Ainda não tem movimentos.', !d);
   } catch (e) { toast(apiErrorMessage(e), 'err'); }
+  box.style.opacity = '';
 }
 
-// ─── POLL: confirma quando o pagamento ZumboPay é validado pelo webhook ──
-// O utilizador introduz o PIN no telemóvel dele, fora da nossa página —
-// sem isto, ele só saberia que a comissão foi paga ao voltar a esta
-// página manualmente mais tarde. Sondamos em segundo plano e avisamos
-// assim que o saldo pendente descer (ou ao fim de 2 minutos, sem erro).
-let _commPollToken = 0;
-async function pollCommissionConfirmation() {
-  const myToken = ++_commPollToken;
-  const baselinePending = _walletBazar?.pendingFees ?? null;
-  // Ronda 38 — pára logo ao sair da página via SPA.
-  const stopOnLeave = () => { if (myToken === _commPollToken) _commPollToken++; };
-  document.addEventListener('bz:spa-leave', stopOnLeave, { once: true });
-  for (let i = 0; i < 24; i++) {
-    await new Promise(r => setTimeout(r, 5000));
-    if (myToken !== _commPollToken) return; // uma tentativa mais recente substituiu esta sondagem
-    let bazar = null;
-    try { bazar = (await api.get('/bazars/me'))?.data?.bazar || null; } catch { continue; }
-    if (bazar && baselinePending !== null && (bazar.pendingFees ?? 0) < baselinePending) {
-      toast('Pagamento confirmado! Contribuição actualizada.', 'ok');
-      await loadWallet();
-      return;
-    }
-  }
-  if (myToken === _commPollToken) {
-    toast('Ainda não recebemos a confirmação do pagamento. Se já introduziu o PIN, o saldo actualiza-se em breve — pode voltar a esta página mais tarde para confirmar.', 'info', 7000);
-  }
-}
 </script>
 </body></html>

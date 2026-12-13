@@ -2,84 +2,146 @@
 <html lang="pt" data-theme="light">
 <head>
 <base href="/">
-<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#00E043">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bazares">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-<link rel="apple-touch-startup-image" href="/icons/splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
-
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://bazare-s.onrender.com">
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="dns-prefetch" href="https://res.cloudinary.com">
-<title>Favoritos — Bazares</title>
+<title>Favoritos — Sokofy</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Favoritos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="description" content="Favoritos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
 <link rel="canonical" href="https://bazares.pages.dev/favorites.html">
-<meta property="og:site_name" content="Bazares">
+<meta property="og:site_name" content="Sokofy">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Favoritos — Bazares">
-<meta property="og:description" content="Favoritos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta property="og:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta property="og:title" content="Favoritos — Sokofy">
+<meta property="og:description" content="Favoritos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
 <meta property="og:url" content="https://bazares.pages.dev/favorites.html">
 <meta property="og:locale" content="pt_MZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Favoritos — Bazares">
-<meta name="twitter:description" content="Favoritos no Bazares — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
-<meta name="twitter:image" content="https://bazares.pages.dev/icons/icon-512.png">
+<meta name="twitter:title" content="Favoritos — Sokofy">
+<meta name="twitter:description" content="Favoritos no Sokofy — o marketplace moçambicano para comprar e vender com segurança via M-Pesa e e-Mola.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=1788950000">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
 </head>
-<body data-require-auth="1" data-roles="BUYER">
+<body data-require-auth="1" data-roles="BUYER,SELLER">
 <header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
-<main id="main"><div class="pg-body">
-  <div class="pg-hero pg-hero--compact" style="margin-bottom:24px">
-    <div class="pg-hero-content">
-      <div class="section-pill"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Guardados</div>
-      <h1>Os meus Favoritos</h1>
-      <p>Produtos que guardou para mais tarde</p>
-    </div>
-  </div>
+<main id="main"><div class="pg-body hm">
+  <header class="hm-head"><h1>Os meus Favoritos</h1><p>O que guardou para mais tarde</p></header>
+  <div class="chip-strip" style="display:flex;gap:8px;margin:0 0 12px"><button class="chip active" id="fv-t-prod" onclick="favTab('prod')">Produtos</button><button class="chip" id="fv-t-post" onclick="favTab('post')">Publicações</button></div>
+  <div id="fv-cols" class="fv-cols" role="tablist" aria-label="Coleções"></div>
+  <div id="fav-posts" style="display:none;flex-direction:column;gap:10px"></div>
   <div id="fav-grid" class="p-grid">
     <div class="skel-card"><div class="skel skel-img"></div><div style="padding:10px 0 4px"><div class="skel skel-text" style="width:55%"></div><div class="skel skel-title" style="width:80%"></div><div class="skel skel-text" style="width:40%"></div></div></div>
     <div class="skel-card"><div class="skel skel-img"></div><div style="padding:10px 0 4px"><div class="skel skel-text" style="width:55%"></div><div class="skel skel-title" style="width:80%"></div><div class="skel skel-text" style="width:40%"></div></div></div>
   </div>
 </div></main>
 <div id="modal-root"></div><div id="toast-root"></div>
-<script src="/js/config.js?v=1788740000"></script><script src="/js/seo.js?v=1788700000"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1788790000"></script><script src="/js/analytics.js?v=1788730000"></script>
-  <script src="/js/core.js?v=1788790000"></script><script src="/js/runtime.js?v=1788960000"></script>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
   <script src="/js/offline-store.js?v=1788700000"></script>
-  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1788720000"></script><script>BazaresRouter.register(["admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","profile.html","ranking.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1789010000"></script><script src="/js/mentions.js?v=1788700000"></script><script src="/js/install-prompt.js?v=1788700000"></script><script src="/js/push-notifications.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
 <script>
-initPage({ active:'favorites.html', requireAuth:true, roles:['BUYER'], onReady: async()=>{
+let _favPostsLoaded=false;
+async function favTab(t){
+  const prod=t==='prod';
+  document.getElementById('fv-t-prod').classList.toggle('active',prod);
+  document.getElementById('fv-t-post').classList.toggle('active',!prod);
+  document.getElementById('fav-grid').style.display=prod?'':'none';
+  document.getElementById('fv-cols').style.display=prod?'':'none';
+  const box=document.getElementById('fav-posts'); box.style.display=prod?'none':'flex';
+  if(prod||_favPostsLoaded) return;
+  box.innerHTML='<div class="skel skel-title" style="height:64px"></div><div class="skel skel-title" style="height:64px"></div>';
+  try{
+    const r=await api.get('/feed/saved',{limit:30});
+    const items=r?.data?.items||r?.data?.saved||[];
+    _favPostsLoaded=true;
+    box.innerHTML=items.length?items.map(favPostRow).join(''):'<div class="empty"><h3>Sem publicações guardadas</h3><p>Toque no marcador de uma publicação ou reel no feed para a guardar aqui.</p><button class="btn btn-primary btn-sm u-mt-16" onclick="go(\'home.html\')">Ir para o feed</button></div>';
+  }catch(e){ box.innerHTML=errorStateHtml(apiErrorMessage(e),"_favPostsLoaded=false;favTab('post')"); }
+}
+let _colSel='';
+function colsPaint(){
+  const box=document.getElementById('fv-cols'); if(!box) return;
+  const all=bzCols.all(), names=Object.keys(all);
+  if(_colSel&&!all[_colSel]) _colSel='';
+  box.innerHTML=`<button class="chip${_colSel?'':' active'}" onclick="colsPick('')">Todos</button>`
+    +names.map(n=>`<button class="chip${_colSel===n?' active':''}" onclick="colsPick('${escJsAttr(n)}')">${esc(n)} <small>${all[n].length}</small></button>`).join('')
+    +`<button class="chip fv-new" onclick="colsNew()" aria-label="Nova coleção">${icon('plus',14,2.2)} Coleção</button>`;
+  const ids=_colSel?new Set(all[_colSel]):null;
+  document.querySelectorAll('#fav-grid .p-card').forEach(c=>{
+    const id=(c.id||'').replace('pcard-','');
+    c.style.display=(!ids||ids.has(id))?'':'none';
+    let b=c.querySelector('.fv-add');
+    if(!b){ b=document.createElement('button'); b.type='button'; b.className='fv-add'; b.onclick=(e)=>{e.stopPropagation();colsSheet(id);}; c.appendChild(b); }
+    const mine=bzCols.of(id);
+    b.innerHTML=icon('bookmark',13,2)+' '+(mine.length?esc(mine[0])+(mine.length>1?' +'+(mine.length-1):''):'Guardar em coleção');
+  });
+  const grid=document.getElementById('fav-grid'), vis=[...grid.querySelectorAll('.p-card')].some(c=>c.style.display!=='none');
+  grid.querySelector('.fv-empty')?.remove();
+  if(_colSel&&!vis) grid.insertAdjacentHTML('beforeend','<div class="empty u-col-span fv-empty"><h3>Coleção vazia</h3><p>Toque em "Guardar em coleção" num favorito para o juntar aqui.</p></div>');
+}
+function colsPick(n){ _colSel=n; colsPaint(); }
+function colsNew(after){
+  Bazares.Sheet.open(`<div class="sheet-list"><b style="padding:4px 4px 8px;display:block">Nova coleção</b>
+    <input id="col-name" class="bzsc-q" maxlength="30" placeholder="Ex.: Presentes, Casa, Para mais tarde" aria-label="Nome da coleção">
+    <button type="button" class="btn btn-primary btn-block" style="margin-top:10px" onclick="colsCreate('${after?escJsAttr(after):''}')">Criar</button></div>`);
+  setTimeout(()=>document.getElementById('col-name')?.focus(),250);
+}
+function colsCreate(pid){
+  const n=bzCols.create(document.getElementById('col-name')?.value);
+  if(!n){ toast('Escreva um nome (máx. 20 coleções).','warn'); return; }
+  if(pid) bzCols.toggle(n,pid);
+  Bazares.Sheet.close(); colsPaint(); toast('Coleção criada.','ok');
+}
+function colsSheet(pid){
+  const names=bzCols.names(), mine=new Set(bzCols.of(pid));
+  Bazares.Sheet.open(`<div class="sheet-list"><b style="padding:4px 4px 8px;display:block">Guardar em coleção</b>
+    ${names.map(n=>`<button type="button" class="sheet-item" onclick="colsToggle('${escJsAttr(n)}','${escJsAttr(pid)}')">${icon(mine.has(n)?'check':'bookmark',19,1.8)} ${esc(n)}</button>`).join('')}
+    <button type="button" class="sheet-item" onclick="Bazares.Sheet.close();colsNew('${escJsAttr(pid)}')">${icon('plus',19,1.8)} Nova coleção</button>
+    ${names.length?`<button type="button" class="sheet-item sheet-item--danger" onclick="colsDelete()">${icon('trash',19,1.8)} Apagar uma coleção…</button>`:''}</div>`);
+}
+function colsToggle(n,pid){ bzCols.toggle(n,pid); Bazares.Sheet.close(); colsPaint(); }
+function colsDelete(){
+  Bazares.Sheet.close();
+  Bazares.Sheet.open(`<div class="sheet-list"><b style="padding:4px 4px 8px;display:block">Apagar coleção (os favoritos ficam)</b>
+    ${bzCols.names().map(n=>`<button type="button" class="sheet-item sheet-item--danger" onclick="bzCols.remove('${escJsAttr(n)}');Bazares.Sheet.close();colsPaint();toast('Coleção apagada.','ok')">${icon('trash',19,1.8)} ${esc(n)}</button>`).join('')}</div>`);
+}
+function favPostRow(it){
+  const t=it.targetType||'ANNOUNCEMENT', c=it.product||it.announcement||it.reel||it.post||{};
+  const img=(c.images&&c.images[0]&&c.images[0].url)||c.imageUrl||c.thumbnailUrl||c.posterUrl||'';
+  const label=t==='PRODUCT'?(c.name||'Produto'):String(c.text||c.caption||(t==='REEL'?'Reel':'Publicação')).slice(0,90);
+  const shop=(c.bazar&&c.bazar.name)||'';
+  const id=it.targetId||c.id;
+  const open=t==='PRODUCT'?`go('product.html',{id:'${escJsAttr(c.slug||id)}'})`:t==='REEL'?`go('reels.html')`:`go('home.html',{announcement:'${escJsAttr(id)}'})`;
+  const tag=t==='PRODUCT'?'Produto':t==='REEL'?'Reel':'Publicação';
+  return `<div class="card" id="fvp-${t}-${id}" style="display:flex;gap:12px;align-items:center;padding:10px"><div onclick="${open}" style="width:56px;height:56px;border-radius:10px;background:var(--bg2,#f1f2f3) center/cover no-repeat;flex:none;${img?`background-image:url('${esc(cldImg?cldImg(img,120):img)}')`:''}"></div><div onclick="${open}" style="flex:1;min-width:0"><div style="font-size:11px;color:var(--t4)">${tag}${shop?' · '+esc(shop):''}</div><div style="font-size:14px;color:var(--t1);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">${esc(label)}</div></div><button class="btn btn-ghost btn-sm" onclick="favUnsave('${t}','${id}')">Remover</button></div>`;
+}
+async function favUnsave(t,id){
+  try{ await api.post(`/feed/${t}/${id}/save`,{}); document.getElementById(`fvp-${t}-${id}`)?.remove(); toast('Removido dos guardados.','ok'); }
+  catch(e){ toast(apiErrorMessage(e),'err'); }
+}
+
+initPage({ active:'favorites.html', requireAuth:true, roles:['BUYER','SELLER'], onReady: async()=>{
   const grid=document.getElementById('fav-grid');
   try{
     const res=await api.get('/products/favorites');
     const products=res?.data?.products||[];
     grid.innerHTML=products.length?products.map(p=>productCard({...p,isFavorite:true})).join('')
-      :`<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3>Sem favoritos ainda</h3><p>Explore produtos e clique em <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> para guardar</p><button class="btn btn-primary btn-sm" style="margin-top:16px" onclick="go('products.html')">Explorar <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>`;
+      :`<div class="empty u-col-span"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3>Sem favoritos ainda</h3><p>Explore produtos e clique em <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> para guardar</p><button class="btn btn-primary btn-sm u-mt-16" onclick="go('products.html')">Explorar <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></div>`;
+    colsPaint();
     grid.addEventListener('click',()=>saveListState('favorites',{scrollY:window.scrollY}),true);
     const savedFav=getListState('favorites');
     if(savedFav) restoreScrollY(savedFav.scrollY);
-  }catch(e){grid.innerHTML=`<div class="empty" style="grid-column:1/-1"><div class="empty-ico"><svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>${esc(apiErrorMessage(e))}</h3></div>`;}
+  }catch(e){grid.innerHTML=`<div class="u-col-span">${errorStateHtml(apiErrorMessage(e), 'location.reload()')}</div>`;}
 }});
 </script></body></html>

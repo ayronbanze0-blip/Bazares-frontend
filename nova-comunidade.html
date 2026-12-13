@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<base href="/">
+<script>(function(){try{if(localStorage.getItem('bz_premium_hint')==='1'){document.documentElement.setAttribute('data-premium','true');}}catch(e){}try{document.documentElement.setAttribute('data-accent',localStorage.getItem('bz_accent')||'ocean');}catch(e){document.documentElement.setAttribute('data-accent','ocean');}})();</script>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<meta name="theme-color" content="#00A3F5">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sokofy">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://bazare-s.onrender.com">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="dns-prefetch" href="https://res.cloudinary.com">
+<title>Criar comunidade — Sokofy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Crie uma comunidade no Sokofy — reúne pessoas à volta de um interesse ou categoria.">
+<link rel="canonical" href="https://bazares.pages.dev/nova-comunidade.html">
+<meta property="og:site_name" content="Sokofy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Criar comunidade — Sokofy">
+<meta property="og:description" content="Crie uma comunidade no Sokofy.">
+<meta property="og:image" content="https://bazares.pages.dev/icons/og-image.png">
+<meta property="og:url" content="https://bazares.pages.dev/nova-comunidade.html">
+<meta property="og:locale" content="pt_MZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Criar comunidade — Sokofy">
+<meta name="twitter:description" content="Crie uma comunidade no Sokofy.">
+<meta name="twitter:image" content="https://bazares.pages.dev/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Instrument+Sans:ital,wght@1,500&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,500&display=swap"></noscript>
+<link rel="stylesheet" href="/css/style.css?v=1800200071">
+<link rel="stylesheet" href="/css/home-identity.css?v=1797400001">
+</head>
+<body data-require-auth="1">
+<header id="topbar"></header><div class="overlay" id="overlay"></div><aside id="sidebar" class="closed"></aside>
+<main id="main"><div id="view" class="pg-body hm"></div></main>
+<div id="modal-root"></div><div id="toast-root"></div>
+<script src="/js/config.js?v=1800200043"></script><script src="/js/seo.js?v=1800200040"></script><script src="/js/action-queue.js?v=1788780000"></script><script src="/js/api.js?v=1800100005"></script><script src="/js/endpoints.js?v=1797200001"></script><script src="/js/analytics.js?v=1788730000"></script>
+  <script src="/js/page-life.js?v=1800200051"></script><script src="/js/core.js?v=1800200073"></script><script src="/js/runtime.js?v=1796300002"></script><script src="/js/mente.js?v=1800200062"></script><script src="/js/web-bridge.js?v=1800300001"></script>
+  <script src="/js/offline-store.js?v=1788700000"></script>
+  <script src="/js/virtual-feed.js?v=1788700000"></script><script src="/js/spa-router.js?v=1800200027"></script><script>BazaresRouter.register(["kit-vendedor.html","menu.html","pessoa.html","comparar.html","lista.html","amigos.html","admin-broadcast.html","admin-denuncias.html","admin-finance.html","admin-logs.html","admin-monitoring.html","admin-orders.html","admin-premium.html","admin-products.html","admin-reports.html","admin-users.html","admin-wallet.html","admin.html","anuncio.html","anuncios.html","bazar.html","bazars.html","cart.html","category.html","chat.html","checkout.html","comunidade.html","comunidades.html","dashboard.html","explorar.html","favorites.html","finance.html","forgot-password.html","hashtag.html","historia.html","home.html","index.html","login.html","meufeed.html","my-bazar.html","my-orders.html","my-products.html","newreels.html","notifications.html","nova-comunidade.html","novoproduto.html","order-detail.html","premium.html","privacy.html","product.html","products.html","ranking.html","rascunhos.html","reels.html","referrals.html","refund-policy.html","register.html","search.html","seller-guidelines.html","settings.html","support.html","terms.html","verify-email.html","wallet-history.html","wallet.html"]);</script><script src="/js/media-compress.js?v=1800200066"></script><script src="/js/app.js?v=1800200071"></script><script src="/js/mentions.js?v=1800200040"></script><script src="/js/install-prompt.js?v=1800200040"></script><script src="/js/push-notifications.js?v=1800200070"></script>
+<script>
+// ── Criar comunidade ──────────────────────────────────────────────
+// Pedido do Darwin. Endpoint esperado no backend (fora deste zip):
+//   POST /groups  (multipart/form-data)
+//     name, description, category, privacy ('PUBLIC'|'PRIVATE'), cover (ficheiro, opcional)
+//   → devolve { data: { group: { id, slug, ... } } }
+initPage({ active:'nova-comunidade.html', requireAuth:true, onReady: async()=>{
+  const view=document.getElementById('view');
+  view.innerHTML = `
+    <header class="hm-head"><h1>Criar comunidade</h1><p>Reúne pessoas com o mesmo interesse</p></header>
+    <div class="card reveal nc-form-card" style="max-width:640px;margin:0 auto">
+      <div class="fg">
+        <label>Foto de capa (opcional)</label>
+        <div class="avatar-edit-wrap" id="nc-cover-wrap" onclick="document.getElementById('nc-cover-input').click()" title="Escolher foto de capa" style="width:100%;height:140px;border-radius:var(--r);overflow:hidden;background:var(--surf2);display:flex;align-items:center;justify-content:center;color:var(--t4);cursor:pointer;border:1.5px dashed var(--brd2)">
+          ${icon('image',26,1.5)}
+        </div>
+        <input type="file" id="nc-cover-input" accept="image/jpeg,image/jpg,image/png,image/webp" hidden>
+      </div>
+      <div class="fg">
+        <label>Nome da comunidade *</label>
+        <input id="nc-name" maxlength="60" placeholder="Ex.: Vendedores de Maputo, Amantes de Sneakers...">
+      </div>
+      <div class="fg">
+        <label>Descrição</label>
+        <textarea id="nc-desc" maxlength="500" placeholder="Sobre o que é esta comunidade?"></textarea>
+      </div>
+      <div class="fg">
+        <label>Categoria</label>
+        <select id="nc-cat"><option value="">Sem categoria específica</option></select>
+      </div>
+      <div class="fg">
+        <label>Privacidade</label>
+        <select id="nc-privacy">
+          <option value="PUBLIC">Pública — qualquer pessoa vê e pode entrar</option>
+          <option value="PRIVATE">Privada — só quem tem a ligação vê o conteúdo</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Entrada</label>
+        <select id="nc-approval">
+          <option value="false">Livre — qualquer pessoa entra logo</option>
+          <option value="true">Com aprovação — aceita cada pedido</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Regras da comunidade (opcional)</label>
+        <textarea id="nc-rules" maxlength="1500" placeholder="Ex.: 1. Respeito. 2. Sem spam. 3. Só produtos legais."></textarea>
+      </div>
+      <button type="button" class="btn btn-primary" style="width:100%" id="nc-submit-btn" onclick="ncSubmit()">Criar comunidade</button>
+    </div>`;
+
+  const catSel=document.getElementById('nc-cat');
+  CATS.forEach(c=>catSel.insertAdjacentHTML('beforeend',`<option value="${esc(c.l)}">${esc(c.l)}</option>`));
+  Bazares.enhanceSelect(catSel, 'Categoria');
+  Bazares.enhanceSelect(document.getElementById('nc-privacy'), 'Privacidade');
+  Bazares.enhanceSelect(document.getElementById('nc-approval'), 'Entrada');
+
+  document.getElementById('nc-cover-input').addEventListener('change', async e=>{
+    const file=e.target.files[0];
+    if(!file) return;
+    const accepted=['image/jpeg','image/jpg','image/png','image/webp'];
+    if(!accepted.includes(file.type)){ toast('Use uma imagem JPG, PNG ou WEBP.','warn'); return; }
+    if(file.size>5*1024*1024){ toast('A imagem deve ter no máximo 5MB.','warn'); return; }
+    window._ncCoverFile = window.MediaCompress ? await MediaCompress.compressImage(file,1200,0.85) : file;
+    document.getElementById('nc-cover-wrap').innerHTML = `<img decoding="async" alt="" src="${URL.createObjectURL(window._ncCoverFile)}" style="width:100%;height:100%;object-fit:cover">`;
+  });
+}});
+
+async function ncSubmit(){
+  const name=document.getElementById('nc-name').value.trim();
+  const description=document.getElementById('nc-desc').value.trim();
+  const category=document.getElementById('nc-cat').value;
+  const privacy=document.getElementById('nc-privacy').value;
+  if(!name){ toast('Dá um nome à comunidade.','warn'); document.getElementById('nc-name').focus(); return; }
+  const btn=document.getElementById('nc-submit-btn');
+  btn.disabled=true; btn.innerHTML=`<span class="spinner-inline"></span> A criar...`;
+  const fd=new FormData();
+  fd.append('name',name);
+  fd.append('description',description);
+  if(category) fd.append('category',category);
+  fd.append('privacy',privacy);
+  fd.append('joinApproval',document.getElementById('nc-approval').value);
+  const rules=document.getElementById('nc-rules').value.trim();
+  if(rules) fd.append('rules',rules);
+  if(window._ncCoverFile) fd.append('cover',window._ncCoverFile);
+  try{
+    const res=await uploadWithRing('A criar a comunidade','Comunidade criada',(cb)=>api.postFormProgress('/groups',fd,cb));
+    const group=res?.data?.group;
+    toast('Comunidade criada.','ok',3800,{silent:true});
+    go('comunidade.html',{id:group?.slug||group?.id});
+  }catch(e){
+    toast(apiErrorMessage(e),'err');
+    btn.disabled=false; btn.textContent='Criar comunidade';
+  }
+}
+</script></body></html>

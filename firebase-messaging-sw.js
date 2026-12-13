@@ -1,4 +1,4 @@
-/* Bazares — Firebase Cloud Messaging Service Worker
+/* Sokofy — Firebase Cloud Messaging Service Worker
    Tem de viver na RAIZ do site (não em /js/) — é uma exigência da
    Firebase, o escopo do service worker de push é sempre a pasta onde
    o ficheiro está. Separado do sw.js principal (cache da PWA) de
@@ -30,7 +30,7 @@ messaging.onBackgroundMessage((payload) => {
   // O backend envia só "data" (nunca "notification") precisamente para
   // que só este handler mostre a notificação — uma única vez. Ver
   // comentário em src/services/pushService.js do backend.
-  const title = payload.data?.title || 'Bazares';
+  const title = payload.data?.title || 'Sokofy';
   const body = payload.data?.body || '';
   const icon = payload.data?.icon || '/icons/icon-192.png';
   const link = payload.data?.link || '/dashboard.html';
